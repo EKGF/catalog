@@ -1,27 +1,3 @@
----
-title: >-
-  Politically Exposed Persons (PEPs)
-summary: >-
-  PEP screening identifies customers who are politically exposed persons or connected to PEPs through family or business relationships, requiring enhanced due diligence to mitigate corruption and money laundering risks. This use case addresses navigating varying PEP definitions across jurisdictions, identifying indirect connections through relationship traversal, tracking dynamic political positions over time, reducing false positives through contextual analysis, and maintaining continuous monitoring as political positions change.
-keywords:
-  - politically
-  - exposed
-  - persons
-  - peps
-  - pep
-  - screening
-  - identifies
-  - customers
-  - connected
-  - through
-  - family
-  - business
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face complex challenges in PEP screening:

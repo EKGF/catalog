@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:parents-and-subsidiaries a use-case:UseCase ;
+    annotation:slug "parents-and-subsidiaries" ;
+    rdfs:label "Parents & Subsidiaries"@en ;
+    rdfs:comment "Parents and subsidiaries manages parent-subsidiary relationships and hierarchies, determining control relationships beyond simple ownership percentages and tracking how these relationships change through M&A, divestitures, and reorganizations. This use case addresses modeling complex multi-level parent-subsidiary hierarchies, traversing hierarchies to identify all relationships, understanding consolidation requirements for financial reporting, tracking relationship changes over time, meeting regulatory requirements for parent-subsidiary disclosure, and supporting consolidated reporting and risk assessment through comprehensive relationship understanding."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:corporate-actions .

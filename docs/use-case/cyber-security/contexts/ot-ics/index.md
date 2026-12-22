@@ -1,20 +1,3 @@
----
-title: >-
-  OT/ICS Security Context
-summary: >-
-  Apply cybersecurity capabilities to operational technology by prioritizing safety and uptime, managing legacy constraints, and controlling connectivity between IT and OT environments.
-keywords:
-  - cybersecurity
-  - ot
-  - ics
-  - safety
-  - uptime
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 OT/ICS environments often have different priorities and constraints
 than IT: availability and safety are paramount, patching may be
 constrained, and connectivity changes can have operational

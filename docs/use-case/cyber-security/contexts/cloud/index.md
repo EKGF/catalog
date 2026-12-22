@@ -1,20 +1,3 @@
----
-title: >-
-  Cloud Security Context
-summary: >-
-  Apply cybersecurity capabilities effectively in cloud environments by accounting for shared responsibility, rapid change, identity-centric controls, and configuration-driven risk.
-keywords:
-  - cybersecurity
-  - cloud
-  - shared-responsibility
-  - configuration
-  - identity
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Cloud changes how security is delivered: control is often
 configuration- and identity-driven, and responsibility is shared with
 providers.

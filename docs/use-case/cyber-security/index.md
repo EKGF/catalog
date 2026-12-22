@@ -1,27 +1,3 @@
----
-title: >-
-  Cybersecurity
-summary: >-
-  Cybersecurity covers the capabilities needed to reduce business risk from cyber threats: understand what must be protected, prevent and detect attacks, respond effectively to incidents, and recover quickly while meeting regulatory and customer expectations.
-keywords:
-  - cybersecurity
-  - encompasses
-  - processes
-  - capabilities
-  - required
-  - protect
-  - organizational
-  - assets
-  - detect
-  - threats
-  - respond
-  - incidents
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 Cybersecurity is a business capability: it protects revenue, customer
 trust, operational continuity, and regulatory standing. This tree
 organizes the key capabilities in a way that helps business analysts

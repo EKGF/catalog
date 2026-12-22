@@ -1,20 +1,3 @@
----
-title: >-
-  Threat Hunting
-summary: >-
-  Proactively search for signs of compromise and control weaknesses that automated monitoring may miss, focusing hunts on the highest-impact business scenarios.
-keywords:
-  - cybersecurity
-  - hunting
-  - proactive
-  - investigations
-  - hypotheses
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Threat hunting is proactive assurance: it tests assumptions about
 visibility, control effectiveness, and attacker behavior before a
 major incident forces the issue.

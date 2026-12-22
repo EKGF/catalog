@@ -1,27 +1,3 @@
----
-title: >-
-  Social Media
-summary: >-
-  Social media analysis leverages customer social networks and interests across multiple platforms to understand preferences, identify influencers, assess risk, and enable personalization. This use case addresses platform fragmentation, privacy restrictions, cross-platform identity resolution, network evolution, interest extraction, and real-time processing of high-volume social media data streams to extract actionable customer insights.
-keywords:
-  - social
-  - media
-  - analysis
-  - leverages
-  - customer
-  - networks
-  - interests
-  - multiple
-  - platforms
-  - understand
-  - preferences
-  - identify
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in leveraging social media

@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:subcontractor-bid-solicitation-and-comparison a use-case:UseCase ;
+    annotation:slug "subcontractor-bid-solicitation-and-comparison" ;
+    rdfs:label "Subcontractor Bid Solicitation & Comparison"@en ;
+    rdfs:comment "Subcontractor bid solicitation and comparison runs the subcontractor bidding process by inviting bidders, managing clarifications, receiving bids, and comparing them against scope packages and compliance requirements. This use case uses GenAI to parse bids into structured line items, normalizes pricing against scope definitions through EKG relationships, highlights exclusions and missing scope with traceable evidence, and generates bid registers with compliance checks and comparison summaries."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:supply-chain-and-subcontractors .

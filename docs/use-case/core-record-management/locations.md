@@ -1,27 +1,3 @@
----
-title: >-
-  Locations
-summary: >-
-  Location management tracks customer geographic presence including headquarters, branches, and operational sites, connecting locations to addresses, buildings, jurisdictions, and regions for comprehensive geographic context. This use case addresses managing multiple customer locations, understanding location relationships, using location data for geographic risk assessment, tracking location changes over time, and supporting service delivery through accurate location understanding.
-keywords:
-  - locations
-  - location
-  - management
-  - tracks
-  - customer
-  - geographic
-  - presence
-  - including
-  - headquarters
-  - branches
-  - operational
-  - sites
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face challenges in location management:

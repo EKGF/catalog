@@ -1,20 +1,3 @@
----
-title: >-
-  Resilience Improvements
-summary: >-
-  Strengthen resilience over time by turning incident learnings into targeted improvements to architecture, controls, processes, and operating practices for critical services.
-keywords:
-  - cybersecurity
-  - resilience
-  - improvements
-  - hardening
-  - maturity
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Recovery should not end at restoration. This use case focuses on
 reducing future impact by making resilience improvements visible,
 prioritized, and owned.

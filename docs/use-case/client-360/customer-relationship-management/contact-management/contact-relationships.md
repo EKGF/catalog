@@ -1,27 +1,3 @@
----
-title: >-
-  Contact Relationships
-summary: >-
-  Contact relationships focus on understanding the complex networks, hierarchies, and influence patterns between customer contacts. This use case addresses reporting structures, decision-making influence, cross-account relationships, and how contact networks evolve over time, enabling sales teams to identify key decision-makers and build effective relationship strategies.
-keywords:
-  - contact
-  - relationships
-  - focus
-  - understanding
-  - complex
-  - networks
-  - hierarchies
-  - influence
-  - patterns
-  - between
-  - customer
-  - contacts
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in contact relationship

@@ -1,27 +1,3 @@
----
-title: >-
-  Client 360 / Customer 360
-summary: >-
-  Client 360 (also known as Customer 360) creates a unified, real-time view of customers by integrating data from multiple systems and touchpoints without requiring expensive data warehouses or complex ETL processes. This use case enables organizations to understand customer relationships and connections, provide personalized experiences, and maintain a single source of truth for customer information that automatically updates as new data sources are added through semantic relationships.
-keywords:
-  - client
-  - customer
-  - also
-  - known
-  - creates
-  - unified
-  - real-time
-  - view
-  - customers
-  - integrating
-  - data
-  - multiple
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Creating a unified customer view requires:

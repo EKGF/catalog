@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:peps a use-case:UseCase ;
+    annotation:slug "peps" ;
+    rdfs:label "Politically Exposed Persons (PEPs)"@en ;
+    rdfs:comment "PEP screening identifies customers who are politically exposed persons or connected to PEPs through family or business relationships, requiring enhanced due diligence to mitigate corruption and money laundering risks. This use case addresses navigating varying PEP definitions across jurisdictions, identifying indirect connections through relationship traversal, tracking dynamic political positions over time, reducing false positives through contextual analysis, and maintaining continuous monitoring as political positions change."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:know-your-customer .

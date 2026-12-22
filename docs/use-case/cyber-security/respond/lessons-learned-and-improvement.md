@@ -1,20 +1,3 @@
----
-title: >-
-  Lessons Learned & Improvement
-summary: >-
-  Turn incidents into measurable improvements by identifying root causes, closing gaps, and tracking follow-up actions that reduce future business impact.
-keywords:
-  - cybersecurity
-  - lessons
-  - improvement
-  - post-incident
-  - prevention
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Post-incident learning prevents repeating the same failures. The goal
 is not to assign blame, but to improve systems, processes, and
 decision-making.

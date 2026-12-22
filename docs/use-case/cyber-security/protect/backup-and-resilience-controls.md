@@ -1,22 +1,3 @@
----
-title: >-
-  Backup & Resilience Controls
-summary: >-
-  Ensure critical data and services can be restored reliably after disruption (including ransomware) through resilient backup practices, recovery testing, and clear recovery objectives.
-keywords:
-  - cybersecurity
-  - backup
-  - resilience
-  - ransomware
-  - recovery
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Backups are only valuable if they can be restored quickly and safely.
 This use case focuses on resilience controls that reduce downtime and
 limit data loss when incidents occur.

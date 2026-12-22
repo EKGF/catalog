@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:corporate-actions a use-case:UseCase ;
+    annotation:slug "corporate-actions" ;
+    rdfs:label "Corporate Actions"@en ;
+    rdfs:comment "Corporate actions manages transactions that fundamentally change entity structures, ownership, and capital, including mergers, acquisitions, spin-offs, stock splits, and dividends. This use case addresses modeling complex corporate actions with multiple parties and jurisdictions, tracking corporate actions over time, understanding how actions affect ownership structures and distributions, mapping relationships between entities before, during, and after actions, meeting regulatory requirements for disclosure and reporting, and supporting due diligence and financial reporting through comprehensive corporate action analysis."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:ownership-and-capital-structure .

@@ -1,27 +1,3 @@
----
-title: >-
-  Contact Management
-summary: >-
-  Contact management focuses on identifying, tracking, and managing relationships with key individuals within customer accounts. This use case addresses identifying decision-makers and influencers, understanding contact roles and relationships, managing contacts across multiple accounts, maintaining accurate contact data, and analyzing contact networks to support sales effectiveness and account growth strategies.
-keywords:
-  - contact
-  - management
-  - focuses
-  - identifying
-  - tracking
-  - managing
-  - relationships
-  - with
-  - key
-  - individuals
-  - within
-  - customer
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in contact management:

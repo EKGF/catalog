@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:currencies a use-case:UseCase ;
+    annotation:slug "currencies" ;
+    rdfs:label "Currencies"@en ;
+    rdfs:comment "Currencies manages currency usage by entities including functional currency determination, currency conversions, exchange rates, and currency exposure analysis. This use case addresses tracking all currencies used by entities, connecting currencies to exchange rates and conversion factors, tracking currency usage and exchange rates over time, analyzing currency exposure and risk through relationship analysis, linking currencies to regulatory requirements and reporting obligations, connecting currencies to transactions and financial statements, and supporting financial reporting, risk management, and regulatory compliance through comprehensive currency management."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:supporting-information .

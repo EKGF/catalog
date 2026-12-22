@@ -1,27 +1,3 @@
----
-title: >-
-  Enterprise Fraud Detection
-summary: >-
-  Enterprise fraud detection identifies fraudulent patterns across multiple systems and time periods by analyzing relationships between entities, accounts, transactions, and locations. This use case addresses detecting cross-system fraud patterns, identifying fraud networks and rings, responding in real-time to prevent losses, adapting to evolving fraud patterns, handling massive transaction volumes, and maintaining low false positive rates through graph-based relationship analysis and network detection algorithms.
-keywords:
-  - enterprise
-  - fraud
-  - detection
-  - identifies
-  - fraudulent
-  - patterns
-  - multiple
-  - systems
-  - time
-  - periods
-  - analyzing
-  - relationships
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Modern fraud detection must:

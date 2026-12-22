@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:customer-risk-management a use-case:UseCase ;
+    annotation:slug "customer-risk-management" ;
+    rdfs:label "Risk Management"@en ;
+    rdfs:comment "Risk management integrates multiple risk factors including sanctions, PEPs, crime records, transaction patterns, and relationships to assess customer risk levels and determine appropriate due diligence measures. This use case addresses aggregating risk data from fragmented sources, maintaining dynamic risk profiles that evolve over time, applying consistent risk methodologies, understanding network risk propagation, enabling risk-based workflows, and providing explainable risk decisions with complete documentation for regulatory compliance."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:know-your-customer .

@@ -1,27 +1,3 @@
----
-title: >-
-  Compliance & Documentation
-summary: >-
-  Compliance and documentation manages regulatory compliance requirements, obligations, and documentation for entities across multiple jurisdictions, handling large volumes of documents and tracking compliance status and deadlines. This use case addresses connecting compliance requirements and activities across entities, linking documents to entities, transactions, and compliance requirements, tracking compliance status and document versions over time, linking entities to applicable regulations and jurisdictions, understanding how entity relationships affect compliance obligations, continuously monitoring compliance status, and supporting regulatory compliance, risk mitigation, and audit through comprehensive compliance and document management.
-keywords:
-  - compliance
-  - documentation
-  - manages
-  - regulatory
-  - requirements
-  - obligations
-  - entities
-  - multiple
-  - jurisdictions
-  - handling
-  - large
-  - volumes
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in compliance and

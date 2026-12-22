@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:contexts a use-case:UseCase ;
+    annotation:slug "contexts" ;
+    rdfs:label "Contexts"@en ;
+    rdfs:comment "Contexts capture environment-specific considerations (cloud, SaaS, OT/ICS) so cybersecurity capabilities can be applied consistently without duplicating content across the tree."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:cyber-security .

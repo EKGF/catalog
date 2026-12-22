@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:security-awareness-and-training a use-case:UseCase ;
+    annotation:slug "security-awareness-and-training" ;
+    rdfs:label "Security Awareness & Training"@en ;
+    rdfs:comment "Reduce human-driven security risk by building practical security awareness, role-based training, and feedback loops that improve everyday decisions and incident reporting."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:protect .

@@ -1,21 +1,3 @@
----
-title: >-
-  Security & Compliance Posture Visibility
-summary: >-
-  Provide a consolidated view of security and compliance posture across the technology estate so leadership can prioritize improvements and demonstrate progress with evidence.
-keywords:
-  - digital
-  - twin
-  - posture
-  - compliance
-  - visibility
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/govern/compliance-and-audit
-  - /cyber-security/govern/risk-management
----
-
 This use case connects posture signals (controls, exceptions,
 findings) to the services and business outcomes they affect, turning
 fragmented status reports into decision-ready insight.

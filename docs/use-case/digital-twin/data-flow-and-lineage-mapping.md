@@ -1,21 +1,3 @@
----
-title: >-
-  Data Flow & Lineage Mapping
-summary: >-
-  Understand how data moves and transforms across the organization so the business can manage exposure, respond to incidents, and meet regulatory and customer obligations with confidence.
-keywords:
-  - digital
-  - twin
-  - data
-  - flows
-  - lineage
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/govern/compliance-and-audit
-  - /cyber-security/protect/data-protection
----
-
 Knowing where data originates, where it moves, and how it is
 transformed is essential for both business control and risk
 management.

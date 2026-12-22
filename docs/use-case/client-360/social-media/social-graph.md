@@ -1,27 +1,3 @@
----
-title: >-
-  Social Graph
-summary: >-
-  Social graphs model relationships between people across social media platforms to understand who knows whom. This use case addresses platform fragmentation, privacy restrictions, cross-platform identity resolution, distinguishing genuine connections from bot networks, and analyzing network structure to identify influencers, optimize viral marketing, enable customer acquisition through social connections, and detect coordinated inauthentic behavior.
-keywords:
-  - social
-  - graph
-  - graphs
-  - model
-  - relationships
-  - between
-  - people
-  - media
-  - platforms
-  - understand
-  - knows
-  - whom
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations attempting to leverage social media face significant

@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:high-net-worth-individuals a use-case:UseCase ;
+    annotation:slug "high-net-worth-individuals" ;
+    rdfs:label "High Net Worth Individuals"@en ;
+    rdfs:comment "High net worth (HNW) individual monitoring requires contextual analysis of high-value transactions and lifestyle patterns to distinguish legitimate activity from suspicious behavior. This use case addresses reducing false positives from high-value purchases, understanding income sources and investment patterns, analyzing counterparty relationships, identifying money laundering networks, tracking behavioral changes over time, and enabling holistic multi-dimensional analysis that connects income sources, countries, investments, companies, and familial links."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:know-your-customer .

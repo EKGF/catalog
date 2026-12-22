@@ -1,27 +1,3 @@
----
-title: >-
-  Issued Capital
-summary: >-
-  Issued capital tracks the actual shares that have been issued to shareholders, distinguishing between authorized share capital and the portion that has been issued, and tracking multiple capital issuances over time with different share types and terms. This use case addresses tracking capital issuances with dates, prices, and terms, linking issued capital to shareholders and allocations, tracking issued capital changes over time, understanding how capital issuances affect ownership and control structures, meeting regulatory requirements for issued capital reporting, and supporting ownership analysis and valuation through comprehensive issuance data.
-keywords:
-  - issued
-  - capital
-  - tracks
-  - actual
-  - shares
-  - have
-  - been
-  - shareholders
-  - distinguishing
-  - between
-  - authorized
-  - share
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in issued capital management:

@@ -1,27 +1,3 @@
----
-title: >-
-  GDPR
-summary: >-
-  GDPR compliance ensures organizations meet European data protection requirements including data subject rights (access, rectification, erasure, portability), consent management, data minimization, and the right to be forgotten. This use case addresses managing fragmented customer data across systems, tracking complete data lifecycles from lead to customer, integrating data from all touchpoints and systems, maintaining audit trails, and enabling data discovery while respecting privacy rights and maintaining necessary compliance records.
-keywords:
-  - gdpr
-  - compliance
-  - ensures
-  - organizations
-  - meet
-  - european
-  - data
-  - protection
-  - requirements
-  - including
-  - subject
-  - rights
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in GDPR compliance:

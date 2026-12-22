@@ -1,20 +1,3 @@
----
-title: >-
-  Security Awareness & Training
-summary: >-
-  Reduce human-driven security risk by building practical security awareness, role-based training, and feedback loops that improve everyday decisions and incident reporting.
-keywords:
-  - cybersecurity
-  - awareness
-  - training
-  - phishing
-  - culture
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 People are part of every security control system. Awareness programs
 work best when they are role-based, measurable, and tied to real
 business processes.

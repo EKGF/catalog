@@ -1,20 +1,3 @@
----
-title: >-
-  Cyber Risk Management
-summary: >-
-  Manage cyber risk as a business risk by identifying key scenarios, assessing impact and likelihood, prioritizing treatments, and explicitly accepting or transferring residual risk.
-keywords:
-  - cybersecurity
-  - risk
-  - appetite
-  - scenarios
-  - mitigation
-is-part-of:
-  - ..
-is-used-in:
-  - /risk-management
----
-
 Cyber risk management helps the business decide where to invest, which
 risks to accept, and how to balance security controls with operational
 realities.

@@ -1,27 +1,3 @@
----
-title: >-
-  Account Management
-summary: >-
-  Account management focuses on building and maintaining relationships with key customer accounts, particularly in B2B contexts. This use case addresses the complexity of managing account hierarchies, understanding decision-making structures, coordinating multiple opportunities within accounts, and developing strategic account growth plans.
-keywords:
-  - account
-  - management
-  - focuses
-  - building
-  - maintaining
-  - relationships
-  - with
-  - key
-  - customer
-  - accounts
-  - particularly
-  - b2b
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in account management:

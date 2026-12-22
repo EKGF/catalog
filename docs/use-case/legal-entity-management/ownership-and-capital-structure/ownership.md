@@ -1,27 +1,3 @@
----
-title: >-
-  Ownership
-summary: >-
-  Ownership manages direct and indirect ownership relationships between shareholders and entities, tracking ownership changes over time and identifying ultimate beneficial owners through complex ownership chains. This use case addresses modeling complex ownership structures with multiple shareholders, traversing ownership chains to identify indirect and beneficial ownership, tracking ownership changes through transactions and corporate actions, linking ownership to regulatory requirements, and supporting risk assessment and due diligence through comprehensive ownership analysis.
-keywords:
-  - ownership
-  - manages
-  - direct
-  - indirect
-  - relationships
-  - between
-  - shareholders
-  - entities
-  - tracking
-  - changes
-  - over
-  - time
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in ownership management:

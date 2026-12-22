@@ -1,27 +1,3 @@
----
-title: >-
-  Shares
-summary: >-
-  Shares manages the different types and classes of shares issued by entities, tracking their rights (voting, dividend, liquidation), ownership, and how they affect ownership and control structures. This use case addresses managing multiple share classes with different rights, tracking share ownership across shareholders and time periods, modeling share rights and their implications, connecting shares to corporate actions, meeting regulatory requirements for share reporting, and supporting ownership analysis and corporate governance through comprehensive share information.
-keywords:
-  - shares
-  - manages
-  - different
-  - types
-  - classes
-  - issued
-  - entities
-  - tracking
-  - rights
-  - voting
-  - dividend
-  - liquidation
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in shares management:

@@ -1,27 +1,3 @@
----
-title: >-
-  Know Your Customer
-summary: >-
-  Know Your Customer (KYC) encompasses the processes for verifying customer identity, assessing risk, and ensuring regulatory compliance throughout the customer lifecycle. This use case addresses managing complex multi-jurisdictional requirements, verifying identities across channels, conducting risk assessments based on geography and relationships, continuously monitoring customer activities for suspicious behavior, reducing false positive alerts, and maintaining accurate customer information across systems for compliance reporting.
-keywords:
-  - know
-  - customer
-  - kyc
-  - encompasses
-  - processes
-  - verifying
-  - identity
-  - assessing
-  - risk
-  - ensuring
-  - regulatory
-  - compliance
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in KYC management:

@@ -1,22 +1,3 @@
----
-title: >-
-  Third-Party & Supply Chain Security Risk
-summary: >-
-  Reduce exposure introduced by suppliers, partners, and outsourced services by assessing risk, setting requirements, monitoring changes, and managing security incidents across the supply chain.
-keywords:
-  - cybersecurity
-  - third-party
-  - supply-chain
-  - vendor
-  - due-diligence
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /supply-chain-management
----
-
 Many critical services depend on third parties (SaaS, managed
 services, software suppliers). This use case ensures the business
 understands and manages that dependency risk.

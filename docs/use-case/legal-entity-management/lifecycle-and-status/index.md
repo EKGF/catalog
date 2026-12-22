@@ -1,27 +1,3 @@
----
-title: >-
-  Lifecycle & Status
-summary: >-
-  Lifecycle and status manages entity statuses and lifecycle stages including active, inactive, dissolved, and liquidated states across multiple jurisdictions. This use case addresses tracking entity progression through lifecycle stages over time, managing complex dissolution and liquidation procedures, maintaining historical records of status and lifecycle changes, linking lifecycle and status to regulatory requirements, understanding how entity relationships affect lifecycle and status, and supporting risk mitigation, portfolio management, and due diligence through comprehensive lifecycle and status tracking.
-keywords:
-  - lifecycle
-  - status
-  - manages
-  - entity
-  - statuses
-  - stages
-  - including
-  - active
-  - inactive
-  - dissolved
-  - liquidated
-  - states
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in lifecycle and status

@@ -1,27 +1,3 @@
----
-title: >-
-  High Net Worth Individuals
-summary: >-
-  High net worth (HNW) individual monitoring requires contextual analysis of high-value transactions and lifestyle patterns to distinguish legitimate activity from suspicious behavior. This use case addresses reducing false positives from high-value purchases, understanding income sources and investment patterns, analyzing counterparty relationships, identifying money laundering networks, tracking behavioral changes over time, and enabling holistic multi-dimensional analysis that connects income sources, countries, investments, companies, and familial links.
-keywords:
-  - high
-  - net
-  - worth
-  - individuals
-  - hnw
-  - individual
-  - monitoring
-  - requires
-  - contextual
-  - analysis
-  - high-value
-  - transactions
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in monitoring HNW

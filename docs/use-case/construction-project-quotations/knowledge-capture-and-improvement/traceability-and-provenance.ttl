@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:traceability-and-provenance a use-case:UseCase ;
+    annotation:slug "traceability-and-provenance" ;
+    rdfs:label "Traceability & Provenance"@en ;
+    rdfs:comment "Traceability and provenance makes every number and claim in the quotation explainable by tracking what source it came from, which version, who approved it, and what downstream artifacts it affected. This use case automatically attaches citations at page and section level using GenAI, maintains a graph of dependencies through EKG, generates audit-ready explanations on demand, and provides end-to-end lineage with reproducible calculation and decision histories."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:knowledge-capture-and-improvement .

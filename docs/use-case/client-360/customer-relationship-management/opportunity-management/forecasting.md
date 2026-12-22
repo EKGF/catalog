@@ -1,27 +1,3 @@
----
-title: >-
-  Forecasting
-summary: >-
-  Sales forecasting predicts future revenue by analyzing opportunity pipelines, win probabilities, historical patterns, and account characteristics. This use case enables organizations to generate accurate revenue forecasts across different scenarios (commit, best case, worst case), aggregate forecasts by territory and product, and improve forecast accuracy by incorporating relationship analysis, account insights, and market factors.
-keywords:
-  - forecasting
-  - sales
-  - predicts
-  - future
-  - revenue
-  - analyzing
-  - opportunity
-  - pipelines
-  - win
-  - probabilities
-  - historical
-  - patterns
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in sales forecasting:

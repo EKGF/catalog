@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:business-connections a use-case:UseCase ;
+    annotation:slug "business-connections" ;
+    rdfs:label "Business Connections"@en ;
+    rdfs:comment "Business connections model corporate relationships including parent-subsidiary structures, joint ventures, partnerships, supply chains, and beneficial ownership networks. This use case addresses mapping complex corporate structures, tracking evolving relationships through mergers and acquisitions, identifying hidden risks and conflicts of interest, understanding influence networks and decision-making power, and integrating business relationship data across CRM, legal, compliance, and transaction systems."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:relationships-and-connections .

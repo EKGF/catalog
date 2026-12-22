@@ -1,27 +1,3 @@
----
-title: >-
-  Countries
-summary: >-
-  Country reference data in the Client 360/KYC context provides geographic risk classification, regulatory requirements understanding, and sanctions tracking for customer risk assessment. This use case addresses maintaining country risk ratings for AML and sanctions purposes, understanding dynamic country risk levels, ensuring consistent country data across systems, tracking sanctions implications, and using country relationships for geographic risk analysis and PEP screening.
-keywords:
-  - countries
-  - country
-  - reference
-  - data
-  - client
-  - kyc
-  - context
-  - provides
-  - geographic
-  - risk
-  - classification
-  - regulatory
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Country reference data provides geographic risk classification,
 regulatory requirements understanding, and sanctions tracking that is
 used across multiple use cases including

@@ -1,27 +1,3 @@
----
-title: >-
-  Directorships
-summary: >-
-  Directorships manages the relationships between individuals serving as directors and the entities they govern, handling different director roles (executive, non-executive, independent, chairman) and tracking appointments, resignations, and role changes over time. This use case addresses identifying directors serving on multiple entities, detecting potential conflicts of interest, ensuring compliance with director qualification and independence requirements, understanding director networks, and supporting corporate governance and due diligence through comprehensive director information.
-keywords:
-  - directorships
-  - manages
-  - relationships
-  - between
-  - individuals
-  - serving
-  - directors
-  - entities
-  - govern
-  - handling
-  - different
-  - director
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in directorships management:

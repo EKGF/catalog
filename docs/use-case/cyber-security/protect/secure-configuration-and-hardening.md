@@ -1,22 +1,3 @@
----
-title: >-
-  Secure Configuration & Hardening
-summary: >-
-  Establish secure-by-default configurations and prevent drift so systems and services consistently meet baseline security requirements across environments.
-keywords:
-  - cybersecurity
-  - configuration
-  - hardening
-  - baselines
-  - drift
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Misconfiguration is a frequent cause of incidents. This use case
 focuses on setting clear baselines and ensuring they remain in place
 as environments change.

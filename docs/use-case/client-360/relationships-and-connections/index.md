@@ -1,27 +1,3 @@
----
-title: >-
-  Relationships & Connections
-summary: >-
-  Relationships and connections encompass the comprehensive modeling and analysis of customer relationships across multiple domains including business, family, social, and political connections. This use case addresses discovering hidden relationships, tracking relationship evolution over time, understanding network effects and risk propagation, meeting regulatory compliance requirements for related party identification, and balancing relationship analysis with privacy concerns.
-keywords:
-  - relationships
-  - connections
-  - encompass
-  - comprehensive
-  - modeling
-  - analysis
-  - customer
-  - multiple
-  - domains
-  - including
-  - business
-  - family
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in relationship management:

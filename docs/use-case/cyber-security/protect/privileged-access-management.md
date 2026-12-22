@@ -1,22 +1,3 @@
----
-title: >-
-  Privileged Access Management (PAM)
-summary: >-
-  Control and monitor high-risk privileged access so administrative actions are justified, time-bound, and traceable, reducing the likelihood and impact of misuse.
-keywords:
-  - cybersecurity
-  - pam
-  - privileged
-  - admin
-  - access
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Privileged accounts can bypass normal controls and cause outsized
 business impact. PAM focuses on making privileged access rare,
 controlled, and auditable.

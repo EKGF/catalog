@@ -1,20 +1,3 @@
----
-title: >-
-  Anomaly & Behavior Detection
-summary: >-
-  Detect suspicious activity by spotting unusual behavior across users, systems, and data flows, complementing rule-based monitoring with risk-aware anomaly detection.
-keywords:
-  - cybersecurity
-  - anomaly
-  - behavior
-  - ueba
-  - insider
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Anomaly and behavior detection helps identify threats that don’t match
 known patterns. It is most useful when aligned to business context and
 governed to avoid privacy and fairness issues.

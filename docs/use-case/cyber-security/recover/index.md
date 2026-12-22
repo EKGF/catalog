@@ -1,20 +1,3 @@
----
-title: >-
-  Recover (Cybersecurity Recovery)
-summary: >-
-  Recover ensures the organization can restore services and data after a security incident, validate integrity, and improve resilience based on lessons learned.
-keywords:
-  - cybersecurity
-  - recover
-  - recovery
-  - resilience
-  - continuity
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Recovery is where business continuity commitments are proven: how
 quickly and safely critical services can return to normal.
 

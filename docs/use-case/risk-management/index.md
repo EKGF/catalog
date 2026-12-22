@@ -1,27 +1,3 @@
----
-title: >-
-  Enterprise Risk & Compliance Management
-summary: >-
-  Enterprise risk and compliance management monitors compliance across multiple regulatory requirements, understands relationships between regulations and business processes, tracks data lineage for compliance reporting, and manages risk across business units and jurisdictions. This use case addresses modeling regulatory requirements semantically, providing cross-system visibility, enabling automated compliance reporting, responding to regulatory changes in real-time, and providing complete audit trails and evidence for compliance demonstrations.
-keywords:
-  - enterprise
-  - risk
-  - compliance
-  - management
-  - monitors
-  - multiple
-  - regulatory
-  - requirements
-  - understands
-  - relationships
-  - between
-  - regulations
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Modern risk and compliance management must:

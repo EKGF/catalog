@@ -23,7 +23,7 @@ organizations.
 Today, the example use case tree shows the kinds of use cases the
 Catalog aims to share.
 
-[Explore the example use case tree](use-case/index.md)
+[Explore the example use case tree](https://ekgf.org/catalog/uc/)
 [See what we plan to share](#what-the-catalog-aims-to-share)
 
 ## What the Catalog aims to share
@@ -87,3 +87,17 @@ for legal entities, addresses, and jurisdictions. Explore the reference
 data and shared concepts behind those records.
 
 [Explore core record management](use-case/core-record-management/index.md)
+
+## Strategic use cases
+
+Strategic use cases represent high-level, enterprise-spanning
+capabilities that demonstrate the transformative power of Enterprise
+Knowledge Graphs. They enable and enhance other, more specialized use
+cases across the organization.
+
+- [Digital Twin / Connected Inventory](use-case/digital-twin/index.md)
+- [Client 360](use-case/client-360/index.md)
+- [Real-time Fraud Detection](use-case/fraud-detection/index.md)
+- [Real-time Enterprise Risk Management](use-case/risk-management/index.md)
+- [Cybersecurity](use-case/cyber-security/index.md)
+- [Organization Management](use-case/organization-management/index.md)

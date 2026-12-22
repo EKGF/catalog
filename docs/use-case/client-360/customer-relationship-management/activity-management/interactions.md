@@ -1,27 +1,3 @@
----
-title: >-
-  Interactions
-summary: >-
-  Interactions capture and track all touchpoints between an organization and its customers across multiple channels including email, phone, meetings, events, and social media. This use case enables comprehensive visibility into customer engagement by unifying interaction data from disparate systems, understanding interaction context through relationships to accounts and opportunities, and analyzing interaction patterns to measure engagement effectiveness and relationship strength.
-keywords:
-  - interactions
-  - capture
-  - track
-  - all
-  - touchpoints
-  - between
-  - organization
-  - customers
-  - multiple
-  - channels
-  - including
-  - email
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in interaction management:

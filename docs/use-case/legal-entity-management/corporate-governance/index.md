@@ -1,27 +1,3 @@
----
-title: >-
-  Corporate Governance
-summary: >-
-  Corporate governance manages the structures, processes, and relationships that govern how entities are directed and controlled, including boards, committees, directors, officers, and reporting lines. This use case addresses modeling complex governance structures, tracking governance changes over time, understanding relationships between directors and entities, identifying conflicts of interest, ensuring compliance with regulatory requirements, and supporting effective corporate governance across entity portfolios.
-keywords:
-  - corporate
-  - governance
-  - manages
-  - structures
-  - processes
-  - relationships
-  - govern
-  - entities
-  - directed
-  - controlled
-  - including
-  - boards
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in corporate governance

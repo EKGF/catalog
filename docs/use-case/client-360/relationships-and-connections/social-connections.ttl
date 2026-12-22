@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:social-connections a use-case:UseCase ;
+    annotation:slug "social-connections" ;
+    rdfs:label "Social Connections"@en ;
+    rdfs:comment "Social connections model relationships between customers revealed through interactions, referrals, social media, and shared activities. This use case addresses discovering unstructured social relationships, managing privacy concerns, distinguishing meaningful relationships from casual connections, detecting fake or fraudulent networks, integrating cross-platform social data, and leveraging social networks for fraud detection, referral optimization, risk assessment, and customer acquisition."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:relationships-and-connections .

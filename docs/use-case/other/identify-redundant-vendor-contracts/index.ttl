@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:identify-redundant-vendor-contracts a use-case:UseCase ;
+    annotation:slug "identify-redundant-vendor-contracts" ;
+    rdfs:label "Identify Redundant Vendor Contracts"@en ;
+    rdfs:comment "Identify redundant vendor contracts analyzes vendor contract portfolios to identify overlapping, duplicate, or redundant contracts that can be consolidated to reduce costs and simplify vendor management. This use case is currently work in progress and is mentioned in the EKG Matrix Plot and KGI Value article."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:other .

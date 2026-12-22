@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:pricing-strategy-margin-markups a use-case:UseCase ;
+    annotation:slug "pricing-strategy-margin-markups" ;
+    rdfs:label "Pricing Strategy (Margin/Markups)"@en ;
+    rdfs:comment "Pricing strategy converts cost estimates into bid prices by applying markups, margin targets, commercial terms, and competitive strategy while preserving a clear audit trail of what changed and why. This use case connects pricing decisions to risks, terms, and historical outcomes using EKG relationships, generates negotiation-ready narratives with citations to evidence and assumptions using GenAI, and provides margin analysis with sensitivity ranges and pricing rationale."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:estimating-and-pricing .

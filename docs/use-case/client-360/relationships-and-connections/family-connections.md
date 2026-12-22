@@ -1,27 +1,3 @@
----
-title: >-
-  Family Connections
-summary: >-
-  Family connections model relationships between family members including marriages, divorces, parent-child relationships, siblings, guardianships, and power of attorney arrangements. This use case addresses balancing privacy regulations with KYC/AML requirements, discovering hidden family relationships, understanding household dynamics and cross-generational wealth transfer, identifying risk contagion through family networks, and enabling holistic family office services and fraud prevention.
-keywords:
-  - family
-  - connections
-  - model
-  - relationships
-  - between
-  - members
-  - including
-  - marriages
-  - divorces
-  - parent-child
-  - siblings
-  - guardianships
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions and enterprises face significant challenges:

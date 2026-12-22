@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:estimate-vs-actual-and-lessons-learned a use-case:UseCase ;
+    annotation:slug "estimate-vs-actual-and-lessons-learned" ;
+    rdfs:label "Estimate vs Actual & Lessons Learned"@en ;
+    rdfs:comment "Estimate vs actual and lessons learned closes the feedback loop by comparing bid assumptions and estimated costs against actual project outcomes, explaining variances, and feeding validated insights back into cost libraries and SME knowledge. This use case aligns actuals to the original WBS/BoQ using EKG relationships, explains drivers of variance with traceable evidence using GenAI, updates unit rates and productivity factors, and maintains governed improvements for reuse in future quotations."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:knowledge-capture-and-improvement .

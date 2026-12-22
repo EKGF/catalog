@@ -1,27 +1,3 @@
----
-title: >-
-  Legal Entity Management
-summary: >-
-  Legal Entity Management provides comprehensive information about corporate entities including legal structures, ownership, capital structure, corporate governance, financial information, lifecycle status, and compliance. This use case serves as a foundational data source for Client 360, CRM, and Vendor Management, enabling organizations to understand entity hierarchies, beneficial ownership, corporate actions, financial positions, and regulatory compliance across multiple jurisdictions.
-keywords:
-  - legal
-  - entity
-  - management
-  - provides
-  - comprehensive
-  - information
-  - corporate
-  - entities
-  - including
-  - structures
-  - ownership
-  - capital
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## Components
 
 ### Identification & Registration

@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Contracts
-summary: >-
-  Vendor contract management encompasses the creation, execution, monitoring, and renewal of supplier agreements. This use case addresses managing complex multi-term contracts, tracking compliance with contractual obligations, coordinating contract renewals and renegotiations, integrating contract data with vendor performance metrics, and understanding legal entity structures of contract parties.
-keywords:
-  - vendor
-  - contracts
-  - contract
-  - management
-  - encompasses
-  - creation
-  - execution
-  - monitoring
-  - renewal
-  - supplier
-  - agreements
-  - this
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor contract

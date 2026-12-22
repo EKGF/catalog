@@ -1,27 +1,3 @@
----
-title: >-
-  Crime Records
-summary: >-
-  Crime records screening checks customers against criminal databases from multiple jurisdictions to identify individuals with criminal histories that may pose financial or reputational risks. This use case addresses managing fragmented data sources across jurisdictions, reducing false positives through enhanced entity resolution, handling privacy and legal restrictions, interpreting crime relevance to financial risk, and maintaining continuous monitoring as records are updated or expunged.
-keywords:
-  - crime
-  - records
-  - screening
-  - checks
-  - customers
-  - against
-  - criminal
-  - databases
-  - multiple
-  - jurisdictions
-  - identify
-  - individuals
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face numerous challenges when screening crime records:

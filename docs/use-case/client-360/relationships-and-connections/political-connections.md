@@ -1,27 +1,3 @@
----
-title: >-
-  Political Connections
-summary: >-
-  Political connections identify and analyze relationships to politically exposed persons (PEPs) and their family members and close associates to meet regulatory compliance requirements and mitigate corruption and money laundering risks. This use case addresses navigating varying PEP definitions across jurisdictions, identifying indirect connections through family and business relationships, tracking dynamic political positions over time, reducing false positives through contextual analysis, and maintaining continuous monitoring as political positions change.
-keywords:
-  - political
-  - connections
-  - identify
-  - analyze
-  - relationships
-  - politically
-  - exposed
-  - persons
-  - peps
-  - family
-  - members
-  - close
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions and enterprises must navigate complex

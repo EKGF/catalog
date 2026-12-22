@@ -1,0 +1,13 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:identity-and-access-management a use-case:UseCase ;
+    annotation:slug "identity-and-access-management" ;
+    rdfs:label "Identity & Access Management (IAM)"@en ;
+    rdfs:comment "Ensure the right people and systems have the right access to the right resources, at the right time, with clear accountability and auditable decision-making."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:protect ;
+    use-case:usedIn id:cloud ,
+        id:saas .

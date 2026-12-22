@@ -1,22 +1,3 @@
----
-title: >-
-  Security Architecture & Standards
-summary: >-
-  Provide security architecture guidance and reusable standards so product teams can design solutions that meet security requirements without re-litigating decisions for every project.
-keywords:
-  - cybersecurity
-  - architecture
-  - standards
-  - patterns
-  - exceptions
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Security architecture and standards help the business scale security
 by making secure-by-default design the easiest path for delivery
 teams.

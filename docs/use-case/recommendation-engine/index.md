@@ -1,27 +1,3 @@
----
-title: >-
-  Recommendation Engine
-summary: >-
-  Recommendation engines analyze user behavior, content relationships, and social signals to deliver personalized suggestions for products, services, or content. This use case enables organizations to increase engagement and conversion by understanding complex, multi-dimensional relationships between users, items, and behaviors that evolve over time.
-keywords:
-  - recommendation
-  - engine
-  - engines
-  - analyze
-  - user
-  - behavior
-  - content
-  - relationships
-  - social
-  - signals
-  - deliver
-  - personalized
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Modern recommendation systems need to:

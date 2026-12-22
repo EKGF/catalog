@@ -1,20 +1,3 @@
----
-title: >-
-  Technology Estate Inventory
-summary: >-
-  Create and maintain an authoritative inventory of systems, applications, platforms, and services with clear ownership and criticality so the business can make faster, better-informed decisions.
-keywords:
-  - digital
-  - twin
-  - inventory
-  - ownership
-  - criticality
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/identify
----
-
 An authoritative inventory helps answer basic but high-impact
 questions: What do we run? Who owns it? How critical is it? What
 depends on it?

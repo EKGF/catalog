@@ -1,0 +1,13 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:application-and-api-security a use-case:UseCase ;
+    annotation:slug "application-and-api-security" ;
+    rdfs:label "Application & API Security"@en ;
+    rdfs:comment "Reduce business risk from software flaws by building security into how applications and APIs are designed, changed, and operated across their lifecycle."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:protect ;
+    use-case:usedIn id:cloud ,
+        id:saas .

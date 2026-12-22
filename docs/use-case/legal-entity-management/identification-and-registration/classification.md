@@ -1,27 +1,3 @@
----
-title: >-
-  Classification
-summary: >-
-  Classification manages entity classifications using multiple taxonomies (NAICS, SIC, GICS) across different dimensions, handling hierarchical classification structures and temporal changes as entities evolve and classification systems update. This use case addresses managing multiple classification systems, standardizing classifications across entity portfolios, linking classifications to regulatory requirements and reporting obligations, tracking classification changes over time, and supporting risk assessment and strategic insights through classification analysis.
-keywords:
-  - classification
-  - manages
-  - entity
-  - classifications
-  - using
-  - multiple
-  - taxonomies
-  - naics
-  - sic
-  - gics
-  - different
-  - dimensions
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in entity classification management:

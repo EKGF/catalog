@@ -1,22 +1,3 @@
----
-title: >-
-  Logging & Telemetry
-summary: >-
-  Establish consistent, trustworthy logging and telemetry so the business can detect threats, investigate incidents, and demonstrate control effectiveness without gaps or guesswork.
-keywords:
-  - cybersecurity
-  - logging
-  - telemetry
-  - evidence
-  - monitoring
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Logging and telemetry provide the evidence layer for security
 decisions: what happened, where, when, and who was affected. Without
 consistent telemetry, monitoring and investigations become slow and

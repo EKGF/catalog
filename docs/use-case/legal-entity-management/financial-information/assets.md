@@ -1,27 +1,3 @@
----
-title: >-
-  Assets
-summary: >-
-  Assets manages entity assets including various asset types with different characteristics, valuation methods, ownership, liens, and encumbrances. This use case addresses connecting all entity assets across systems and time periods, tracking asset values, ownership, and changes over time, linking assets to valuation methods, assumptions, and results, modeling depreciation, amortization, and impairment schedules, understanding asset relationships across entity networks, assessing asset-related risks through relationship analysis, and supporting financial reporting, risk assessment, and valuation through comprehensive asset management.
-keywords:
-  - assets
-  - manages
-  - entity
-  - including
-  - various
-  - asset
-  - types
-  - with
-  - different
-  - characteristics
-  - valuation
-  - methods
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in asset management:

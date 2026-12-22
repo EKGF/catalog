@@ -1,27 +1,3 @@
----
-title: >-
-  Social Connections
-summary: >-
-  Social connections model relationships between customers revealed through interactions, referrals, social media, and shared activities. This use case addresses discovering unstructured social relationships, managing privacy concerns, distinguishing meaningful relationships from casual connections, detecting fake or fraudulent networks, integrating cross-platform social data, and leveraging social networks for fraud detection, referral optimization, risk assessment, and customer acquisition.
-keywords:
-  - social
-  - connections
-  - model
-  - relationships
-  - between
-  - customers
-  - revealed
-  - through
-  - interactions
-  - referrals
-  - media
-  - shared
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations need to understand social networks but face obstacles:

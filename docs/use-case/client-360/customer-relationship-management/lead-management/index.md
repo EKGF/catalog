@@ -1,27 +1,3 @@
----
-title: >-
-  Lead Management
-summary: >-
-  Lead management encompasses the processes for capturing, scoring, qualifying, and nurturing potential customers from initial interest through to qualified sales opportunities. This use case addresses managing high volumes of leads from multiple sources, distinguishing qualified from unqualified leads, understanding B2B legal entity structures for proper qualification, tracking marketing attribution, and maintaining engagement with leads over time through automated nurturing workflows.
-keywords:
-  - lead
-  - management
-  - encompasses
-  - processes
-  - capturing
-  - scoring
-  - qualifying
-  - nurturing
-  - potential
-  - customers
-  - initial
-  - interest
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in lead management:

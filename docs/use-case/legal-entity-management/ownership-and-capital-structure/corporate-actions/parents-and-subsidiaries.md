@@ -1,27 +1,3 @@
----
-title: >-
-  Parents & Subsidiaries
-summary: >-
-  Parents and subsidiaries manages parent-subsidiary relationships and hierarchies, determining control relationships beyond simple ownership percentages and tracking how these relationships change through M&A, divestitures, and reorganizations. This use case addresses modeling complex multi-level parent-subsidiary hierarchies, traversing hierarchies to identify all relationships, understanding consolidation requirements for financial reporting, tracking relationship changes over time, meeting regulatory requirements for parent-subsidiary disclosure, and supporting consolidated reporting and risk assessment through comprehensive relationship understanding.
-keywords:
-  - parents
-  - subsidiaries
-  - manages
-  - parent-subsidiary
-  - relationships
-  - hierarchies
-  - determining
-  - control
-  - beyond
-  - simple
-  - ownership
-  - percentages
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in parent-subsidiary relationship

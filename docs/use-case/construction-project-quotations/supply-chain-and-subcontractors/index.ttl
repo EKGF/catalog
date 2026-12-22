@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:supply-chain-and-subcontractors a use-case:UseCase ;
+    annotation:slug "supply-chain-and-subcontractors" ;
+    rdfs:label "Supply Chain & Subcontractors"@en ;
+    rdfs:comment "Supply chain and subcontractors encompasses the processes for managing supplier relationships, material pricing, subcontractor engagement, and bid comparison to ensure competitive and reliable supply chain solutions. This includes soliciting supplier RFQs and managing material pricing, creating subcontractor scope packages, soliciting and comparing subcontractor bids, and bid leveling to ensure fair comparison across different bid formats and assumptions."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:construction-project-quotations .

@@ -1,20 +1,3 @@
----
-title: >-
-  Detection Engineering
-summary: >-
-  Build and maintain detection content as a managed lifecycle so monitoring stays effective as threats, systems, and business priorities evolve.
-keywords:
-  - cybersecurity
-  - detection
-  - engineering
-  - coverage
-  - tuning
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Detections are business decisions encoded into monitoring logic: what
 signals matter, what risk they represent, and what response they
 should trigger.

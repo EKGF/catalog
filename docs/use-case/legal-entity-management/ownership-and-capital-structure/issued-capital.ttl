@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:issued-capital a use-case:UseCase ;
+    annotation:slug "issued-capital" ;
+    rdfs:label "Issued Capital"@en ;
+    rdfs:comment "Issued capital tracks the actual shares that have been issued to shareholders, distinguishing between authorized share capital and the portion that has been issued, and tracking multiple capital issuances over time with different share types and terms. This use case addresses tracking capital issuances with dates, prices, and terms, linking issued capital to shareholders and allocations, tracking issued capital changes over time, understanding how capital issuances affect ownership and control structures, meeting regulatory requirements for issued capital reporting, and supporting ownership analysis and valuation through comprehensive issuance data."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:ownership-and-capital-structure .

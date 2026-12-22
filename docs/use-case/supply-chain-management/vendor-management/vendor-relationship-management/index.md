@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Relationship Management
-summary: >-
-  Vendor relationship management focuses on maintaining and optimizing ongoing supplier relationships through performance monitoring, contract management, issue resolution, and strategic partnership development. This use case enables organizations to track vendor performance across multiple dimensions, manage complex multi-contract relationships, coordinate across business units, and develop strategic vendor management strategies based on comprehensive relationship insights.
-keywords:
-  - vendor
-  - relationship
-  - management
-  - focuses
-  - maintaining
-  - optimizing
-  - ongoing
-  - supplier
-  - relationships
-  - through
-  - performance
-  - monitoring
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor relationship

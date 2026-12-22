@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:directorships a use-case:UseCase ;
+    annotation:slug "directorships" ;
+    rdfs:label "Directorships"@en ;
+    rdfs:comment "Directorships manages the relationships between individuals serving as directors and the entities they govern, handling different director roles (executive, non-executive, independent, chairman) and tracking appointments, resignations, and role changes over time. This use case addresses identifying directors serving on multiple entities, detecting potential conflicts of interest, ensuring compliance with director qualification and independence requirements, understanding director networks, and supporting corporate governance and due diligence through comprehensive director information."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:corporate-governance .

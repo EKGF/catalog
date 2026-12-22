@@ -1,27 +1,3 @@
----
-title: >-
-  Customer Relationship Management
-summary: >-
-  Customer Relationship Management (CRM) encompasses the processes and systems for managing interactions with customers throughout their lifecycle, from initial lead qualification through ongoing account management. This use case addresses the complexity of B2B account hierarchies, contact relationship networks, multi-touchpoint interaction tracking, sales pipeline management, and forecasting, with particular emphasis on integrating legal entity information to understand corporate customer structures and relationships.
-keywords:
-  - customer
-  - relationship
-  - management
-  - crm
-  - encompasses
-  - processes
-  - systems
-  - managing
-  - interactions
-  - with
-  - customers
-  - throughout
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in CRM:

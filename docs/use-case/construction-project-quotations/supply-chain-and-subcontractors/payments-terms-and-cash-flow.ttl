@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:payments-terms-and-cash-flow a use-case:UseCase ;
+    annotation:slug "payments-terms-and-cash-flow" ;
+    rdfs:label "Payments, Terms & Cash Flow"@en ;
+    rdfs:comment "Payments, terms, and cash flow connects supplier payment terms, subcontractor billing schedules, retention, and client payment milestones to the estimate and execution plan so pricing decisions reflect working capital constraints. This use case uses EKG to link contracts, invoices, pay applications, delivery/acceptance events, and project milestones, enabling scenario analysis of “when do we pay vs when do we get paid” and highlighting funding and liquidity risks early."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:supply-chain-and-subcontractors .

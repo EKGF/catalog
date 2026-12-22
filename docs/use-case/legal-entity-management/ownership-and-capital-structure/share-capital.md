@@ -1,27 +1,3 @@
----
-title: >-
-  Share Capital
-summary: >-
-  Share capital manages the authorized and issued share capital of entities, including different share classes with varying par values, rights, and characteristics. This use case addresses distinguishing between authorized and issued share capital, tracking share capital changes over time through amendments and corporate actions, modeling complex capital structures with multiple share classes, understanding how share capital affects ownership and control, meeting regulatory requirements for share capital reporting, and supporting corporate finance decisions and due diligence through comprehensive capital structure information.
-keywords:
-  - share
-  - capital
-  - manages
-  - authorized
-  - issued
-  - entities
-  - including
-  - different
-  - classes
-  - with
-  - varying
-  - par
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in share capital management:

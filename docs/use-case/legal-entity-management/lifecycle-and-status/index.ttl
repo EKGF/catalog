@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:lifecycle-and-status a use-case:UseCase ;
+    annotation:slug "lifecycle-and-status" ;
+    rdfs:label "Lifecycle & Status"@en ;
+    rdfs:comment "Lifecycle and status manages entity statuses and lifecycle stages including active, inactive, dissolved, and liquidated states across multiple jurisdictions. This use case addresses tracking entity progression through lifecycle stages over time, managing complex dissolution and liquidation procedures, maintaining historical records of status and lifecycle changes, linking lifecycle and status to regulatory requirements, understanding how entity relationships affect lifecycle and status, and supporting risk mitigation, portfolio management, and due diligence through comprehensive lifecycle and status tracking."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:legal-entity-management .

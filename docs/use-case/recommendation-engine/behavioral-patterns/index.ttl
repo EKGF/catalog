@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:behavioral-patterns a use-case:UseCase ;
+    annotation:slug "behavioral-patterns" ;
+    rdfs:label "Behavioral Patterns"@en ;
+    rdfs:comment "Behavioral patterns analyze user actions such as purchases, views, clicks, and shares to infer preferences and generate recommendations. This use case addresses tracking diverse behaviors across channels, understanding behavioral sequences and temporal evolution, distinguishing exploratory from intentional behaviors, and combining behavioral signals from multiple sources to create personalized recommendations that adapt in real-time."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:recommendation-engine .

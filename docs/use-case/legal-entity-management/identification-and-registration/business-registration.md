@@ -1,27 +1,3 @@
----
-title: >-
-  Business Registration
-summary: >-
-  Business registration manages entity registrations across multiple jurisdictions, handling different types of registrations (incorporation, business license, tax registration) with varying requirements and renewal cycles. This use case addresses tracking registration status and changes over time, managing renewals and expiration dates, linking registrations to entities and regulatory authorities, maintaining registration documents and certificates, and ensuring entities maintain valid registrations for legal compliance and risk mitigation.
-keywords:
-  - business
-  - registration
-  - manages
-  - entity
-  - registrations
-  - multiple
-  - jurisdictions
-  - handling
-  - different
-  - types
-  - incorporation
-  - license
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in business registration management:

@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Management
-summary: >-
-  Vendor management encompasses the end-to-end processes for selecting, onboarding, managing relationships with, and offboarding suppliers. This use case addresses the complexity of understanding vendor legal entity structures, managing multi-contract relationships, monitoring performance, assessing risks, and ensuring regulatory compliance, particularly for organizations in regulated industries where vendor vetting requirements mirror customer KYC standards.
-keywords:
-  - vendor
-  - management
-  - encompasses
-  - end-to-end
-  - processes
-  - selecting
-  - onboarding
-  - managing
-  - relationships
-  - with
-  - offboarding
-  - suppliers
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor management:

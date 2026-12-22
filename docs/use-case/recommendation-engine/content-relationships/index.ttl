@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:content-relationships a use-case:UseCase ;
+    annotation:slug "content-relationships" ;
+    rdfs:label "Content Relationships"@en ;
+    rdfs:comment "Content relationships model semantic similarities and connections between content items, topics, and categories to enable content-based recommendations. This use case addresses understanding content meaning beyond keywords, modeling multi-dimensional content attributes, handling new content with limited interaction history, and balancing similarity with diversity in recommendations through semantic understanding enabled by ontologies and graph structures."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:recommendation-engine .

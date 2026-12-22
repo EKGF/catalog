@@ -2,8 +2,7 @@
 
 Build the website and companion PDF with `make docs-build`.
 The GraphArch configuration is in `.grapharch/project.ttl` and source
-documents are under `docs/`. GraphArch generates use-case trees from
-relationships defined in use-case frontmatter.
-See [DIAGRAMS.md](DIAGRAMS.md) for the diagram
-conventions and [CONTRIBUTING.md](.github/CONTRIBUTING.md) for contribution
-guidance.
+documents are under `docs/`. Each use case is a Turtle file with a
+Markdown file of the same name beside it; the [README](README.md) says how
+to describe one. See [CONTRIBUTING.md](.github/CONTRIBUTING.md) for
+contribution guidance.

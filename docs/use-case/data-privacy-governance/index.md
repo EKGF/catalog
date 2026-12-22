@@ -1,27 +1,3 @@
----
-title: >-
-  Data Privacy & Governance
-summary: >-
-  Data privacy and governance ensures compliance with privacy regulations by tracking personal data across all systems, understanding data lineage from collection to deletion, managing consent and sharing agreements, and responding to data subject requests. This use case addresses automatic lineage discovery, cross-system visibility of data flows, automated compliance reporting, relationship discovery to identify privacy risks, and demonstrating compliance through automated generation of responses to data subject access, rectification, erasure, and portability requests.
-keywords:
-  - data
-  - privacy
-  - governance
-  - ensures
-  - compliance
-  - with
-  - regulations
-  - tracking
-  - personal
-  - all
-  - systems
-  - understanding
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Privacy regulations require organizations to:

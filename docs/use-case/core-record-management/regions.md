@@ -1,27 +1,3 @@
----
-title: >-
-  Regions
-summary: >-
-  Region reference data in the Client 360/KYC context provides geographic risk classification at a higher level than countries, supporting risk assessment and sanctions compliance. This use case addresses managing regions defined in multiple ways (geographic, economic, political, regulatory), maintaining region risk ratings, understanding relationships between regions and countries, tracking dynamic region risk levels, and enabling region-based risk assessment and screening for customers with multi-regional operations.
-keywords:
-  - regions
-  - region
-  - reference
-  - data
-  - client
-  - kyc
-  - context
-  - provides
-  - geographic
-  - risk
-  - classification
-  - higher
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Region reference data provides geographic risk classification at a
 higher level than countries, used across multiple use cases including
 [Know Your Customer](../client-360/know-your-customer/index.md),

@@ -1,20 +1,3 @@
----
-title: >-
-  Govern (Cybersecurity Governance)
-summary: >-
-  Cybersecurity governance defines how security is directed, funded, measured, and held accountable across the organization, aligning security decisions with business priorities and obligations.
-keywords:
-  - cybersecurity
-  - governance
-  - grc
-  - policy
-  - accountability
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Governance turns “security” into a managed business capability by
 defining decision rights, policies, risk appetite, and measurement.
 

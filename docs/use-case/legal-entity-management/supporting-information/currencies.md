@@ -1,27 +1,3 @@
----
-title: >-
-  Currencies
-summary: >-
-  Currencies manages currency usage by entities including functional currency determination, currency conversions, exchange rates, and currency exposure analysis. This use case addresses tracking all currencies used by entities, connecting currencies to exchange rates and conversion factors, tracking currency usage and exchange rates over time, analyzing currency exposure and risk through relationship analysis, linking currencies to regulatory requirements and reporting obligations, connecting currencies to transactions and financial statements, and supporting financial reporting, risk management, and regulatory compliance through comprehensive currency management.
-keywords:
-  - currencies
-  - manages
-  - currency
-  - usage
-  - entities
-  - including
-  - functional
-  - determination
-  - conversions
-  - exchange
-  - rates
-  - exposure
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in currency management:

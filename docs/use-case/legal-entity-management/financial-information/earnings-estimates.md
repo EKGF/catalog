@@ -1,27 +1,3 @@
----
-title: >-
-  Earnings Estimates
-summary: >-
-  Earnings estimates manages forward-looking earnings projections from multiple sources including internal planning, external analysts, and market sources, tracking estimate accuracy and changes over time. This use case addresses integrating estimates from multiple sources, tracking estimate changes and versions over time, comparing estimates to actual results to analyze accuracy, linking estimates to methodologies and assumptions, understanding how entity relationships affect estimates, and supporting financial planning, investment analysis, and risk assessment through comprehensive estimate management.
-keywords:
-  - earnings
-  - estimates
-  - manages
-  - forward-looking
-  - projections
-  - multiple
-  - sources
-  - including
-  - internal
-  - planning
-  - external
-  - analysts
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in earnings estimates management:

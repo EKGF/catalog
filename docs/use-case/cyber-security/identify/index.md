@@ -1,20 +1,3 @@
----
-title: >-
-  Identify (Cybersecurity Understanding)
-summary: >-
-  Identify focuses on understanding what the organization has, what matters most, and where the main exposures are, so security priorities and investments can be set based on business criticality.
-keywords:
-  - cybersecurity
-  - identify
-  - inventory
-  - exposure
-  - prioritization
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Identification reduces wasted effort by ensuring security work targets
 the assets, services, and data that matter most to the business.
 

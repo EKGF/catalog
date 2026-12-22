@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:govern a use-case:UseCase ;
+    annotation:slug "govern" ;
+    rdfs:label "Govern (Cybersecurity Governance)"@en ;
+    rdfs:comment "Cybersecurity governance defines how security is directed, funded, measured, and held accountable across the organization, aligning security decisions with business priorities and obligations."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:cyber-security .
