@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:subcontractor-scope-packages a use-case:UseCase ;
+    annotation:slug "subcontractor-scope-packages" ;
+    rdfs:label "Subcontractor Scope Packages"@en ;
+    rdfs:comment "Subcontractor scope packages create clear, complete scope packages for subcontractors, including boundaries, interfaces, assumptions, and deliverables so bids are comparable and gaps don't become change orders later. This use case uses GenAI to generate package scope from structured WBS and requirements, validates completeness, maintains traceable links to originating requirements and drawings through EKG relationships, and produces scope package documents with inclusions/exclusions and interface matrices."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:supply-chain-and-subcontractors .

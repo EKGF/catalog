@@ -1,27 +1,3 @@
----
-title: >-
-  Lead Qualification
-summary: >-
-  Lead qualification determines which potential customers are worth pursuing based on fit, need, budget, and decision-making authority. This use case addresses applying qualification criteria consistently, understanding B2B legal entity structures and decision-making processes, assessing lead risk for regulated industries, and using integrated data views to make informed qualification decisions that improve conversion rates and sales efficiency.
-keywords:
-  - lead
-  - qualification
-  - determines
-  - which
-  - potential
-  - customers
-  - worth
-  - pursuing
-  - based
-  - fit
-  - need
-  - budget
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in lead qualification:

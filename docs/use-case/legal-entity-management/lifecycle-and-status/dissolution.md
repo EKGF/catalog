@@ -1,27 +1,3 @@
----
-title: >-
-  Dissolution
-summary: >-
-  Dissolution manages the process of legally terminating entities, involving multiple steps, regulatory filings, creditor notifications, and asset distribution. This use case addresses modeling dissolution processes and requirements across jurisdictions, tracking dissolution timelines, deadlines, and milestones, linking dissolution to creditors, claims, and notifications, tracking asset distribution and final settlements, linking dissolution to regulatory requirements and filing obligations, understanding impact of dissolution on entity relationships, and supporting risk mitigation and regulatory compliance through comprehensive dissolution management.
-keywords:
-  - dissolution
-  - manages
-  - process
-  - legally
-  - terminating
-  - entities
-  - involving
-  - multiple
-  - steps
-  - regulatory
-  - filings
-  - creditor
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in dissolution management:

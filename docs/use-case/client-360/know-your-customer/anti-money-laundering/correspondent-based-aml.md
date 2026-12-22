@@ -1,27 +1,3 @@
----
-title: >-
-  Correspondent-based AML
-summary: >-
-  Correspondent-based AML monitors correspondent banking relationships where banks provide services to foreign counterparties, addressing limited visibility into ultimate customers, fragmented transaction data, and difficulty performing KYC on foreign parties. This use case enables holistic views of correspondent networks, reconstructs transaction links, analyzes cash flows and ownership structures, heals incomplete transaction data, and reduces false positives while identifying genuine money laundering risks in correspondent relationships.
-keywords:
-  - correspondent-based
-  - aml
-  - monitors
-  - correspondent
-  - banking
-  - relationships
-  - banks
-  - provide
-  - services
-  - foreign
-  - counterparties
-  - addressing
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in correspondent

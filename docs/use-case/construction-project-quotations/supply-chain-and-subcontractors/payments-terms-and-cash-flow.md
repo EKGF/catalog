@@ -1,24 +1,3 @@
----
-title: >-
-  Payments, Terms & Cash Flow
-summary: >-
-  Payments, terms, and cash flow connects supplier payment terms, subcontractor billing schedules, retention, and client payment milestones to the estimate and execution plan so pricing decisions reflect working capital constraints. This use case uses EKG to link contracts, invoices, pay applications, delivery/acceptance events, and project milestones, enabling scenario analysis of “when do we pay vs when do we get paid” and highlighting funding and liquidity risks early.
-keywords:
-  - payments
-  - terms
-  - cash
-  - flow
-  - working
-  - capital
-  - retention
-  - invoices
-  - milestones
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Connect payment terms and schedules across suppliers, subcontractors,
 and the client to estimating so margin and pricing reflect the real
 cash profile of the job.

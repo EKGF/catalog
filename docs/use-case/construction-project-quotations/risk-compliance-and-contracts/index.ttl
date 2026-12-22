@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:risk-compliance-and-contracts a use-case:UseCase ;
+    annotation:slug "risk-compliance-and-contracts" ;
+    rdfs:label "Risk, Compliance & Contracts"@en ;
+    rdfs:comment "Risk, compliance and contracts encompasses risk management, regulatory compliance, contract review, and financial protections to ensure projects meet all requirements and mitigate potential issues. This includes maintaining risk registers and scenario analysis, ensuring regulatory, safety and environmental compliance, reviewing contract terms and commercial aspects, and managing bonds, insurance and warranties."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:construction-project-quotations .

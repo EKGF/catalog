@@ -7,7 +7,7 @@ Graph Forum (EKGF) projects!
 
 ### Prerequisites
 
-- GraphArch and PlantUML (see the [build instructions](../README.md))
+- GraphArch (see the [build instructions](../README.md))
 - Node.js (for dev tools)
 - Git
 

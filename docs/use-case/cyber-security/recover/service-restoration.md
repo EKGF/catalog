@@ -1,20 +1,3 @@
----
-title: >-
-  Service Restoration
-summary: >-
-  Restore critical services safely and in the right order after incidents, balancing speed with integrity, customer impact, and regulatory expectations.
-keywords:
-  - cybersecurity
-  - recovery
-  - restoration
-  - services
-  - integrity
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Service restoration is where business continuity commitments are met
 in practice: which services return first, how integrity is validated,
 and how stakeholders are informed.

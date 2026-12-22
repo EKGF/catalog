@@ -1,27 +1,3 @@
----
-title: >-
-  Addresses
-summary: >-
-  Address management from the Client 360/KYC perspective focuses on customer identity verification and risk assessment, handling diverse address formats across countries, managing multiple address types (residential, business, mailing), validating address authenticity, tracking address changes over time, and using addresses for geographic risk assessment and sanctions screening while maintaining compliance with privacy regulations.
-keywords:
-  - addresses
-  - address
-  - management
-  - client
-  - kyc
-  - perspective
-  - focuses
-  - customer
-  - identity
-  - verification
-  - risk
-  - assessment
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Address management maintains authoritative address information for
 identity verification and risk assessment, used across multiple use
 cases including

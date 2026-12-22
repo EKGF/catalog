@@ -1,27 +1,3 @@
----
-title: >-
-  Signatories
-summary: >-
-  Signatories manages authorized signatories for entities, tracking their signing authorities, limits, document type permissions, and delegation chains. This use case addresses managing multiple signatories with different authorities, tracking signatory appointments and revocations over time, verifying signatory authority for fraud prevention, linking signatories to transactions and documents, ensuring compliance with signatory authorization requirements, and maintaining effective internal controls through complete audit trails.
-keywords:
-  - signatories
-  - manages
-  - authorized
-  - entities
-  - tracking
-  - signing
-  - authorities
-  - limits
-  - document
-  - type
-  - permissions
-  - delegation
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in signatory management:

@@ -1,27 +1,3 @@
----
-title: >-
-  Identification & Registration
-summary: >-
-  Identification and registration manages entity identification and registration across multiple jurisdictions, handling different types of registrations (incorporation, business license, tax registration) with varying requirements. This use case addresses tracking registration status and changes over time, managing entity classifications across multiple taxonomies, linking registrations to regulatory requirements, and maintaining accurate registration information across systems for compliance and due diligence.
-keywords:
-  - identification
-  - registration
-  - manages
-  - entity
-  - multiple
-  - jurisdictions
-  - handling
-  - different
-  - types
-  - registrations
-  - incorporation
-  - business
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in managing entity

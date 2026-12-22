@@ -1,27 +1,3 @@
----
-title: >-
-  Jurisdictions
-summary: >-
-  Jurisdiction reference data in the Client 360/KYC context manages legal and regulatory jurisdictions (countries, states, provinces) with their specific KYC, AML, and data privacy requirements. This use case addresses handling complex overlapping jurisdictional boundaries, maintaining jurisdiction risk ratings, determining which jurisdictions apply to multi-jurisdictional customers, tracking dynamic jurisdictional requirements, and enabling jurisdiction-based compliance automation and risk assessment.
-keywords:
-  - jurisdictions
-  - jurisdiction
-  - reference
-  - data
-  - client
-  - kyc
-  - context
-  - manages
-  - legal
-  - regulatory
-  - countries
-  - states
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Jurisdiction reference data manages legal and regulatory jurisdictions
 with their specific compliance requirements, used across multiple use
 cases including

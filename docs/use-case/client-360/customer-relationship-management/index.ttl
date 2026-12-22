@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:customer-relationship-management a use-case:UseCase ;
+    annotation:slug "customer-relationship-management" ;
+    rdfs:label "Customer Relationship Management"@en ;
+    rdfs:comment "Customer Relationship Management (CRM) encompasses the processes and systems for managing interactions with customers throughout their lifecycle, from initial lead qualification through ongoing account management. This use case addresses the complexity of B2B account hierarchies, contact relationship networks, multi-touchpoint interaction tracking, sales pipeline management, and forecasting, with particular emphasis on integrating legal entity information to understand corporate customer structures and relationships."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:client-360 .

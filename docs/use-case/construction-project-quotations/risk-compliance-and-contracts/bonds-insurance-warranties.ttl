@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:bonds-insurance-warranties a use-case:UseCase ;
+    annotation:slug "bonds-insurance-warranties" ;
+    rdfs:label "Bonds, Insurance & Warranties"@en ;
+    rdfs:comment "Bonds, insurance and warranties manages financial and contractual protections required to bid and deliver, including bid/performance bonds, insurance coverages, warranties, and associated costs, limits, and validity windows. This use case uses GenAI to extract coverage requirements from tender documents, links them to clauses and risks through EKG relationships, maintains traceable records of what was included in the quotation and why, and generates bonds/insurance compliance checklists with costed allowances and evidence packs."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:risk-compliance-and-contracts .

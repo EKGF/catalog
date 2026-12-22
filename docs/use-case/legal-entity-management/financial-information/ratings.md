@@ -1,27 +1,3 @@
----
-title: >-
-  Ratings
-summary: >-
-  Ratings manages credit, risk, and ESG ratings from multiple rating agencies (S&P, Moody's, Fitch) and internal models, tracking rating changes, outlook changes, and rating actions over time. This use case addresses integrating ratings from multiple agencies, tracking rating changes and outlook changes over time, linking ratings to entities and rating methodologies, understanding how entity relationships affect ratings, comparing ratings across agencies and entities, tracking rating actions and reviews, and supporting risk management and investment decisions through comprehensive rating tracking.
-keywords:
-  - ratings
-  - manages
-  - credit
-  - risk
-  - esg
-  - multiple
-  - rating
-  - agencies
-  - moody
-  - fitch
-  - internal
-  - models
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in ratings management:

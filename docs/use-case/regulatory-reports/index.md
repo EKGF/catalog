@@ -1,27 +1,3 @@
----
-title: >-
-  Enterprise-Spanning Regulatory Reports
-summary: >-
-  Enterprise-spanning regulatory reports generate compliance reports across multiple jurisdictions by automatically tracing data lineage, providing complete provenance for every data point, and enabling rapid adaptation to changing regulations through composable components. This use case addresses complete data lineage tracking across siloed systems, automated report generation with audit trails, cross-system data aggregation and validation, compliance with multiple regulatory requirements, and the ability to respond quickly to new regulations by recomposing existing components.
-keywords:
-  - enterprise-spanning
-  - regulatory
-  - reports
-  - generate
-  - compliance
-  - multiple
-  - jurisdictions
-  - automatically
-  - tracing
-  - data
-  - lineage
-  - providing
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Regulatory reporting requires:

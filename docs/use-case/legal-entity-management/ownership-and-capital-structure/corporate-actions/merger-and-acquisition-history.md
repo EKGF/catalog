@@ -1,27 +1,3 @@
----
-title: >-
-  Merger & Acquisition History
-summary: >-
-  Merger and acquisition history tracks M&A transactions including mergers, acquisitions, divestitures, and joint ventures, maintaining historical records of announcements, approvals, and completions. This use case addresses modeling complex M&A transactions with multiple parties and structures, tracking transactions over time, linking transactions to regulatory approvals and filings, understanding how M&A affects entity relationships and structures, reconstructing entity history through M&A transaction chains, and supporting due diligence, risk assessment, and strategic insights through comprehensive M&A analysis.
-keywords:
-  - merger
-  - acquisition
-  - history
-  - tracks
-  - transactions
-  - including
-  - mergers
-  - acquisitions
-  - divestitures
-  - joint
-  - ventures
-  - maintaining
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in M&A history management:

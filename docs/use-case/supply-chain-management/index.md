@@ -1,27 +1,3 @@
----
-title: >-
-  Supply Chain Management
-summary: >-
-  Supply chain management addresses the complexity of multi-tier supplier networks spanning multiple geographies, product dependencies, logistics routes, and regulatory jurisdictions. This use case enables real-time visibility across the entire supply network, dynamic optimization in response to disruptions, complete provenance tracking from raw materials to finished products, and proactive risk assessment to identify single points of failure and dependency risks.
-keywords:
-  - supply
-  - chain
-  - management
-  - addresses
-  - complexity
-  - multi-tier
-  - supplier
-  - networks
-  - spanning
-  - multiple
-  - geographies
-  - product
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Modern supply chains are incredibly complex, involving:

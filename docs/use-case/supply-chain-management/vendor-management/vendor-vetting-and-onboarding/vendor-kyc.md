@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor KYC
-summary: >-
-  Vendor KYC (Know Your Customer) applies customer identity verification and risk assessment processes to suppliers, particularly important for regulated industries where vendor KYC requirements mirror customer KYC standards. This use case addresses identity verification, beneficial ownership identification, sanctions screening, PEP checks, and risk assessment for vendors, especially when they provide services to regulated entities.
-keywords:
-  - vendor
-  - kyc
-  - know
-  - customer
-  - applies
-  - identity
-  - verification
-  - risk
-  - assessment
-  - processes
-  - suppliers
-  - particularly
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor KYC:

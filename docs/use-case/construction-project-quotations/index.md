@@ -1,27 +1,3 @@
----
-title: >-
-  Complex Construction Project Quotations
-summary: >-
-  Complex construction project quotations address the challenge of creating accurate, competitive bids for large construction projects by capturing expert knowledge from subject matter experts, processing vast volumes of unstructured documentation (PDFs, diagrams, calculations), and generating reliable quotations. This use case demonstrates how EKG and GenAI work together—EKG provides structured, validated knowledge while GenAI accelerates knowledge extraction and generation, with EKG serving as critical guardrails to ensure reliability and prevent knowledge loss when SMEs retire.
-keywords:
-  - complex
-  - construction
-  - project
-  - quotations
-  - address
-  - challenge
-  - creating
-  - accurate
-  - competitive
-  - bids
-  - large
-  - projects
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Complex construction projects face significant challenges in quotation

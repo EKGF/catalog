@@ -1,27 +1,3 @@
----
-title: >-
-  Legal Forms
-summary: >-
-  Legal forms manages the various legal forms that entities can take (corporation, partnership, LLC, etc.) across different jurisdictions, each with different characteristics, regulatory requirements, and implications for governance, tax treatment, and liability. This use case addresses modeling legal forms and their characteristics, tracking legal form changes over time, understanding how legal form affects entity relationships, linking forms to regulatory requirements, and supporting governance, tax planning, and risk assessment.
-keywords:
-  - legal
-  - forms
-  - manages
-  - various
-  - entities
-  - take
-  - corporation
-  - partnership
-  - llc
-  - etc
-  - different
-  - jurisdictions
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in legal form management:

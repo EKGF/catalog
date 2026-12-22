@@ -1,0 +1,13 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:attack-surface-management a use-case:UseCase ;
+    annotation:slug "attack-surface-management" ;
+    rdfs:label "Attack Surface Management"@en ;
+    rdfs:comment "Maintain visibility of the organization’s internal and external attack surface so exposures are discovered early, ownership is clear, and remediation is prioritized by business impact."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:identify ;
+    use-case:usedIn id:cloud ,
+        id:saas .

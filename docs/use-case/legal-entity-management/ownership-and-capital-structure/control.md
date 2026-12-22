@@ -1,27 +1,3 @@
----
-title: >-
-  Control
-summary: >-
-  Control determines who exercises control over entities through multiple mechanisms including ownership, voting rights, board composition, and contractual arrangements, recognizing both formal and de facto control. This use case addresses identifying indirect control through complex ownership chains, analyzing control through multiple mechanisms, tracking control changes over time, identifying ultimate beneficial owners through control structures, meeting regulatory requirements for control disclosure, and supporting risk assessment and corporate governance through comprehensive control analysis.
-keywords:
-  - control
-  - determines
-  - exercises
-  - over
-  - entities
-  - through
-  - multiple
-  - mechanisms
-  - including
-  - ownership
-  - voting
-  - rights
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in control management:

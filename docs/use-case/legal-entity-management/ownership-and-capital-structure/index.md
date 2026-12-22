@@ -1,27 +1,3 @@
----
-title: >-
-  Ownership & Capital Structure
-summary: >-
-  Ownership and capital structure manages complex ownership chains, beneficial ownership identification, control relationships, and capital structures including shares, share capital, and corporate actions. This use case addresses traversing ownership chains to identify indirect and beneficial owners, determining control beyond simple ownership percentages, tracking ownership and capital changes over time through corporate actions, meeting regulatory requirements for ownership disclosure, and supporting risk assessment and due diligence through comprehensive ownership analysis.
-keywords:
-  - ownership
-  - capital
-  - structure
-  - manages
-  - complex
-  - chains
-  - beneficial
-  - identification
-  - control
-  - relationships
-  - structures
-  - including
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in ownership and capital

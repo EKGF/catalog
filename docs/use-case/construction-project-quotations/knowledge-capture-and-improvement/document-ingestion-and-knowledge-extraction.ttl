@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:document-ingestion-and-knowledge-extraction a use-case:UseCase ;
+    annotation:slug "document-ingestion-and-knowledge-extraction" ;
+    rdfs:label "Document Ingestion & Knowledge Extraction"@en ;
+    rdfs:comment "Document ingestion and knowledge extraction converts large volumes of tender and project documentation (PDFs, drawings, calculations) into machine-readable knowledge that can be queried, validated, and reused. This use case uses GenAI to extract facts and relationships from unstructured documents, then uses EKG to validate, de-duplicate, and link them into the quotation model with provenance, creating structured document metadata and evidence links."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:knowledge-capture-and-improvement .

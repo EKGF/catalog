@@ -1,21 +1,3 @@
----
-title: >-
-  Dependency & Relationship Mapping
-summary: >-
-  Map dependencies across systems, services, data, and suppliers so the business understands blast radius, change impact, and concentration risk across critical paths.
-keywords:
-  - digital
-  - twin
-  - dependencies
-  - impact
-  - blast-radius
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/identify/threat-modeling-and-scenarios
-  - /cyber-security/respond/investigation-and-forensics
----
-
 Dependencies define business risk: when a component fails or is
 compromised, the impact spreads through relationships.
 

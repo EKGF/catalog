@@ -1,0 +1,10 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:recommendation-engine a use-case:UseCase ;
+    annotation:slug "recommendation-engine" ;
+    rdfs:label "Recommendation Engine"@en ;
+    rdfs:comment "Recommendation engines analyze user behavior, content relationships, and social signals to deliver personalized suggestions for products, services, or content. This use case enables organizations to increase engagement and conversion by understanding complex, multi-dimensional relationships between users, items, and behaviors that evolve over time."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapabilityArea .

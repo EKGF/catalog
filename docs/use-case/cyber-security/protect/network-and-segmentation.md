@@ -1,21 +1,3 @@
----
-title: >-
-  Network Security & Segmentation
-summary: >-
-  Limit the spread of attacks and reduce exposure by designing and operating networks with clear boundaries, controlled access paths, and monitoring aligned to critical services.
-keywords:
-  - cybersecurity
-  - network
-  - segmentation
-  - boundaries
-  - exposure
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/ot-ics
----
-
 Segmentation is a business resilience control: it reduces blast radius
 by making it harder for attackers (or mistakes) to move from one area
 of the environment to another.

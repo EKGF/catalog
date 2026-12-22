@@ -1,27 +1,3 @@
----
-title: >-
-  Account Relationships
-summary: >-
-  Account relationships focus on understanding and managing the complex hierarchical structures, ownership patterns, and interconnections between B2B customer accounts. This use case addresses parent-subsidiary relationships, decision-making units, cross-account partnerships, and how account structures evolve through mergers, acquisitions, and corporate restructuring over time.
-keywords:
-  - account
-  - relationships
-  - focus
-  - understanding
-  - managing
-  - complex
-  - hierarchical
-  - structures
-  - ownership
-  - patterns
-  - interconnections
-  - between
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in account relationship

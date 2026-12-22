@@ -1,27 +1,3 @@
----
-title: >-
-  Addresses
-summary: >-
-  Addresses manages entity addresses from the Legal Entity Management perspective, focusing on entity compliance and regulatory filings, handling multiple address types (registered, business, mailing, operational) across jurisdictions. This use case addresses tracking address changes over time, connecting addresses to jurisdictions, regions, and countries, linking addresses to identify shared locations and entity networks, validating address accuracy across different countries, maintaining historical address records for compliance and audit, and supporting regulatory compliance, data quality, and geographic insights through comprehensive address management.
-keywords:
-  - addresses
-  - manages
-  - entity
-  - legal
-  - management
-  - perspective
-  - focusing
-  - compliance
-  - regulatory
-  - filings
-  - handling
-  - multiple
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 > **Note**: This page describes address management from the Legal
 > Entity Management perspective, focusing on entity compliance and
 > regulatory filings. For address management from the Client 360 /

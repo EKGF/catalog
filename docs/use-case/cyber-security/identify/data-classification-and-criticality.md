@@ -1,20 +1,3 @@
----
-title: >-
-  Data Classification & Criticality
-summary: >-
-  Classify data and services by sensitivity and criticality so security controls, monitoring, and response priorities align with business impact and obligations.
-keywords:
-  - cybersecurity
-  - data
-  - classification
-  - criticality
-  - privacy
-is-part-of:
-  - ..
-is-used-in:
-  - /data-privacy-governance
----
-
 Not all data and services are equal. This use case helps the business
 agree what is most sensitive and what is most critical, so protection
 and response plans focus where it matters.

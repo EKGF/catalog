@@ -1,21 +1,3 @@
----
-title: >-
-  Attack Surface Management
-summary: >-
-  Maintain visibility of the organization’s internal and external attack surface so exposures are discovered early, ownership is clear, and remediation is prioritized by business impact.
-keywords:
-  - cybersecurity
-  - attack-surface
-  - exposure
-  - visibility
-  - ownership
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
----
-
 Attack surface management answers a simple business question: “What is
 exposed to attackers right now, and who is accountable for reducing
 that exposure?”

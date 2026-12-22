@@ -1,27 +1,3 @@
----
-title: >-
-  Digital Twin of Technology and Data Landscape
-summary: >-
-  Digital twin of technology and data landscape creates a comprehensive digital representation of an organization's complete technology estate including systems, applications, infrastructure, data flows, dependencies, business processes, security, compliance, costs, and performance. This use case addresses lack of visibility into the technology estate, understanding dependencies between systems, impact analysis for changes and migrations, optimizing technology costs and performance, risk assessment and compliance monitoring, and enabling strategic planning through comprehensive understanding built from reusable, composable components.
-keywords:
-  - digital
-  - twin
-  - technology
-  - data
-  - landscape
-  - creates
-  - comprehensive
-  - representation
-  - organization
-  - complete
-  - estate
-  - including
-is-part-of:
-  []
-is-used-in:
-  []
----
-
 Digital Twin of the technology and data landscape provides a shared,
 decision-ready view of what exists, how it connects, and what business
 impact those connections create. It supports strategic planning, risk

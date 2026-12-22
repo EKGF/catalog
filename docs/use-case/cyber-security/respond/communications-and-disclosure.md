@@ -1,20 +1,3 @@
----
-title: >-
-  Communications & Disclosure
-summary: >-
-  Coordinate internal and external communications during incidents so stakeholders receive timely, accurate information and the organization meets regulatory, contractual, and customer obligations.
-keywords:
-  - cybersecurity
-  - communications
-  - disclosure
-  - stakeholders
-  - obligations
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Incident communications are a business-critical function. Poor
 communication can amplify financial, legal, and reputational impact
 even when technical containment is effective.

@@ -1,27 +1,3 @@
----
-title: >-
-  Sales Pipeline
-summary: >-
-  Sales pipeline management tracks opportunities through defined sales stages, identifying bottlenecks, analyzing progression patterns, and maintaining pipeline hygiene across teams and territories. This use case enables sales organizations to understand where opportunities get stuck, optimize stage transitions, and improve win rates through integrated analysis of stakeholder relationships, account structures, and historical pipeline performance.
-keywords:
-  - sales
-  - pipeline
-  - management
-  - tracks
-  - opportunities
-  - through
-  - defined
-  - stages
-  - identifying
-  - bottlenecks
-  - analyzing
-  - progression
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in sales pipeline

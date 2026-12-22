@@ -1,22 +1,3 @@
----
-title: >-
-  Data Protection
-summary: >-
-  Protect sensitive data across its lifecycle by applying appropriate handling rules, access controls, encryption, and loss-prevention measures aligned to obligations and business risk.
-keywords:
-  - cybersecurity
-  - data
-  - protection
-  - encryption
-  - dlp
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /data-privacy-governance
----
-
 Data protection focuses on reducing the risk and impact of data loss,
 theft, or misuse while enabling the business to use data safely.
 

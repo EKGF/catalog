@@ -1,0 +1,13 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:security-and-compliance-posture-visibility a use-case:UseCase ;
+    annotation:slug "security-and-compliance-posture-visibility" ;
+    rdfs:label "Security & Compliance Posture Visibility"@en ;
+    rdfs:comment "Provide a consolidated view of security and compliance posture across the technology estate so leadership can prioritize improvements and demonstrate progress with evidence."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:digital-twin ;
+    use-case:usedIn id:compliance-and-audit ,
+        id:cyber-risk-management .

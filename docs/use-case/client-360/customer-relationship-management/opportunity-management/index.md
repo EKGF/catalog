@@ -1,27 +1,3 @@
----
-title: >-
-  Opportunity Management
-summary: >-
-  Opportunity management tracks sales opportunities through defined stages, manages pipelines across teams and territories, and generates revenue forecasts. This use case addresses maintaining accurate pipeline visibility, understanding complex B2B decision-making processes involving multiple stakeholders, managing multiple opportunities within account hierarchies, analyzing win/loss patterns, and improving forecasting accuracy through integrated analysis of account relationships and historical performance.
-keywords:
-  - opportunity
-  - management
-  - tracks
-  - sales
-  - opportunities
-  - through
-  - defined
-  - stages
-  - manages
-  - pipelines
-  - teams
-  - territories
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in opportunity management:

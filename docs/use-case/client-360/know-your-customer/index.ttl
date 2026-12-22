@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:know-your-customer a use-case:UseCase ;
+    annotation:slug "know-your-customer" ;
+    rdfs:label "Know Your Customer"@en ;
+    rdfs:comment "Know Your Customer (KYC) encompasses the processes for verifying customer identity, assessing risk, and ensuring regulatory compliance throughout the customer lifecycle. This use case addresses managing complex multi-jurisdictional requirements, verifying identities across channels, conducting risk assessments based on geography and relationships, continuously monitoring customer activities for suspicious behavior, reducing false positive alerts, and maintaining accurate customer information across systems for compliance reporting."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
+    use-case:partOf id:client-360 .

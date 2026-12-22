@@ -1,21 +1,3 @@
----
-title: >-
-  Application & API Security
-summary: >-
-  Reduce business risk from software flaws by building security into how applications and APIs are designed, changed, and operated across their lifecycle.
-keywords:
-  - cybersecurity
-  - application
-  - api
-  - security
-  - sdcl
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
----
-
 Applications and APIs are often the most direct path to customer data
 and critical business functions. This use case focuses on preventing
 and minimizing exploitable weaknesses.

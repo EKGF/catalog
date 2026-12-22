@@ -1,27 +1,3 @@
----
-title: >-
-  Subcontractor Scope Packages
-summary: >-
-  Subcontractor scope packages create clear, complete scope packages for subcontractors, including boundaries, interfaces, assumptions, and deliverables so bids are comparable and gaps don't become change orders later. This use case uses GenAI to generate package scope from structured WBS and requirements, validates completeness, maintains traceable links to originating requirements and drawings through EKG relationships, and produces scope package documents with inclusions/exclusions and interface matrices.
-keywords:
-  - subcontractor
-  - scope
-  - packages
-  - create
-  - clear
-  - complete
-  - subcontractors
-  - including
-  - boundaries
-  - interfaces
-  - assumptions
-  - deliverables
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Create clear, complete scope packages for subcontractors, including
 boundaries, interfaces, assumptions, and deliverables — so bids are
 comparable and gaps don’t become change orders later.

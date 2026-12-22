@@ -1,22 +1,3 @@
----
-title: >-
-  Containment & Eradication
-summary: >-
-  Limit the spread and business impact of an incident through timely containment, then remove the attacker’s foothold and close the underlying weaknesses.
-keywords:
-  - cybersecurity
-  - containment
-  - eradication
-  - mitigation
-  - response
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Containment decisions must balance speed with business impact:
 isolating the right systems quickly while avoiding unnecessary
 disruption.

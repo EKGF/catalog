@@ -1,20 +1,3 @@
----
-title: >-
-  SaaS Security Context
-summary: >-
-  Apply cybersecurity capabilities to SaaS by managing third-party risk, identity and access, configuration hygiene, and data exposure across externally operated services.
-keywords:
-  - cybersecurity
-  - saas
-  - vendor
-  - third-party
-  - identity
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 SaaS concentrates risk in identity, configuration, and vendor
 dependency. The business must ensure the right controls exist even
 when systems are operated externally.

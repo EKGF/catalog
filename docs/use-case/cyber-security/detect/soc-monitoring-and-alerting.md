@@ -1,22 +1,3 @@
----
-title: >-
-  SOC Monitoring & Alerting
-summary: >-
-  Operate security monitoring as a measurable service that turns telemetry into actionable alerts, cases, and decisions, aligned to business criticality and response expectations.
-keywords:
-  - cybersecurity
-  - soc
-  - monitoring
-  - alerting
-  - triage
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 Security monitoring only creates value when it reliably drives
 decisions and actions. This use case focuses on operating monitoring
 as a service with clear priorities, quality measures, and escalation

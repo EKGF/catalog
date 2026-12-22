@@ -1,20 +1,3 @@
----
-title: >-
-  Security Strategy & Policy
-summary: >-
-  Define a clear security strategy and policy framework so business units, delivery teams, and suppliers make consistent security decisions aligned to priorities and obligations.
-keywords:
-  - cybersecurity
-  - strategy
-  - policy
-  - standards
-  - accountability
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Security strategy and policy translate risk appetite and obligations
 into practical guidance: what must be protected, what “good” looks
 like, and how exceptions are handled.

@@ -1,27 +1,3 @@
----
-title: >-
-  Liability Terms
-summary: >-
-  Liability terms manages debt and liability terms including covenants, repayment structures, creditor relationships, and compliance monitoring. This use case addresses modeling complex liability terms and covenants, tracking liability terms and amendments over time, automatically monitoring covenant compliance and identifying breaches, linking liabilities to creditors and understanding creditor relationships, assessing liability-related risks through relationship analysis, and supporting risk mitigation, financial planning, and regulatory compliance through comprehensive liability management.
-keywords:
-  - liability
-  - terms
-  - manages
-  - debt
-  - including
-  - covenants
-  - repayment
-  - structures
-  - creditor
-  - relationships
-  - compliance
-  - monitoring
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in liability terms management:

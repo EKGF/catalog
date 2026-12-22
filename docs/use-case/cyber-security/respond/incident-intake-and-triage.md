@@ -1,20 +1,3 @@
----
-title: >-
-  Incident Intake & Triage
-summary: >-
-  Standardize how potential security incidents are reported, classified, and routed so the right teams respond quickly and consistently based on business impact.
-keywords:
-  - cybersecurity
-  - incident
-  - triage
-  - severity
-  - escalation
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Incident intake and triage ensures signals (alerts, reports,
 anomalies) turn into timely decisions. It prevents delays caused by
 unclear thresholds, ownership, or escalation paths.

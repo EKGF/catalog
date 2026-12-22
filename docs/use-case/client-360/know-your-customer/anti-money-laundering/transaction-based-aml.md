@@ -1,27 +1,3 @@
----
-title: >-
-  Transaction / Finance based AML
-summary: >-
-  Transaction-based AML focuses on detecting money laundering through trade finance and commercial transactions by analyzing both financial flows and physical goods delivery. This use case addresses the complexity of understanding multi-disciplinary logistics, linking financial transactions with shipping and customs data, detecting sophisticated trade finance laundering schemes, reducing false positives from legitimate trade, and providing an agile platform to develop new detection methods as criminals adapt their techniques.
-keywords:
-  - transaction
-  - finance
-  - based
-  - aml
-  - transaction-based
-  - focuses
-  - detecting
-  - money
-  - laundering
-  - through
-  - trade
-  - commercial
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in

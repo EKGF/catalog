@@ -1,20 +1,3 @@
----
-title: >-
-  Detect (Cybersecurity Monitoring)
-summary: >-
-  Detect ensures suspicious activity is discovered quickly and consistently by establishing the right telemetry, monitoring, detection content, and investigation triggers across the environment.
-keywords:
-  - cybersecurity
-  - detect
-  - monitoring
-  - detection
-  - soc
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Detection is the bridge between preventative controls and effective
 response: it determines how quickly the business becomes aware of a
 threat.

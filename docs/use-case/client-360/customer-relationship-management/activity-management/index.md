@@ -1,27 +1,3 @@
----
-title: >-
-  Activity Management
-summary: >-
-  Activity management tracks and analyzes all customer touchpoints and engagements across multiple channels including email, phone, meetings, events, and social media. This use case enables organizations to understand customer engagement patterns, attribute activities to sales outcomes, optimize touchpoint effectiveness, and maintain a unified view of customer interactions that updates in real-time as activities occur across different systems.
-keywords:
-  - activity
-  - management
-  - tracks
-  - analyzes
-  - all
-  - customer
-  - touchpoints
-  - engagements
-  - multiple
-  - channels
-  - including
-  - email
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in activity management:

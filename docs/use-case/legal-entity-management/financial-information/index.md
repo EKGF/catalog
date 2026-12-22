@@ -1,27 +1,3 @@
----
-title: >-
-  Financial Information
-summary: >-
-  Financial information manages entity financial data including assets, fundamentals, earnings estimates, ratings, and liability terms across multiple periods and accounting standards (GAAP, IFRS). This use case addresses integrating financial data from multiple sources and systems, maintaining historical financial data and tracking changes over time, linking financial data to accounting standards and reporting requirements, understanding how entity relationships affect financial information, meeting regulatory requirements for financial reporting and disclosure, and supporting financial analysis, risk assessment, and valuation through comprehensive financial information.
-keywords:
-  - financial
-  - information
-  - manages
-  - entity
-  - data
-  - including
-  - assets
-  - fundamentals
-  - earnings
-  - estimates
-  - ratings
-  - liability
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in financial information

@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Onboarding
-summary: >-
-  Vendor onboarding is the process of integrating new suppliers into an organization's systems and processes, ensuring compliance documentation is collected, contracts are established, and appropriate access is provisioned. This use case addresses the complexity of coordinating onboarding across multiple departments and systems while maintaining data quality and regulatory compliance.
-keywords:
-  - vendor
-  - onboarding
-  - process
-  - integrating
-  - new
-  - suppliers
-  - organization
-  - systems
-  - processes
-  - ensuring
-  - compliance
-  - documentation
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor onboarding:

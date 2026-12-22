@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Vetting & Onboarding
-summary: >-
-  Vendor vetting and onboarding encompasses the comprehensive process of evaluating, verifying, and integrating new suppliers into an organization. This use case addresses identity verification, due diligence across financial and operational dimensions, risk assessment, compliance checks, and the coordination of onboarding workflows across multiple systems and departments, with particular emphasis on meeting regulatory requirements for regulated industries.
-keywords:
-  - vendor
-  - vetting
-  - onboarding
-  - encompasses
-  - comprehensive
-  - process
-  - evaluating
-  - verifying
-  - integrating
-  - new
-  - suppliers
-  - organization
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor vetting and

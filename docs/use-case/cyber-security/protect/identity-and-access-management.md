@@ -1,21 +1,3 @@
----
-title: >-
-  Identity & Access Management (IAM)
-summary: >-
-  Ensure the right people and systems have the right access to the right resources, at the right time, with clear accountability and auditable decision-making.
-keywords:
-  - cybersecurity
-  - iam
-  - identity
-  - access
-  - authentication
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
----
-
 Identity and access decisions sit at the center of most security and
 compliance outcomes. IAM defines how identities are created, verified,
 authorized, and retired across the organization.

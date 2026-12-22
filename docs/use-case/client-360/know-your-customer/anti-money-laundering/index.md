@@ -1,27 +1,3 @@
----
-title: >-
-  Anti Money Laundering (AML)
-summary: >-
-  Anti-money laundering (AML) detects and prevents money laundering and terrorist financing by analyzing complex patterns and relationships in financial data. This use case addresses the challenge of identifying suspicious transactions among vast volumes of data, reducing high false positive rates that plague traditional systems, detecting evolving money laundering schemes, and enabling investigators to navigate complex relationship networks without requiring deep technical expertise, as demonstrated by graph technology's role in uncovering the Panama Papers.
-keywords:
-  - anti
-  - money
-  - laundering
-  - aml
-  - anti-money
-  - detects
-  - prevents
-  - terrorist
-  - financing
-  - analyzing
-  - complex
-  - patterns
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 Analysing big data to find the odd or conflicting patterns which may
 help identify a money laundering transaction is an immense and
 expensive task. Indeed, it is estimated that financial institutions in

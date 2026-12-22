@@ -1,27 +1,3 @@
----
-title: >-
-  Content Relationships
-summary: >-
-  Content relationships model semantic similarities and connections between content items, topics, and categories to enable content-based recommendations. This use case addresses understanding content meaning beyond keywords, modeling multi-dimensional content attributes, handling new content with limited interaction history, and balancing similarity with diversity in recommendations through semantic understanding enabled by ontologies and graph structures.
-keywords:
-  - content
-  - relationships
-  - model
-  - semantic
-  - similarities
-  - connections
-  - between
-  - items
-  - topics
-  - categories
-  - enable
-  - content-based
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Content-based recommendation systems need to:

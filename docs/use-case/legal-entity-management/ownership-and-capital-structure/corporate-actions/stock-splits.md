@@ -1,27 +1,3 @@
----
-title: >-
-  Stock Splits
-summary: >-
-  Stock splits manages forward and reverse stock splits that adjust the number of shares outstanding and share prices proportionally, requiring adjustments to historical ownership records and share prices. This use case addresses tracking stock split announcements, ratios, and effective dates, automatically adjusting historical ownership records for stock splits, supporting historical price analysis through split-adjusted prices, linking splits to shareholders and tracking ownership adjustments, meeting regulatory requirements for stock split reporting, and enabling accurate historical price and ownership analysis.
-keywords:
-  - stock
-  - splits
-  - manages
-  - forward
-  - reverse
-  - adjust
-  - number
-  - shares
-  - outstanding
-  - share
-  - prices
-  - proportionally
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in stock split management:

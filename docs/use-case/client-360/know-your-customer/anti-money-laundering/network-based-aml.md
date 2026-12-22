@@ -1,27 +1,3 @@
----
-title: >-
-  Network Based AML
-summary: >-
-  Network-based AML detects money laundering schemes involving multiple interconnected parties by analyzing relationship networks and transaction patterns. This use case addresses identifying hidden connections between parties, detecting complex network structures, understanding how money laundering networks evolve over time, distinguishing legitimate business networks from criminal networks, and leveraging KYC relationship data to identify suspicious patterns across customer networks.
-keywords:
-  - network
-  - based
-  - aml
-  - network-based
-  - detects
-  - money
-  - laundering
-  - schemes
-  - involving
-  - multiple
-  - interconnected
-  - parties
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions struggle to detect network-based money

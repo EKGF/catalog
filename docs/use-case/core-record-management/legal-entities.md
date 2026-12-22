@@ -1,27 +1,3 @@
----
-title: >-
-  Legal Entities
-summary: >-
-  Legal entity management from the Client 360/KYC perspective focuses on understanding corporate customer structures, identifying beneficial owners through complex ownership chains, analyzing entity relationships (parent, subsidiary, joint ventures), and using entity information for risk assessment and AML compliance. This use case depends on comprehensive Legal Entity Management for detailed entity data while providing the customer-facing view needed for KYC processes.
-keywords:
-  - legal
-  - entities
-  - entity
-  - management
-  - client
-  - kyc
-  - perspective
-  - focuses
-  - understanding
-  - corporate
-  - customer
-  - structures
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face challenges in legal entity management:

@@ -1,27 +1,3 @@
----
-title: >-
-  Activity Monitoring
-summary: >-
-  Activity monitoring continuously tracks customer transactions and behaviors across all channels to detect suspicious patterns and ensure regulatory compliance. This use case addresses processing high volumes of transactions, reducing false positive alerts through contextual analysis, understanding customer behavior in context rather than isolated transactions, detecting evolving risk patterns, providing cross-channel visibility, and enabling proactive risk management through behavioral baselines and network analysis.
-keywords:
-  - activity
-  - monitoring
-  - continuously
-  - tracks
-  - customer
-  - transactions
-  - behaviors
-  - all
-  - channels
-  - detect
-  - suspicious
-  - patterns
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in monitoring

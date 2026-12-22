@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Lifecycle
-summary: >-
-  Vendor lifecycle management tracks suppliers through all stages of their relationship with an organization, from initial onboarding through active engagement to eventual offboarding. This use case addresses status transitions, compliance requirements at each stage, historical record-keeping, and ensuring data consistency as vendors move through different lifecycle phases.
-keywords:
-  - vendor
-  - lifecycle
-  - management
-  - tracks
-  - suppliers
-  - through
-  - all
-  - stages
-  - relationship
-  - with
-  - organization
-  - initial
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor lifecycle

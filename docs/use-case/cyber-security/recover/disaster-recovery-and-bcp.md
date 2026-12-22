@@ -1,22 +1,3 @@
----
-title: >-
-  Disaster Recovery (DR) & Business Continuity (BCP)
-summary: >-
-  Ensure the organization can continue critical operations during major disruptions by defining continuity plans, recovery objectives, and tested failover and restoration approaches.
-keywords:
-  - cybersecurity
-  - dr
-  - bcp
-  - continuity
-  - resilience
-is-part-of:
-  - ..
-is-used-in:
-  - /cyber-security/contexts/cloud
-  - /cyber-security/contexts/saas
-  - /cyber-security/contexts/ot-ics
----
-
 DR and BCP connect technical recovery capabilities to business
 commitments: which processes must continue, what downtime is
 acceptable, and how decisions are made under pressure.

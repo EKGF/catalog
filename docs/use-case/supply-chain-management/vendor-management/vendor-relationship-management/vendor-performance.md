@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Performance
-summary: >-
-  Vendor performance management tracks and analyzes supplier effectiveness across multiple dimensions including quality, delivery timeliness, cost efficiency, compliance adherence, and service levels. This use case enables organizations to measure performance consistently, identify improvement opportunities, manage performance-based contracts and incentives, and make strategic vendor management decisions based on comprehensive performance analytics.
-keywords:
-  - vendor
-  - performance
-  - management
-  - tracks
-  - analyzes
-  - supplier
-  - effectiveness
-  - multiple
-  - dimensions
-  - including
-  - quality
-  - delivery
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor performance

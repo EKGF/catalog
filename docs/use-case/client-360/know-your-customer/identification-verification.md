@@ -1,27 +1,3 @@
----
-title: >-
-  Identification Verification
-summary: >-
-  Identification verification (IDV) confirms customer identity through document checks, biometric verification, and cross-referencing with other data sources. This use case addresses detecting sophisticated document fraud and synthetic identities, enabling reliable remote onboarding for digital channels, handling diverse global identity documents, balancing security with customer experience, managing biometric data securely, providing real-time verification results, and maintaining audit trails for regulatory compliance.
-keywords:
-  - identification
-  - verification
-  - idv
-  - confirms
-  - customer
-  - identity
-  - through
-  - document
-  - checks
-  - biometric
-  - cross-referencing
-  - with
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in identity

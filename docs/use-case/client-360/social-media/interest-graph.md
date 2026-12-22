@@ -1,27 +1,3 @@
----
-title: >-
-  Interest Graph
-summary: >-
-  Interest graphs model relationships between customers and topics, brands, products, and content to understand what people care about. This use case addresses extracting implicit interests from behavior, tracking how interests evolve over time, integrating signals across multiple channels, handling cold-start problems for new customers, and enabling hyper-personalized experiences through semantic interest hierarchies and cross-domain inference.
-keywords:
-  - interest
-  - graph
-  - graphs
-  - model
-  - relationships
-  - between
-  - customers
-  - topics
-  - brands
-  - products
-  - content
-  - understand
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations struggle to understand and leverage customer interests:

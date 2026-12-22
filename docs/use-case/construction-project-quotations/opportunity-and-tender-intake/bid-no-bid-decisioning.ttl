@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:bid-no-bid-decisioning a use-case:UseCase ;
+    annotation:slug "bid-no-bid-decisioning" ;
+    rdfs:label "Bid/No-Bid Decisioning"@en ;
+    rdfs:comment "Bid/no-bid decisioning determines whether to pursue a tender based on strategic fit, delivery capability, commercial attractiveness, and risk exposure, capturing the rationale as governed knowledge. This use case connects similar past projects, lessons learned, and client constraints to decision criteria through EKG relationships, uses GenAI to generate defensible narratives with citations to evidence, and maintains decision logs with risk and assumption baselines."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:opportunity-and-tender-intake .

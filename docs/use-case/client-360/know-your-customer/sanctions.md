@@ -1,27 +1,3 @@
----
-title: >-
-  Sanctions
-summary: >-
-  Sanctions screening checks customers and transactions against multiple sanctions lists from different jurisdictions (OFAC, EU, UN, UK) to prevent prohibited activity and avoid severe regulatory penalties. This use case addresses managing frequent list updates, reducing false positives from name matching through enhanced entity resolution, identifying indirect connections to sanctioned entities, providing real-time screening for transactions, and maintaining complete audit trails of screening decisions.
-keywords:
-  - sanctions
-  - screening
-  - checks
-  - customers
-  - transactions
-  - against
-  - multiple
-  - lists
-  - different
-  - jurisdictions
-  - ofac
-  - prevent
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face significant challenges in sanctions

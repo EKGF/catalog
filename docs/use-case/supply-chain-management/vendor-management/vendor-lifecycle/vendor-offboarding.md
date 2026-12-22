@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Offboarding
-summary: >-
-  Vendor offboarding is the process of systematically terminating supplier relationships, including contract closure, removal of system access, data archival, final performance assessment, and compliance verification. This use case ensures secure and compliant vendor separation while preserving historical records for future reference and capturing lessons learned from the vendor relationship.
-keywords:
-  - vendor
-  - offboarding
-  - process
-  - systematically
-  - terminating
-  - supplier
-  - relationships
-  - including
-  - contract
-  - closure
-  - removal
-  - system
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor offboarding:

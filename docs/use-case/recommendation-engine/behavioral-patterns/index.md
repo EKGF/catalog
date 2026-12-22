@@ -1,27 +1,3 @@
----
-title: >-
-  Behavioral Patterns
-summary: >-
-  Behavioral patterns analyze user actions such as purchases, views, clicks, and shares to infer preferences and generate recommendations. This use case addresses tracking diverse behaviors across channels, understanding behavioral sequences and temporal evolution, distinguishing exploratory from intentional behaviors, and combining behavioral signals from multiple sources to create personalized recommendations that adapt in real-time.
-keywords:
-  - behavioral
-  - patterns
-  - analyze
-  - user
-  - actions
-  - such
-  - purchases
-  - views
-  - clicks
-  - shares
-  - infer
-  - preferences
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Behavioral-based recommendation systems need to:

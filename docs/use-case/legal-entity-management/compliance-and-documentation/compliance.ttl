@@ -1,0 +1,11 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+id:compliance a use-case:UseCase ;
+    annotation:slug "compliance" ;
+    rdfs:label "Compliance"@en ;
+    rdfs:comment "Compliance manages regulatory compliance for legal entities across multiple jurisdictions, tracking compliance status, deadlines, and obligations, and handling dynamic regulatory requirements that change frequently. This use case addresses linking entities to applicable regulations, jurisdictions, and compliance requirements, tracking compliance status over time, understanding how entity relationships affect compliance obligations, tracking regulatory changes and their impact, connecting compliance documentation and evidence to specific requirements, assessing compliance risk across entity networks, and continuously monitoring compliance status to identify issues proactively for risk mitigation and regulatory compliance."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
+    use-case:partOf id:compliance-and-documentation .

@@ -1,21 +1,3 @@
----
-title: >-
-  Compliance, Controls & Audit Evidence
-summary: >-
-  Demonstrate security compliance by mapping obligations to controls, monitoring control effectiveness, and producing audit-ready evidence with clear ownership and traceability.
-keywords:
-  - cybersecurity
-  - compliance
-  - controls
-  - audit
-  - evidence
-is-part-of:
-  - ..
-is-used-in:
-  - /risk-management
-  - /regulatory-reports
----
-
 Compliance work becomes high-friction when evidence is scattered and
 control ownership is unclear. This use case focuses on making
 compliance repeatable and scalable.

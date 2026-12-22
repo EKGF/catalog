@@ -1,27 +1,3 @@
----
-title: >-
-  Dividends
-summary: >-
-  Dividends manages dividend declarations, distributions, and payments, tracking different types of dividends (cash, stock, special) with their payment frequencies, dates, and shareholder allocations. This use case addresses tracking dividend declarations, ex-dividend dates, record dates, and payment dates, linking dividends to shareholders and tracking distributions, understanding tax implications of dividends, meeting regulatory requirements for dividend reporting, connecting dividends to financial statements and performance metrics, and supporting investment analysis and financial planning through comprehensive dividend tracking.
-keywords:
-  - dividends
-  - manages
-  - dividend
-  - declarations
-  - distributions
-  - payments
-  - tracking
-  - different
-  - types
-  - cash
-  - stock
-  - special
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face challenges in dividend management:

@@ -1,27 +1,3 @@
----
-title: >-
-  Buildings
-summary: >-
-  Building management tracks properties and their relationships to customers, including ownership, tenancy, and business use, connecting buildings to addresses, locations, and jurisdictions. This use case addresses understanding property relationships, using building information for geographic and business risk assessment, tracking building ownership and occupancy changes over time, and supporting address validation and customer business location understanding.
-keywords:
-  - buildings
-  - building
-  - management
-  - tracks
-  - properties
-  - relationships
-  - customers
-  - including
-  - ownership
-  - tenancy
-  - business
-  - use
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Financial institutions face challenges in building management:

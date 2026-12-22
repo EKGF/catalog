@@ -1,27 +1,3 @@
----
-title: >-
-  Vendor Due Diligence
-summary: >-
-  Vendor due diligence involves comprehensive investigation and assessment of potential suppliers across financial, operational, legal, compliance, and reputational dimensions before entering into business relationships. This use case enables organizations to mitigate supply chain risks, ensure regulatory compliance, and verify vendor capability and reliability through integrated analysis of entity structures, ownership, relationships, and historical performance.
-keywords:
-  - vendor
-  - due
-  - diligence
-  - involves
-  - comprehensive
-  - investigation
-  - assessment
-  - potential
-  - suppliers
-  - financial
-  - operational
-  - legal
-is-part-of:
-  - ..
-is-used-in:
-  []
----
-
 ## The Challenge
 
 Organizations face significant challenges in vendor due diligence:
