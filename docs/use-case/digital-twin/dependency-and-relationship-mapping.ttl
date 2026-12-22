@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/dependency-and-relationship-mapping/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:dependency-and-relationship-mapping a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:dependency-and-relationship-mapping a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:digital-twin ;
     use-case:usedIn id:threat-modeling-and-scenarios ,
-        id:investigation-and-forensics .
+        id:investigation-and-forensics ;
+    outcome:hasOutcome
+        result:faster-more-accurate-change-impact-analysis ,
+        result:reduced-outage-and-incident-impact-through-clearer-blast-radius-awareness ,
+        result:better-prioritization-of-resilience-investments-for-critical-dependency-chains ,
+        result:improved-supplier-concentration-risk-visibility .
+
+result:faster-more-accurate-change-impact-analysis a outcome:Outcome ;
+    rdfs:label "Faster, more accurate change impact analysis"@en .
+
+result:reduced-outage-and-incident-impact-through-clearer-blast-radius-awareness a outcome:Outcome ;
+    rdfs:label "Reduced outage and incident impact through clearer blast radius awareness"@en .
+
+result:better-prioritization-of-resilience-investments-for-critical-dependency-chains a outcome:Outcome ;
+    rdfs:label "Better prioritization of resilience investments for critical dependency chains"@en .
+
+result:improved-supplier-concentration-risk-visibility a outcome:Outcome ;
+    rdfs:label "Improved supplier concentration risk visibility"@en .

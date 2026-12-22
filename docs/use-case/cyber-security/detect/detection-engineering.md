@@ -2,13 +2,6 @@ Detections are business decisions encoded into monitoring logic: what
 signals matter, what risk they represent, and what response they
 should trigger.
 
-## Outcomes
-
-- Higher-quality alerts with fewer false positives
-- Faster adaptation to new threats and business changes
-- Clearer coverage mapping from scenarios to detections
-- Measurable improvement in detection performance over time
-
 ## Typical scope
 
 - Detection lifecycle (design, test, deploy, tune, retire)

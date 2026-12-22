@@ -2,13 +2,6 @@ Recovery should not end at restoration. This use case focuses on
 reducing future impact by making resilience improvements visible,
 prioritized, and owned.
 
-## Outcomes
-
-- Reduced future downtime and faster recovery for critical services
-- Lower risk of repeat incidents through systemic fixes
-- Clear prioritization of resilience investments by business impact
-- Measurable maturity improvements over time
-
 ## Typical scope
 
 - Post-incident resilience backlog (prioritized, funded, owned)

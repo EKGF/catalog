@@ -1,0 +1,123 @@
+"""Run the query of every story on the data of its scenarios.
+
+A scenario passes when the query returns exactly the rows it states: no
+row is missing, and none is extra. The order of the rows is not checked.
+"""
+
+import re
+import sys
+from pathlib import Path
+
+from rdflib import Graph, Namespace, RDF
+from rdflib.namespace import DCAT, RDFS
+
+STORY = Namespace("https://ekgf.org/ontology/story#")
+SPARQL = Namespace("https://ekgf.org/ontology/story-impl-sparql#")
+SBE = Namespace("https://ekgf.org/ontology/specification-by-example#")
+CONCEPT = Namespace("https://ekgf.org/ontology/concept#")
+
+ROOT = Path(__file__).resolve().parent.parent / "docs" / "use-case"
+
+
+class Catalog:
+    """The Turtle files of the use cases, and which file says what."""
+
+    def __init__(self, root):
+        self.facts = Graph()
+        self.data = {}
+        self.queries = {}
+        for path in sorted(root.rglob("*.ttl")):
+            graph = Graph().parse(path)
+            for dataset in graph.subjects(RDF.type, DCAT.Dataset):
+                self.data[dataset] = graph
+            for implementation, name in graph.subject_objects(SPARQL.fileName):
+                self.queries[implementation] = path.parent / str(name)
+            for triple in graph:
+                self.facts.add(triple)
+
+    def variable(self, concept):
+        """The name of the query variable that stands for a data element."""
+        for manifestation in self.facts.objects(concept, CONCEPT.hasManifestation):
+            kinds = self.facts.objects(manifestation, RDF.type)
+            if CONCEPT.SPARQLVariableManifestation in kinds:
+                return str(self.facts.value(manifestation, CONCEPT.manifestationValue))
+        raise ValueError(f"{concept} names no query variable")
+
+    def values(self, state):
+        """The values a request or a result states, by query variable."""
+        return {
+            self.variable(self.facts.value(value, CONCEPT.hasConcept)):
+                self.facts.value(value, SBE.value)
+            for value in self.facts.objects(state, SBE.conceptValue)
+        }
+
+    def run(self, query, scenario):
+        """The rows the query returns, and the rows the scenario states."""
+        given = Graph()
+        for state in self.facts.objects(scenario, SBE.given):
+            for dataset in self.facts.objects(state, SBE.dataset):
+                for triple in self.data[dataset]:
+                    given.add(triple)
+        request = self.values(self.facts.value(scenario, SBE.when))
+        rows = given.query(bound(query, request)).bindings
+        found = [{str(name): term.toPython() for name, term in row.items()} for row in rows]
+        expected = [
+            {name: term.toPython() for name, term in self.values(state).items()}
+            for state in self.facts.objects(scenario, SBE.then)
+        ]
+        return found, expected
+
+
+def bound(query, request):
+    """The query with the values of the request bound to its inputs."""
+    if not request:
+        return query
+    names = " ".join(f"?{name}" for name in request)
+    terms = " ".join(term.n3() for term in request.values())
+    values = f"VALUES ({names}) {{ ({terms}) }}"
+    bound_query, count = re.subn(r"(?m)^WHERE \{", lambda _: f"WHERE {{ {values}", query, count=1)
+    if count != 1:
+        raise ValueError("the query has no line that starts with WHERE {")
+    return bound_query
+
+
+def same(found, expected):
+    """Whether both have the same rows, each as often, in any order."""
+    rest = list(expected)
+    for row in found:
+        if row not in rest:
+            return False
+        rest.remove(row)
+    return not rest
+
+
+def main():
+    catalog = Catalog(ROOT)
+    facts = catalog.facts
+    scenarios = failures = 0
+    for story in sorted(facts.subjects(RDF.type, STORY.Story)):
+        title = facts.value(story, RDFS.label)
+        queries = [
+            catalog.queries[implementation]
+            for implementation in facts.objects(story, STORY.implementedBy)
+            if implementation in catalog.queries
+        ]
+        tests = list(facts.objects(story, SBE.hasScenario))
+        if not queries or not tests:
+            print(f"FAILED {title}: it needs a query and a scenario")
+            failures += 1
+        for path in queries:
+            query = path.read_text(encoding="utf-8")
+            for scenario in tests:
+                scenarios += 1
+                found, expected = catalog.run(query, scenario)
+                if not expected or not same(found, expected):
+                    failures += 1
+                    print(f"FAILED {title}: {facts.value(scenario, RDFS.label)}")
+                    print(f"  expected {expected}\n  found    {found}")
+    print(f"{scenarios} scenarios, {failures} failures")
+    return 1 if failures or not scenarios else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

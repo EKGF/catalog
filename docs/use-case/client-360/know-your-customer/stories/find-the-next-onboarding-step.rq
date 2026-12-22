@@ -1,0 +1,13 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?onboardingStep
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:onboardingStep ?step .
+  ?step rdfs:label ?onboardingStep ;
+    kyc:order ?order .
+  FILTER NOT EXISTS { ?step kyc:completedOn ?date }
+}
+ORDER BY ?order
+LIMIT 1

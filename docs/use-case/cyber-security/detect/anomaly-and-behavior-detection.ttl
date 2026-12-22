@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/anomaly-and-behavior-detection/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:anomaly-and-behavior-detection a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:anomaly-and-behavior-detection a use-case:UseCase ;
     rdfs:label "Anomaly & Behavior Detection"@en ;
     rdfs:comment "Detect suspicious activity by spotting unusual behavior across users, systems, and data flows, complementing rule-based monitoring with risk-aware anomaly detection."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect .
+    use-case:partOf id:detect ;
+    outcome:hasOutcome
+        result:earlier-detection-of-novel-attacks-and-insider-risk-signals ,
+        result:reduced-time-to-identify-scope-and-impacted-assets ,
+        result:better-prioritization-of-investigations-by-criticality-and-risk ,
+        result:stronger-governance-of-behavioral-monitoring-to-protect-trust .
+
+result:earlier-detection-of-novel-attacks-and-insider-risk-signals a outcome:Outcome ;
+    rdfs:label "Earlier detection of novel attacks and insider-risk signals"@en .
+
+result:reduced-time-to-identify-scope-and-impacted-assets a outcome:Outcome ;
+    rdfs:label "Reduced time to identify scope and impacted assets"@en .
+
+result:better-prioritization-of-investigations-by-criticality-and-risk a outcome:Outcome ;
+    rdfs:label "Better prioritization of investigations by criticality and risk"@en .
+
+result:stronger-governance-of-behavioral-monitoring-to-protect-trust a outcome:Outcome ;
+    rdfs:label "Stronger governance of behavioral monitoring to protect trust"@en .

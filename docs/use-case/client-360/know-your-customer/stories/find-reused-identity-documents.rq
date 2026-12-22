@@ -1,0 +1,12 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT DISTINCT ?documentNumber ?customerNumber ?customerName
+WHERE {
+  ?document kyc:documentNumber ?documentNumber ;
+    kyc:presentedBy ?customer .
+  ?other kyc:documentNumber ?documentNumber ;
+    kyc:presentedBy ?someoneElse .
+  FILTER (?customer != ?someoneElse)
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:name ?customerName .
+}
+ORDER BY ?documentNumber ?customerNumber

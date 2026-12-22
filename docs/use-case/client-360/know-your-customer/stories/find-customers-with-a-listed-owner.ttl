@@ -1,0 +1,50 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-customers-with-a-listed-owner> a story:Story ;
+    annotation:slug "find-customers-with-a-listed-owner" ;
+    rdfs:label "Find customers with a listed owner"@en ;
+    rdfs:comment "As a KYC analyst, I want to know which customers are owned by someone on a sanctions list, however many companies are in between, so that an indirect connection does not go unseen."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:sanctions ;
+    story:playedBy who:kyc-analyst ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/sanctions/risk-mitigation> ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:customer-name ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:listed-name ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:watch-list ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-customers-with-a-listed-owner/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "A holding company stands between two customers and a listed person"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
+            sbe:when [ a sbe:StoryRequest ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1002" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Brindlewick Trading" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:listed-name ; sbe:value "Zephyrin Coldwater" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:watch-list ; sbe:value "Example list B" ] ] ,
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1005" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Quillhaven Marine" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:listed-name ; sbe:value "Zephyrin Coldwater" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:watch-list ; sbe:value "Example list B" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-customers-with-a-listed-owner/sparql> a sparql:SELECT ;
+    rdfs:label "Find customers with a listed owner, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-customers-with-a-listed-owner.rq" .

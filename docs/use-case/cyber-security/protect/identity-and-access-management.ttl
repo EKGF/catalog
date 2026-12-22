@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/identity-and-access-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:identity-and-access-management a use-case:UseCase ;
@@ -10,4 +12,25 @@ id:identity-and-access-management a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
-        id:saas .
+        id:saas ;
+    outcome:hasOutcome
+        result:reduced-unauthorized-access-and-account-misuse ,
+        result:faster-onboarding-offboarding-with-less-operational-friction ,
+        result:clear-accountability-for-access-approvals-and-exceptions ,
+        result:improved-audit-readiness ,
+        result:lower-likelihood-of-breaches-caused-by-credential-compromise .
+
+result:reduced-unauthorized-access-and-account-misuse a outcome:Outcome ;
+    rdfs:label "Reduced unauthorized access and account misuse"@en .
+
+result:faster-onboarding-offboarding-with-less-operational-friction a outcome:Outcome ;
+    rdfs:label "Faster onboarding/offboarding with less operational friction"@en .
+
+result:clear-accountability-for-access-approvals-and-exceptions a outcome:Outcome ;
+    rdfs:label "Clear accountability for access approvals and exceptions"@en .
+
+result:improved-audit-readiness a outcome:Outcome ;
+    rdfs:label "Improved audit readiness (who had access, when, and why)"@en .
+
+result:lower-likelihood-of-breaches-caused-by-credential-compromise a outcome:Outcome ;
+    rdfs:label "Lower likelihood of breaches caused by credential compromise"@en .

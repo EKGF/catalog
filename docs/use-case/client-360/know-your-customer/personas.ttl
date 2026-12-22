@@ -1,0 +1,37 @@
+# Who the stories of Know Your Customer and of the use cases beneath it are
+# for. A persona belongs to the highest use case that needs it.
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix persona: <https://ekgf.org/ontology/persona#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+who:kyc-analyst a persona:Persona ;
+    annotation:slug "kyc-analyst" ;
+    rdfs:label "KYC analyst"@en ;
+    rdfs:comment "Reviews customers, records and alerts, and decides which of them need a closer look."@en ;
+    persona:partOfUseCase id:know-your-customer .
+
+who:relationship-manager a persona:Persona ;
+    annotation:slug "relationship-manager" ;
+    rdfs:label "Relationship manager"@en ;
+    rdfs:comment "Brings new customers in and is their contact at the bank."@en ;
+    persona:partOfUseCase id:know-your-customer .
+
+who:compliance-officer a persona:Persona ;
+    annotation:slug "compliance-officer" ;
+    rdfs:label "Compliance officer"@en ;
+    rdfs:comment "Shows that the bank does what it has to do, to regulators and to its own management."@en ;
+    persona:partOfUseCase id:know-your-customer .
+
+who:privacy-officer a persona:Persona ;
+    annotation:slug "privacy-officer" ;
+    rdfs:label "Privacy officer"@en ;
+    rdfs:comment "Looks after the personal data of customers and answers their requests about it."@en ;
+    persona:partOfUseCase id:gdpr .
+
+who:aml-investigator a persona:Persona ;
+    annotation:slug "aml-investigator" ;
+    rdfs:label "AML investigator"@en ;
+    rdfs:comment "Follows money and connections between parties to find out what is behind an alert."@en ;
+    persona:partOfUseCase id:anti-money-laundering .

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/security-architecture-and-standards/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:security-architecture-and-standards a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:security-architecture-and-standards a use-case:UseCase ;
     use-case:partOf id:govern ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:faster-delivery-through-pre-approved-security-patterns ,
+        result:reduced-architectural-risk-and-fewer-late-stage-security-surprises ,
+        result:consistent-controls-across-services-and-environments ,
+        result:clear-exception-handling-with-compensating-controls .
+
+result:faster-delivery-through-pre-approved-security-patterns a outcome:Outcome ;
+    rdfs:label "Faster delivery through pre-approved security patterns"@en .
+
+result:reduced-architectural-risk-and-fewer-late-stage-security-surprises a outcome:Outcome ;
+    rdfs:label "Reduced architectural risk and fewer late-stage security surprises"@en .
+
+result:consistent-controls-across-services-and-environments a outcome:Outcome ;
+    rdfs:label "Consistent controls across services and environments"@en .
+
+result:clear-exception-handling-with-compensating-controls a outcome:Outcome ;
+    rdfs:label "Clear exception handling with compensating controls"@en .

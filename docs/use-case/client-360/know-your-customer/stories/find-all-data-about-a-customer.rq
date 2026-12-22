@@ -1,0 +1,11 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?systemName ?dataCategory
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  ?record kyc:describes ?customer ;
+    kyc:system/rdfs:label ?systemName ;
+    kyc:holds ?dataCategory .
+}
+ORDER BY ?systemName ?dataCategory

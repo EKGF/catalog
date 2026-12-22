@@ -1,0 +1,11 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?riskFactor ?riskPoints
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:riskFactor ?factor .
+  ?factor rdfs:label ?riskFactor ;
+    kyc:points ?riskPoints .
+}
+ORDER BY DESC(?riskPoints)

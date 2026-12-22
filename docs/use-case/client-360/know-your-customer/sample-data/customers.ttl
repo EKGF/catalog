@@ -1,0 +1,175 @@
+# Invented data: the customers of Fernmoor Bank, which does not exist.
+# Every person, company, country and document in it is fictitious.
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix ex: <https://example.org/kyc/> .
+@prefix kyc: <https://example.org/kyc/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+data:kyc-sample-customers a dcat:Dataset ;
+    rdfs:label "Sample customers"@en ;
+    rdfs:comment "Invented customers of a bank that does not exist, with their records in three systems, identity documents, owners, relationships, consent, risk factors and onboarding steps."@en .
+
+# Countries
+
+ex:kelmoria rdfs:label "Kelmoria" .
+ex:estrava rdfs:label "Estrava" .
+ex:vellund rdfs:label "Vellund" .
+
+# Customers
+
+ex:orla a kyc:Customer ;
+    kyc:customerNumber "C-1001" ;
+    kyc:name "Orla Fennimore-Quill" ;
+    kyc:dateOfBirth "1979-03-14"^^xsd:date ;
+    kyc:country ex:kelmoria ;
+    kyc:address "4 Lantern Steps, Port Amberley" ;
+    kyc:nextReview "2026-04-30"^^xsd:date .
+
+ex:brindlewick a kyc:Customer ;
+    kyc:customerNumber "C-1002" ;
+    kyc:name "Brindlewick Trading" ;
+    kyc:country ex:estrava ;
+    kyc:address "Unit 7, Cooper's Wharf, Saltmere" ;
+    kyc:ownedBy ex:umberglass ;
+    kyc:nextReview "2026-11-15"^^xsd:date .
+
+ex:tobias a kyc:Customer ;
+    kyc:customerNumber "C-1003" ;
+    kyc:name "Tobias Marrowdale" ;
+    kyc:dateOfBirth "1985-11-02"^^xsd:date ;
+    kyc:country ex:vellund ;
+    kyc:address "19 Thistle Row, Highmarch" ;
+    kyc:nextReview "2027-01-20"^^xsd:date .
+
+ex:ysolde a kyc:Customer ;
+    kyc:customerNumber "C-1004" ;
+    kyc:name "Ysolde Tarnwick" ;
+    kyc:dateOfBirth "1991-06-30"^^xsd:date ;
+    kyc:country ex:kelmoria ;
+    kyc:address "2 Gannet Lane, Port Amberley" ;
+    kyc:nextReview "2026-05-31"^^xsd:date .
+
+ex:quillhaven a kyc:Customer ;
+    kyc:customerNumber "C-1005" ;
+    kyc:name "Quillhaven Marine" ;
+    kyc:country ex:kelmoria ;
+    kyc:address "Unit 7, Cooper's Wharf, Saltmere" ;
+    kyc:ownedBy ex:umberglass ;
+    kyc:nextReview "2026-09-30"^^xsd:date .
+
+ex:casimir a kyc:Customer ;
+    kyc:customerNumber "C-1006" ;
+    kyc:name "Casimir Oddlestone" ;
+    kyc:dateOfBirth "1968-01-22"^^xsd:date ;
+    kyc:country ex:estrava ;
+    kyc:address "81 Millrace Road, Saltmere" ;
+    kyc:nextReview "2026-12-01"^^xsd:date .
+
+ex:perpetua a kyc:Customer ;
+    kyc:customerNumber "C-1007" ;
+    kyc:name "Perpetua Wexcombe" ;
+    kyc:dateOfBirth "1996-08-09"^^xsd:date ;
+    kyc:country ex:vellund ;
+    kyc:address "5 Orchard Steps, Highmarch" .
+
+ex:larkspur a kyc:Customer ;
+    kyc:customerNumber "C-1008" ;
+    kyc:name "Larkspur Freight" ;
+    kyc:country ex:vellund ;
+    kyc:address "Dock Office, Highmarch" ;
+    kyc:ownedBy ex:orla ;
+    kyc:nextReview "2027-02-28"^^xsd:date .
+
+# Owners and other people who are not customers
+
+ex:umberglass kyc:name "Umberglass Holdings" ;
+    kyc:ownedBy ex:zephyrin .
+ex:zephyrin kyc:name "Zephyrin Coldwater" ;
+    kyc:dateOfBirth "1959-09-17"^^xsd:date .
+ex:rosamund kyc:name "Rosamund Tarnwick" .
+ex:barnaby kyc:name "Barnaby Gildersleet" .
+
+# Relationships between people
+
+ex:ysolde kyc:sisterOf ex:rosamund .
+ex:rosamund kyc:businessPartnerOf ex:barnaby .
+
+# Records in the systems of the bank
+
+ex:branch-system rdfs:label "Branch system" .
+ex:mobile-app rdfs:label "Mobile app" .
+ex:card-system rdfs:label "Card system" .
+
+ex:record-b-310 a kyc:Record ; kyc:describes ex:orla ;
+    kyc:recordNumber "B-310" ; kyc:system ex:branch-system ;
+    kyc:recordedName "Orla Fennimore-Quill" ;
+    kyc:recordedDateOfBirth "1979-03-14"^^xsd:date ;
+    kyc:recordedPhone "555-0141" ;
+    kyc:holds "Contact details" , "Identity documents" .
+ex:record-m-872 a kyc:Record ; kyc:describes ex:orla ;
+    kyc:recordNumber "M-872" ; kyc:system ex:mobile-app ;
+    kyc:recordedName "O. Fennimore" ;
+    kyc:recordedDateOfBirth "1979-03-14"^^xsd:date ;
+    kyc:recordedPhone "555-0141" ;
+    kyc:holds "Contact details" , "Device details" .
+ex:record-c-055 a kyc:Record ; kyc:describes ex:tobias ;
+    kyc:recordNumber "C-055" ; kyc:system ex:card-system ;
+    kyc:recordedName "Tobias Marrowdale" ;
+    kyc:recordedDateOfBirth "1985-11-02"^^xsd:date ;
+    kyc:recordedPhone "555-0163" ;
+    kyc:holds "Card payments" .
+# Not linked to a customer yet.
+ex:record-m-901 a kyc:Record ;
+    kyc:recordNumber "M-901" ; kyc:system ex:mobile-app ;
+    kyc:recordedName "Toby Marrowdale" ;
+    kyc:recordedDateOfBirth "1985-11-02"^^xsd:date ;
+    kyc:recordedPhone "555-0163" ;
+    kyc:holds "Device details" .
+ex:record-m-944 a kyc:Record ;
+    kyc:recordNumber "M-944" ; kyc:system ex:mobile-app ;
+    kyc:recordedName "T. Marrow" ;
+    kyc:recordedDateOfBirth "1985-11-02"^^xsd:date ;
+    kyc:recordedPhone "555-0199" ;
+    kyc:holds "Device details" .
+
+# Identity documents
+
+ex:document-1 a kyc:IdentityDocument ; kyc:presentedBy ex:orla ;
+    kyc:documentNumber "KEL-448120" ; kyc:expiresOn "2026-02-28"^^xsd:date .
+ex:document-2 a kyc:IdentityDocument ; kyc:presentedBy ex:tobias ;
+    kyc:documentNumber "VEL-203377" ; kyc:expiresOn "2031-07-01"^^xsd:date .
+ex:document-3 a kyc:IdentityDocument ; kyc:presentedBy ex:casimir ;
+    kyc:documentNumber "EST-917004" ; kyc:expiresOn "2029-10-12"^^xsd:date .
+ex:document-4 a kyc:IdentityDocument ; kyc:presentedBy ex:perpetua ;
+    kyc:documentNumber "VEL-203377" ; kyc:expiresOn "2031-07-01"^^xsd:date .
+
+# Purposes for which data is processed, and consent
+
+ex:marketing rdfs:label "Marketing" ; kyc:reliesOnConsent true .
+ex:payments rdfs:label "Payments" ; kyc:reliesOnConsent false .
+ex:orla kyc:processedFor ex:marketing , ex:payments ; kyc:consentsTo ex:marketing .
+ex:tobias kyc:processedFor ex:marketing , ex:payments .
+ex:ysolde kyc:processedFor ex:payments .
+
+# Risk factors, with invented points
+
+ex:tobias kyc:riskFactor
+    [ rdfs:label "Customer for less than a year" ; kyc:points 10 ] .
+ex:casimir kyc:riskFactor
+    [ rdfs:label "Name on a watch list" ; kyc:points 50 ] ,
+    [ rdfs:label "Financial crime record" ; kyc:points 25 ] ,
+    [ rdfs:label "Customer for less than a year" ; kyc:points 10 ] .
+ex:standard a kyc:DueDiligenceLevel ; rdfs:label "Standard" ;
+    kyc:fromPoints 0 ; kyc:belowPoints 40 .
+ex:enhanced a kyc:DueDiligenceLevel ; rdfs:label "Enhanced" ;
+    kyc:fromPoints 40 ; kyc:belowPoints 1000 .
+
+# Onboarding
+
+ex:perpetua kyc:onboardingStep
+    [ rdfs:label "Verify identity" ; kyc:order 1 ; kyc:completedOn "2026-03-02"^^xsd:date ] ,
+    [ rdfs:label "Screen against watch lists" ; kyc:order 2 ; kyc:completedOn "2026-03-03"^^xsd:date ] ,
+    [ rdfs:label "Rate the risk" ; kyc:order 3 ] ,
+    [ rdfs:label "Choose the due diligence" ; kyc:order 4 ] .

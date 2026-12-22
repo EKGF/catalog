@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/respond/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:respond a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:respond a use-case:UseCase ;
     rdfs:label "Respond (Cybersecurity Incident Response)"@en ;
     rdfs:comment "Respond covers how the organization handles security incidents: triage, investigation, containment, communication, and decision-making to minimize business impact and meet obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security .
+    use-case:partOf id:cyber-security ;
+    outcome:hasOutcome
+        result:reduced-downtime-and-financial-impact-from-incidents ,
+        result:faster-more-consistent-decisions-during-crises ,
+        result:better-coordination-across-it-security-legal-risk-and-communications ,
+        result:stronger-evidence-and-documentation-for-audits-and-post-incident-review .
+
+result:reduced-downtime-and-financial-impact-from-incidents a outcome:Outcome ;
+    rdfs:label "Reduced downtime and financial impact from incidents"@en .
+
+result:faster-more-consistent-decisions-during-crises a outcome:Outcome ;
+    rdfs:label "Faster, more consistent decisions during crises"@en .
+
+result:better-coordination-across-it-security-legal-risk-and-communications a outcome:Outcome ;
+    rdfs:label "Better coordination across IT, security, legal, risk, and communications"@en .
+
+result:stronger-evidence-and-documentation-for-audits-and-post-incident-review a outcome:Outcome ;
+    rdfs:label "Stronger evidence and documentation for audits and post-incident review"@en .

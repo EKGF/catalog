@@ -1,0 +1,12 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?controllerName (COUNT(DISTINCT ?alert) AS ?alertCount)
+WHERE {
+  ?alert a kyc:Alert ;
+    kyc:about/kyc:ownedBy+ ?controller .
+  # The top of the chain has no owner of its own.
+  FILTER NOT EXISTS { ?controller kyc:ownedBy ?owner }
+  ?controller kyc:name ?controllerName .
+}
+GROUP BY ?controllerName
+HAVING (COUNT(DISTINCT ?alert) > 1)
+ORDER BY DESC(?alertCount)

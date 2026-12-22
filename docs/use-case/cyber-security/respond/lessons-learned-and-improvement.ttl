@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/lessons-learned-and-improvement/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:lessons-learned-and-improvement a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:lessons-learned-and-improvement a use-case:UseCase ;
     rdfs:label "Lessons Learned & Improvement"@en ;
     rdfs:comment "Turn incidents into measurable improvements by identifying root causes, closing gaps, and tracking follow-up actions that reduce future business impact."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:respond .
+    use-case:partOf id:respond ;
+    outcome:hasOutcome
+        result:reduced-recurrence-of-similar-incidents ,
+        result:clear-accountability-for-follow-up-actions-and-deadlines ,
+        result:better-controls-detections-and-response-playbooks-over-time ,
+        result:improved-executive-visibility-into-systemic-risk-and-progress .
+
+result:reduced-recurrence-of-similar-incidents a outcome:Outcome ;
+    rdfs:label "Reduced recurrence of similar incidents"@en .
+
+result:clear-accountability-for-follow-up-actions-and-deadlines a outcome:Outcome ;
+    rdfs:label "Clear accountability for follow-up actions and deadlines"@en .
+
+result:better-controls-detections-and-response-playbooks-over-time a outcome:Outcome ;
+    rdfs:label "Better controls, detections, and response playbooks over time"@en .
+
+result:improved-executive-visibility-into-systemic-risk-and-progress a outcome:Outcome ;
+    rdfs:label "Improved executive visibility into systemic risk and progress"@en .

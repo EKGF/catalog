@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/customer-risk-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:customer-risk-management a use-case:UseCase ;
     annotation:slug "customer-risk-management" ;
     rdfs:label "Risk Management"@en ;
     rdfs:comment "Risk management integrates multiple risk factors including sanctions, PEPs, crime records, transaction patterns, and relationships to assess customer risk levels and determine appropriate due diligence measures. This use case addresses aggregating risk data from fragmented sources, maintaining dynamic risk profiles that evolve over time, applying consistent risk methodologies, understanding network risk propagation, enabling risk-based workflows, and providing explainable risk decisions with complete documentation for regulatory compliance."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:enhanced-risk-detection ,
+        result:regulatory-compliance ,
+        result:resource-optimization ,
+        result:customer-experience ,
+        result:proactive-risk-management ,
+        result:cost-reduction .
+
+result:enhanced-risk-detection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced risk detection"@en ;
+    rdfs:comment "Identify high-risk customers more accurately through comprehensive assessment"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Demonstrate risk-based approach with complete documentation and audit trail"@en .
+
+result:resource-optimization a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Resource optimization"@en ;
+    rdfs:comment "Allocate due diligence resources based on actual risk levels"@en .
+
+result:customer-experience a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Customer experience"@en ;
+    rdfs:comment "Streamline onboarding for low-risk customers while maintaining security"@en .
+
+result:proactive-risk-management a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Proactive risk management"@en ;
+    rdfs:comment "Detect emerging risks before they become compliance violations"@en .
+
+result:cost-reduction a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Cost reduction"@en ;
+    rdfs:comment "Reduce false positives and optimize risk management operations"@en .

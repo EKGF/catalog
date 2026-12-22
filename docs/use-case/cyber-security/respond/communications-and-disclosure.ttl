@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/communications-and-disclosure/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:communications-and-disclosure a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:communications-and-disclosure a use-case:UseCase ;
     rdfs:label "Communications & Disclosure"@en ;
     rdfs:comment "Coordinate internal and external communications during incidents so stakeholders receive timely, accurate information and the organization meets regulatory, contractual, and customer obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:respond .
+    use-case:partOf id:respond ;
+    outcome:hasOutcome
+        result:faster-more-consistent-stakeholder-updates-during-incidents ,
+        result:reduced-reputational-impact-through-clear-and-accurate-messaging ,
+        result:better-compliance-with-notification-obligations-and-timelines ,
+        result:clear-coordination-between-security-legal-risk-and-communications-teams .
+
+result:faster-more-consistent-stakeholder-updates-during-incidents a outcome:Outcome ;
+    rdfs:label "Faster, more consistent stakeholder updates during incidents"@en .
+
+result:reduced-reputational-impact-through-clear-and-accurate-messaging a outcome:Outcome ;
+    rdfs:label "Reduced reputational impact through clear and accurate messaging"@en .
+
+result:better-compliance-with-notification-obligations-and-timelines a outcome:Outcome ;
+    rdfs:label "Better compliance with notification obligations and timelines"@en .
+
+result:clear-coordination-between-security-legal-risk-and-communications-teams a outcome:Outcome ;
+    rdfs:label "Clear coordination between security, legal, risk, and communications teams"@en .

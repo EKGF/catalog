@@ -1,0 +1,11 @@
+# Input: ?timesCustomsValue
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?tradeReference ?invoiceAmount ?customsValue
+WHERE {
+  ?deal a kyc:TradeDeal ;
+    kyc:tradeReference ?tradeReference ;
+    kyc:invoiceAmount ?invoiceAmount ;
+    kyc:customsValue ?customsValue .
+  FILTER (?invoiceAmount > ?timesCustomsValue * ?customsValue)
+}
+ORDER BY ?tradeReference

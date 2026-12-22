@@ -51,20 +51,3 @@ capabilities:
   across systems for deletion when requested
 - **Compliance documentation** — Maintain complete audit trail of data
   processing activities
-
-## Business Value
-
-- **Regulatory compliance** — It would make any organization compliant
-  with GDPR for instance
-- **Customer trust** — Demonstrate commitment to data protection and
-  privacy
-- **Operational efficiency** — Centralized data management reduces
-  complexity and improves data quality
-- **Risk mitigation** — Avoid GDPR fines and penalties through
-  effective compliance
-- **Data quality** — Improved data quality through unified data
-  management
-- **Customer insights** — Better understanding of customers through
-  holistic data view
-- **Competitive advantage** — GDPR compliance as a differentiator in
-  the market

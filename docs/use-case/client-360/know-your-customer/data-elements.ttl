@@ -1,0 +1,424 @@
+# The data elements that the stories of Know Your Customer and of the use
+# cases beneath it take as input and give as output. Each names the variable
+# that stands for it in the queries.
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+id:know-your-customer concept:ownsConceptSet
+    <https://ekgf.org/catalog/id/concept-set/know-your-customer> .
+
+<https://ekgf.org/catalog/id/concept-set/know-your-customer> a concept:ConceptSet ;
+    annotation:slug "know-your-customer" ;
+    rdfs:label "Know Your Customer data elements"@en ;
+    rdfs:comment "What the stories of Know Your Customer and of the use cases beneath it ask for and answer with."@en .
+
+element:customer-number a concept:DataElementConcept ;
+    annotation:slug "customer-number" ;
+    rdfs:label "Customer number"@en ;
+    rdfs:comment "The number the bank gives a customer."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "customerNumber" ] .
+
+element:customer-name a concept:DataElementConcept ;
+    annotation:slug "customer-name" ;
+    rdfs:label "Customer name"@en ;
+    rdfs:comment "The name under which the bank knows a customer."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "customerName" ] .
+
+element:country a concept:DataElementConcept ;
+    annotation:slug "country" ;
+    rdfs:label "Country"@en ;
+    rdfs:comment "The country a customer or counterparty is in."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "countryName" ] .
+
+element:as-of-date a concept:DataElementConcept ;
+    annotation:slug "as-of-date" ;
+    rdfs:label "As-of date"@en ;
+    rdfs:comment "The date for which the question is asked."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "asOfDate" ] .
+
+element:review-due-date a concept:DataElementConcept ;
+    annotation:slug "review-due-date" ;
+    rdfs:label "Review due date"@en ;
+    rdfs:comment "The date by which a customer is to be reviewed again."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "reviewDueDate" ] .
+
+element:source-system a concept:DataElementConcept ;
+    annotation:slug "source-system" ;
+    rdfs:label "Source system"@en ;
+    rdfs:comment "The system of the bank that holds a record."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "systemName" ] .
+
+element:record-number a concept:DataElementConcept ;
+    annotation:slug "record-number" ;
+    rdfs:label "Record number"@en ;
+    rdfs:comment "The number of a record in its source system."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "recordNumber" ] .
+
+element:recorded-name a concept:DataElementConcept ;
+    annotation:slug "recorded-name" ;
+    rdfs:label "Recorded name"@en ;
+    rdfs:comment "The name written in a record, which can differ from the customer name."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "recordedName" ] .
+
+element:onboarding-step a concept:DataElementConcept ;
+    annotation:slug "onboarding-step" ;
+    rdfs:label "Onboarding step"@en ;
+    rdfs:comment "A step a new customer goes through before being accepted."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "onboardingStep" ] .
+
+element:document-number a concept:DataElementConcept ;
+    annotation:slug "document-number" ;
+    rdfs:label "Document number"@en ;
+    rdfs:comment "The number printed on an identity document."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "documentNumber" ] .
+
+element:document-expiry-date a concept:DataElementConcept ;
+    annotation:slug "document-expiry-date" ;
+    rdfs:label "Document expiry date"@en ;
+    rdfs:comment "The last day on which an identity document is valid."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "expiryDate" ] .
+
+element:watch-list a concept:DataElementConcept ;
+    annotation:slug "watch-list" ;
+    rdfs:label "Watch list"@en ;
+    rdfs:comment "A list of names that customers are screened against."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "listName" ] .
+
+element:listed-name a concept:DataElementConcept ;
+    annotation:slug "listed-name" ;
+    rdfs:label "Listed name"@en ;
+    rdfs:comment "A name as it is written on a watch list."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "listedName" ] .
+
+element:match-basis a concept:DataElementConcept ;
+    annotation:slug "match-basis" ;
+    rdfs:label "Match basis"@en ;
+    rdfs:comment "What a customer and a listed name have in common, and what they do not."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "matchBasis" ] .
+
+element:public-official a concept:DataElementConcept ;
+    annotation:slug "public-official" ;
+    rdfs:label "Public official"@en ;
+    rdfs:comment "A person who holds or held a public office."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "officialName" ] .
+
+element:public-office a concept:DataElementConcept ;
+    annotation:slug "public-office" ;
+    rdfs:label "Public office"@en ;
+    rdfs:comment "The office a public official holds or held."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "officeName" ] .
+
+element:office-status a concept:DataElementConcept ;
+    annotation:slug "office-status" ;
+    rdfs:label "Office status"@en ;
+    rdfs:comment "Whether the office is held on the as-of date: current or former."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "officeStatus" ] .
+
+element:offence a concept:DataElementConcept ;
+    annotation:slug "offence" ;
+    rdfs:label "Offence"@en ;
+    rdfs:comment "What a person was convicted of."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "offenceName" ] .
+
+element:conviction-date a concept:DataElementConcept ;
+    annotation:slug "conviction-date" ;
+    rdfs:label "Conviction date"@en ;
+    rdfs:comment "The date of a conviction."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "convictionDate" ] .
+
+element:financial-crime-indicator a concept:DataElementConcept ;
+    annotation:slug "financial-crime-indicator" ;
+    rdfs:label "Financial crime indicator"@en ;
+    rdfs:comment "Whether an offence is a financial crime."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "isFinancialCrime" ] .
+
+element:risk-factor a concept:DataElementConcept ;
+    annotation:slug "risk-factor" ;
+    rdfs:label "Risk factor"@en ;
+    rdfs:comment "Something that raises the risk rating of a customer."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "riskFactor" ] .
+
+element:risk-points a concept:DataElementConcept ;
+    annotation:slug "risk-points" ;
+    rdfs:label "Risk points"@en ;
+    rdfs:comment "How much a risk factor adds to the risk rating, or the sum over all factors."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "riskPoints" ] .
+
+element:due-diligence-level a concept:DataElementConcept ;
+    annotation:slug "due-diligence-level" ;
+    rdfs:label "Due diligence level"@en ;
+    rdfs:comment "How thoroughly a customer is examined."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "dueDiligenceLevel" ] .
+
+element:month a concept:DataElementConcept ;
+    annotation:slug "month" ;
+    rdfs:label "Month"@en ;
+    rdfs:comment "A calendar month, written as year and month."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "month" ] .
+
+element:times-usual a concept:DataElementConcept ;
+    annotation:slug "times-usual" ;
+    rdfs:label "Times the usual amount"@en ;
+    rdfs:comment "How many times the usual monthly amount counts as unusual."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "timesUsual" ] .
+
+element:month-total a concept:DataElementConcept ;
+    annotation:slug "month-total" ;
+    rdfs:label "Total of the month"@en ;
+    rdfs:comment "What a customer paid in one month."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "monthTotal" ] .
+
+element:usual-month-total a concept:DataElementConcept ;
+    annotation:slug "usual-month-total" ;
+    rdfs:label "Usual monthly total"@en ;
+    rdfs:comment "The average of what a customer paid in each earlier month."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "usualMonthTotal" ] .
+
+element:channel a concept:DataElementConcept ;
+    annotation:slug "channel" ;
+    rdfs:label "Channel"@en ;
+    rdfs:comment "How a payment was made, such as online or at a branch."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "channelName" ] .
+
+element:payment-count a concept:DataElementConcept ;
+    annotation:slug "payment-count" ;
+    rdfs:label "Number of payments"@en ;
+    rdfs:comment "How many payments there are."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "paymentCount" ] .
+
+element:total-paid a concept:DataElementConcept ;
+    annotation:slug "total-paid" ;
+    rdfs:label "Total paid"@en ;
+    rdfs:comment "The sum of a number of payments."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "totalPaid" ] .
+
+element:income-source a concept:DataElementConcept ;
+    annotation:slug "income-source" ;
+    rdfs:label "Income source"@en ;
+    rdfs:comment "A person or organization that pays a customer."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "incomeSource" ] .
+
+element:declared-income a concept:DataElementConcept ;
+    annotation:slug "declared-income" ;
+    rdfs:label "Declared income"@en ;
+    rdfs:comment "The income from one source that a customer told the bank to expect."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "declaredIncome" ] .
+
+element:received-income a concept:DataElementConcept ;
+    annotation:slug "received-income" ;
+    rdfs:label "Received income"@en ;
+    rdfs:comment "The income from one source that arrived."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "receivedIncome" ] .
+
+element:connected-company a concept:DataElementConcept ;
+    annotation:slug "connected-company" ;
+    rdfs:label "Connected company"@en ;
+    rdfs:comment "A company that a customer owns, directly or through other companies."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "companyName" ] .
+
+element:data-category a concept:DataElementConcept ;
+    annotation:slug "data-category" ;
+    rdfs:label "Data category"@en ;
+    rdfs:comment "A kind of personal data, such as contact details."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "dataCategory" ] .
+
+element:processing-purpose a concept:DataElementConcept ;
+    annotation:slug "processing-purpose" ;
+    rdfs:label "Processing purpose"@en ;
+    rdfs:comment "What personal data is used for."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "processingPurpose" ] .
+
+element:controlling-party a concept:DataElementConcept ;
+    annotation:slug "controlling-party" ;
+    rdfs:label "Controlling party"@en ;
+    rdfs:comment "The owner at the top of a chain of companies."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "controllerName" ] .
+
+element:alert-count a concept:DataElementConcept ;
+    annotation:slug "alert-count" ;
+    rdfs:label "Number of alerts"@en ;
+    rdfs:comment "How many alerts there are."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "alertCount" ] .
+
+element:first-party a concept:DataElementConcept ;
+    annotation:slug "first-party" ;
+    rdfs:label "First party"@en ;
+    rdfs:comment "The first of the parties that pay each other in a circle."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "firstParty" ] .
+
+element:second-party a concept:DataElementConcept ;
+    annotation:slug "second-party" ;
+    rdfs:label "Second party"@en ;
+    rdfs:comment "The party paid by the first."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "secondParty" ] .
+
+element:third-party a concept:DataElementConcept ;
+    annotation:slug "third-party" ;
+    rdfs:label "Third party"@en ;
+    rdfs:comment "The party paid by the second, which pays the first."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "thirdParty" ] .
+
+element:shared-detail a concept:DataElementConcept ;
+    annotation:slug "shared-detail" ;
+    rdfs:label "Shared detail"@en ;
+    rdfs:comment "A detail that two customers have in common, such as an address."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "sharedDetail" ] .
+
+element:message-reference a concept:DataElementConcept ;
+    annotation:slug "message-reference" ;
+    rdfs:label "Message reference"@en ;
+    rdfs:comment "The reference of a payment message between banks."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "messageReference" ] .
+
+element:account-number a concept:DataElementConcept ;
+    annotation:slug "account-number" ;
+    rdfs:label "Account number"@en ;
+    rdfs:comment "The number of a bank account."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "accountNumber" ] .
+
+element:account-holder a concept:DataElementConcept ;
+    annotation:slug "account-holder" ;
+    rdfs:label "Account holder"@en ;
+    rdfs:comment "The name of the party an account belongs to."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "accountHolder" ] .
+
+element:trade-reference a concept:DataElementConcept ;
+    annotation:slug "trade-reference" ;
+    rdfs:label "Trade reference"@en ;
+    rdfs:comment "The reference of a trade deal."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "tradeReference" ] .
+
+element:invoice-amount a concept:DataElementConcept ;
+    annotation:slug "invoice-amount" ;
+    rdfs:label "Invoice amount"@en ;
+    rdfs:comment "What the importer is asked to pay for the goods."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "invoiceAmount" ] .
+
+element:customs-value a concept:DataElementConcept ;
+    annotation:slug "customs-value" ;
+    rdfs:label "Customs value"@en ;
+    rdfs:comment "The value of the goods declared to customs."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "customsValue" ] .
+
+element:times-customs-value a concept:DataElementConcept ;
+    annotation:slug "times-customs-value" ;
+    rdfs:label "Times the customs value"@en ;
+    rdfs:comment "How many times the customs value counts as too much for an invoice."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "timesCustomsValue" ] .
+
+element:exporter a concept:DataElementConcept ;
+    annotation:slug "exporter" ;
+    rdfs:label "Exporter"@en ;
+    rdfs:comment "The party that sells and ships the goods."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "exporterName" ] .
+
+element:importer a concept:DataElementConcept ;
+    annotation:slug "importer" ;
+    rdfs:label "Importer"@en ;
+    rdfs:comment "The party that buys and receives the goods."@en ;
+    concept:inConceptSet <https://ekgf.org/catalog/id/concept-set/know-your-customer> ;
+    concept:hasManifestation [ a concept:SPARQLVariableManifestation ;
+        concept:manifestationValue "importerName" ] .

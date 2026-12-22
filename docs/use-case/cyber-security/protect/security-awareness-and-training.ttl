@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/security-awareness-and-training/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:security-awareness-and-training a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:security-awareness-and-training a use-case:UseCase ;
     rdfs:label "Security Awareness & Training"@en ;
     rdfs:comment "Reduce human-driven security risk by building practical security awareness, role-based training, and feedback loops that improve everyday decisions and incident reporting."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:protect .
+    use-case:partOf id:protect ;
+    outcome:hasOutcome
+        result:reduced-success-rate-of-phishing-and-social-engineering-attacks ,
+        result:faster-reporting-of-suspicious-activity-by-staff ,
+        result:fewer-policy-violations-caused-by-misunderstanding ,
+        result:stronger-security-culture-and-shared-accountability .
+
+result:reduced-success-rate-of-phishing-and-social-engineering-attacks a outcome:Outcome ;
+    rdfs:label "Reduced success rate of phishing and social engineering attacks"@en .
+
+result:faster-reporting-of-suspicious-activity-by-staff a outcome:Outcome ;
+    rdfs:label "Faster reporting of suspicious activity by staff"@en .
+
+result:fewer-policy-violations-caused-by-misunderstanding a outcome:Outcome ;
+    rdfs:label "Fewer policy violations caused by misunderstanding"@en .
+
+result:stronger-security-culture-and-shared-accountability a outcome:Outcome ;
+    rdfs:label "Stronger security culture and shared accountability"@en .

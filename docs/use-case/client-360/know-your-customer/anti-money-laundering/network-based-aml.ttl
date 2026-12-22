@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/network-based-aml/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:network-based-aml a use-case:UseCase ;
     annotation:slug "network-based-aml" ;
     rdfs:label "Network Based AML"@en ;
     rdfs:comment "Network-based AML detects money laundering schemes involving multiple interconnected parties by analyzing relationship networks and transaction patterns. This use case addresses identifying hidden connections between parties, detecting complex network structures, understanding how money laundering networks evolve over time, distinguishing legitimate business networks from criminal networks, and leveraging KYC relationship data to identify suspicious patterns across customer networks."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:anti-money-laundering .
+    use-case:partOf id:anti-money-laundering ;
+    outcome:hasOutcome
+        result:enhanced-detection ,
+        result:network-insights ,
+        result:proactive-monitoring ,
+        result:regulatory-compliance ,
+        result:operational-efficiency ,
+        result:risk-mitigation .
+
+result:enhanced-detection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced detection"@en ;
+    rdfs:comment "Identify sophisticated money laundering schemes that span multiple parties"@en .
+
+result:network-insights a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Network insights"@en ;
+    rdfs:comment "Understand the full structure of money laundering networks"@en .
+
+result:proactive-monitoring a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Proactive monitoring"@en ;
+    rdfs:comment "Detect emerging network patterns before they become major issues"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Demonstrate ability to detect network-based money laundering"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Automatically identify suspicious networks for investigation"@en .
+
+result:risk-mitigation a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Risk mitigation"@en ;
+    rdfs:comment "Prevent money laundering through early detection of network patterns"@en .

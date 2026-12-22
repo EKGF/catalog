@@ -1,0 +1,12 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?channelName (COUNT(?payment) AS ?paymentCount) (SUM(?amount) AS ?totalPaid)
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  ?payment kyc:paidBy ?customer ;
+    kyc:amount ?amount ;
+    kyc:channel/rdfs:label ?channelName .
+}
+GROUP BY ?channelName
+ORDER BY DESC(?totalPaid)

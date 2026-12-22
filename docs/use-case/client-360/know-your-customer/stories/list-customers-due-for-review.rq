@@ -1,0 +1,13 @@
+# Input: ?asOfDate
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?customerNumber ?customerName ?countryName ?reviewDueDate
+WHERE {
+  ?customer a kyc:Customer ;
+    kyc:customerNumber ?customerNumber ;
+    kyc:name ?customerName ;
+    kyc:country/rdfs:label ?countryName ;
+    kyc:nextReview ?reviewDueDate .
+  FILTER (?reviewDueDate <= ?asOfDate)
+}
+ORDER BY ?reviewDueDate

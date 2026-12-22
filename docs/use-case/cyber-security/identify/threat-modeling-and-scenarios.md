@@ -2,13 +2,6 @@ Threat modeling is valuable when it produces shared, decision-ready
 scenarios that the business can act on (investments, control choices,
 response plans).
 
-## Outcomes
-
-- Clear set of priority cyber scenarios linked to business impact
-- Better alignment between controls, detection, and response plans
-- More realistic tabletop exercises and readiness assessments
-- Faster decision-making during real incidents (pre-agreed playbooks)
-
 ## Typical scope
 
 - Scenario catalog (e.g., ransomware, data theft, supplier compromise)

@@ -37,3 +37,17 @@ updates:
     labels:
       - "dependencies"
       - "github-actions"
+
+  # Maintain the Python packages of the story check
+  - package-ecosystem: "pip"
+    directory: "/scripts"
+    schedule:
+      interval: cron
+      cronjob: "45 18 * * *"
+      timezone: Etc/UTC
+    commit-message:
+      prefix: "build(deps)"
+      include: "scope"
+    labels:
+      - "dependencies"
+      - "automated"

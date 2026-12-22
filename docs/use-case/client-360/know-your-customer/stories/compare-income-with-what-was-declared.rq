@@ -1,0 +1,21 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?incomeSource ?countryName ?declaredIncome ?receivedIncome
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  {
+    SELECT ?customer ?source (SUM(?amount) AS ?receivedIncome)
+    WHERE { ?payment kyc:paidTo ?customer ; kyc:paidBy ?source ; kyc:amount ?amount }
+    GROUP BY ?customer ?source
+  }
+  ?source kyc:name ?incomeSource ;
+    kyc:country/rdfs:label ?countryName .
+  OPTIONAL {
+    ?customer kyc:declaredIncome ?declaration .
+    ?declaration kyc:from ?source ;
+      kyc:amount ?declared .
+  }
+  BIND (COALESCE(?declared, 0) AS ?declaredIncome)
+}
+ORDER BY ?declaredIncome ?incomeSource

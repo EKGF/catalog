@@ -1,10 +1,33 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/cyber-security/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:cyber-security a use-case:UseCase ;
     annotation:slug "cyber-security" ;
     rdfs:label "Cybersecurity"@en ;
     rdfs:comment "Cybersecurity covers the capabilities needed to reduce business risk from cyber threats: understand what must be protected, prevent and detect attacks, respond effectively to incidents, and recover quickly while meeting regulatory and customer expectations."@en ;
-    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapabilityArea .
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapabilityArea ;
+    outcome:hasOutcome
+        result:reduced-likelihood-and-impact-of-cyber-incidents ,
+        result:faster-detection-and-response-with-clearer-accountability ,
+        result:improved-audit-readiness-and-evidence-quality ,
+        result:better-prioritization-of-security-investments-based-on-business-criticality ,
+        result:increased-resilience-and-faster-recovery-for-critical-services .
+
+result:reduced-likelihood-and-impact-of-cyber-incidents a outcome:Outcome ;
+    rdfs:label "Reduced likelihood and impact of cyber incidents"@en .
+
+result:faster-detection-and-response-with-clearer-accountability a outcome:Outcome ;
+    rdfs:label "Faster detection and response, with clearer accountability"@en .
+
+result:improved-audit-readiness-and-evidence-quality a outcome:Outcome ;
+    rdfs:label "Improved audit readiness and evidence quality"@en .
+
+result:better-prioritization-of-security-investments-based-on-business-criticality a outcome:Outcome ;
+    rdfs:label "Better prioritization of security investments based on business criticality"@en .
+
+result:increased-resilience-and-faster-recovery-for-critical-services a outcome:Outcome ;
+    rdfs:label "Increased resilience and faster recovery for critical services"@en .

@@ -2,13 +2,6 @@ This use case connects posture signals (controls, exceptions,
 findings) to the services and business outcomes they affect, turning
 fragmented status reports into decision-ready insight.
 
-## Outcomes
-
-- Clear, business-relevant view of posture for critical services
-- Better prioritization of remediation and investment
-- Stronger audit readiness through traceable evidence
-- Reduced surprises by surfacing material changes early
-
 ## Typical scope
 
 - Posture signals from key control domains (identity, configuration,

@@ -45,21 +45,6 @@ capabilities:
 - **Holistic view** — Connect all customer relationships,
   transactions, and entities in one unified view
 
-## Business Value
-
-- **Enhanced detection** — Identify sophisticated money laundering
-  schemes that span multiple parties
-- **Network insights** — Understand the full structure of money
-  laundering networks
-- **Proactive monitoring** — Detect emerging network patterns before
-  they become major issues
-- **Regulatory compliance** — Demonstrate ability to detect
-  network-based money laundering
-- **Operational efficiency** — Automatically identify suspicious
-  networks for investigation
-- **Risk mitigation** — Prevent money laundering through early
-  detection of network patterns
-
 ## Related Topics
 
 See also

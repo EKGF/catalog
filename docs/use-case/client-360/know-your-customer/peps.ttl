@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/peps/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:peps a use-case:UseCase ;
     annotation:slug "peps" ;
     rdfs:label "Politically Exposed Persons (PEPs)"@en ;
     rdfs:comment "PEP screening identifies customers who are politically exposed persons or connected to PEPs through family or business relationships, requiring enhanced due diligence to mitigate corruption and money laundering risks. This use case addresses navigating varying PEP definitions across jurisdictions, identifying indirect connections through relationship traversal, tracking dynamic political positions over time, reducing false positives through contextual analysis, and maintaining continuous monitoring as political positions change."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:regulatory-compliance ,
+        result:risk-mitigation ,
+        result:reputational-protection ,
+        result:efficiency-gains ,
+        result:proactive-monitoring ,
+        result:audit-trail .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet AML/KYC requirements for PEP screening and enhanced due diligence"@en .
+
+result:risk-mitigation a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Risk mitigation"@en ;
+    rdfs:comment "Avoid corruption, bribery, and money laundering risks associated with PEPs"@en .
+
+result:reputational-protection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Reputational protection"@en ;
+    rdfs:comment "Prevent association with sanctioned or compromised political figures"@en .
+
+result:efficiency-gains a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Efficiency gains"@en ;
+    rdfs:comment "Reduce false positives and manual review effort through contextual analysis"@en .
+
+result:proactive-monitoring a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Proactive monitoring"@en ;
+    rdfs:comment "Identify emerging PEP risks before they become compliance violations"@en .
+
+result:audit-trail a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Audit trail"@en ;
+    rdfs:comment "Maintain complete record of PEP screening and decisions for regulatory review"@en .

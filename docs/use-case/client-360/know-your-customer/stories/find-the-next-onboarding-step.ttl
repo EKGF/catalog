@@ -1,0 +1,47 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-the-next-onboarding-step> a story:Story ;
+    annotation:slug "find-the-next-onboarding-step" ;
+    rdfs:label "Find the next onboarding step"@en ;
+    rdfs:comment "As a relationship manager, I want to know which step a new customer has to take next, so that onboarding does not come to a halt unnoticed."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:know-your-customer ;
+    story:playedBy who:relationship-manager ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/know-your-customer/customer-experience> ;
+    story:hasInputConcept
+        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:onboarding-step ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/sparql> ,
+        <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/workflow> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Identity is verified and the watch lists are screened, so the risk comes next"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
+            sbe:when [ a sbe:StoryRequest ;
+                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1007" ] ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:onboarding-step ; sbe:value "Rate the risk" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/sparql> a sparql:SELECT ;
+    rdfs:label "Find the next onboarding step, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-the-next-onboarding-step.rq" .
+
+<https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/workflow> a story:WorkflowImplementation ;
+    rdfs:label "Onboarding workflow"@en ;
+    rdfs:comment "Goes through the steps in order: verify the identity, screen against the watch lists, rate the risk, choose the due diligence. It stops at the first step that is not completed and names it."@en .

@@ -1,0 +1,17 @@
+# Input: ?customerNumber, ?asOfDate
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?offenceName ?convictionDate ?isFinancialCrime
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  ?record a kyc:CrimeRecord ;
+    kyc:convicted ?customer ;
+    rdfs:label ?offenceName ;
+    kyc:convictedOn ?convictionDate ;
+    kyc:financialCrime ?isFinancialCrime .
+  FILTER NOT EXISTS {
+    ?record kyc:expungedOn ?expungedOn .
+    FILTER (?expungedOn <= ?asOfDate)
+  }
+}
+ORDER BY DESC(?isFinancialCrime) DESC(?convictionDate)

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/identify/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:identify a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:identify a use-case:UseCase ;
     rdfs:label "Identify (Cybersecurity Understanding)"@en ;
     rdfs:comment "Identify focuses on understanding what the organization has, what matters most, and where the main exposures are, so security priorities and investments can be set based on business criticality."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security .
+    use-case:partOf id:cyber-security ;
+    outcome:hasOutcome
+        result:clear-understanding-of-critical-services-owners-and-dependencies ,
+        result:prioritized-remediation-based-on-business-impact ,
+        result:improved-visibility-of-exposures ,
+        result:shared-language-for-threat-scenarios-and-risk-discussions .
+
+result:clear-understanding-of-critical-services-owners-and-dependencies a outcome:Outcome ;
+    rdfs:label "Clear understanding of critical services, owners, and dependencies"@en .
+
+result:prioritized-remediation-based-on-business-impact a outcome:Outcome ;
+    rdfs:label "Prioritized remediation based on business impact"@en .
+
+result:improved-visibility-of-exposures a outcome:Outcome ;
+    rdfs:label "Improved visibility of exposures (attack surface, vulnerabilities)"@en .
+
+result:shared-language-for-threat-scenarios-and-risk-discussions a outcome:Outcome ;
+    rdfs:label "Shared language for threat scenarios and risk discussions"@en .

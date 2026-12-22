@@ -7,5 +7,6 @@ id:jurisdictions a use-case:UseCase ;
     annotation:slug "jurisdictions" ;
     rdfs:label "Jurisdictions"@en ;
     rdfs:comment "Jurisdiction reference data in the Client 360/KYC context manages legal and regulatory jurisdictions (countries, states, provinces) with their specific KYC, AML, and data privacy requirements. This use case addresses handling complex overlapping jurisdictional boundaries, maintaining jurisdiction risk ratings, determining which jurisdictions apply to multi-jurisdictional customers, tracking dynamic jurisdictional requirements, and enabling jurisdiction-based compliance automation and risk assessment."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:core-record-management .

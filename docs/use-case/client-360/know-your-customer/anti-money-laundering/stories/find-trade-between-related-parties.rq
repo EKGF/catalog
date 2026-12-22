@@ -1,0 +1,15 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?tradeReference ?exporterName ?importerName ?controllerName
+WHERE {
+  ?deal kyc:tradeReference ?tradeReference ;
+    kyc:exporter ?exporter ;
+    kyc:importer ?importer .
+  ?exporter kyc:name ?exporterName ;
+    kyc:ownedBy+ ?controller .
+  ?importer kyc:name ?importerName ;
+    kyc:ownedBy+ ?controller .
+  # The top of the chain has no owner of its own.
+  FILTER NOT EXISTS { ?controller kyc:ownedBy ?owner }
+  ?controller kyc:name ?controllerName .
+}
+ORDER BY ?tradeReference

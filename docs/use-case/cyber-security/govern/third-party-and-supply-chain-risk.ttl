@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/third-party-and-supply-chain-risk/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:third-party-and-supply-chain-risk a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:third-party-and-supply-chain-risk a use-case:UseCase ;
     use-case:partOf id:govern ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:supply-chain-management .
+        id:supply-chain-management ;
+    outcome:hasOutcome
+        result:reduced-risk-from-vendor-breaches-and-insecure-integrations ,
+        result:clear-security-requirements-in-procurement-and-contracts ,
+        result:faster-impact-assessment-when-a-supplier-issue-emerges ,
+        result:better-continuity-planning-for-critical-third-party-dependencies .
+
+result:reduced-risk-from-vendor-breaches-and-insecure-integrations a outcome:Outcome ;
+    rdfs:label "Reduced risk from vendor breaches and insecure integrations"@en .
+
+result:clear-security-requirements-in-procurement-and-contracts a outcome:Outcome ;
+    rdfs:label "Clear security requirements in procurement and contracts"@en .
+
+result:faster-impact-assessment-when-a-supplier-issue-emerges a outcome:Outcome ;
+    rdfs:label "Faster impact assessment when a supplier issue emerges"@en .
+
+result:better-continuity-planning-for-critical-third-party-dependencies a outcome:Outcome ;
+    rdfs:label "Better continuity planning for critical third-party dependencies"@en .

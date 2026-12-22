@@ -1,0 +1,46 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies> a story:Story ;
+    annotation:slug "find-money-that-goes-to-own-companies" ;
+    rdfs:label "Find money that goes to own companies"@en ;
+    rdfs:comment "As a KYC analyst, I want to see how much a customer pays to companies the customer owns, so that a steady flow of money into an investment stands out from ordinary spending."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:high-net-worth-individuals ;
+    story:playedBy who:kyc-analyst ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/high-net-worth-individuals/network-insights> ;
+    story:hasInputConcept
+        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:connected-company ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:payment-count ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:total-paid ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Two payments go to the customer's own company; a purchase in a shop is left out"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
+            sbe:when [ a sbe:StoryRequest ;
+                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1001" ] ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:connected-company ; sbe:value "Larkspur Freight" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 2 ] ;
+                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 175000 ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> a sparql:SELECT ;
+    rdfs:label "Find money that goes to own companies, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-money-that-goes-to-own-companies.rq" .

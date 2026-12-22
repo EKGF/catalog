@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/identification-verification/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:identification-verification a use-case:UseCase ;
     annotation:slug "identification-verification" ;
     rdfs:label "Identification Verification"@en ;
     rdfs:comment "Identification verification (IDV) confirms customer identity through document checks, biometric verification, and cross-referencing with other data sources. This use case addresses detecting sophisticated document fraud and synthetic identities, enabling reliable remote onboarding for digital channels, handling diverse global identity documents, balancing security with customer experience, managing biometric data securely, providing real-time verification results, and maintaining audit trails for regulatory compliance."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:fraud-prevention ,
+        result:regulatory-compliance ,
+        result:customer-experience ,
+        result:risk-reduction ,
+        result:operational-efficiency ,
+        result:cost-savings .
+
+result:fraud-prevention a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Fraud prevention"@en ;
+    rdfs:comment "Detect and prevent identity fraud and synthetic identity creation"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet KYC requirements for identity verification and documentation"@en .
+
+result:customer-experience a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Customer experience"@en ;
+    rdfs:comment "Enable fast, seamless identity verification across digital channels"@en .
+
+result:risk-reduction a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Risk reduction"@en ;
+    rdfs:comment "Reduce exposure to identity-related fraud and financial crime"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Automate identity verification and reduce manual review"@en .
+
+result:cost-savings a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Cost savings"@en ;
+    rdfs:comment "Reduce fraud losses and compliance penalties through effective IDV"@en .

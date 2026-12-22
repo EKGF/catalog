@@ -7,5 +7,6 @@ id:countries a use-case:UseCase ;
     annotation:slug "countries" ;
     rdfs:label "Countries"@en ;
     rdfs:comment "Country reference data in the Client 360/KYC context provides geographic risk classification, regulatory requirements understanding, and sanctions tracking for customer risk assessment. This use case addresses maintaining country risk ratings for AML and sanctions purposes, understanding dynamic country risk levels, ensuring consistent country data across systems, tracking sanctions implications, and using country relationships for geographic risk analysis and PEP screening."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:core-record-management .

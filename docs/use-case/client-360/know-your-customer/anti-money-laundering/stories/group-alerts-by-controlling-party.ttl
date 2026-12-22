@@ -1,0 +1,41 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party> a story:Story ;
+    annotation:slug "group-alerts-by-controlling-party" ;
+    rdfs:label "Group alerts by controlling party"@en ;
+    rdfs:comment "As an AML investigator, I want alerts about companies with the same controlling party brought together, so that I investigate one network and not a pile of separate alerts."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:anti-money-laundering ;
+    story:playedBy who:aml-investigator ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/know-your-customer/cost-reduction> ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:controlling-party ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:alert-count ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Three alerts about two companies lead to one person; a single alert is left out"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
+            sbe:when [ a sbe:StoryRequest ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:alert-count ; sbe:value 3 ] ] ] .
+
+<https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> a sparql:SELECT ;
+    rdfs:label "Group alerts by controlling party, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "group-alerts-by-controlling-party.rq" .

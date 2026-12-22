@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/technology-estate-inventory/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:technology-estate-inventory a use-case:UseCase ;
@@ -9,4 +11,21 @@ id:technology-estate-inventory a use-case:UseCase ;
     rdfs:comment "Create and maintain an authoritative inventory of systems, applications, platforms, and services with clear ownership and criticality so the business can make faster, better-informed decisions."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:digital-twin ;
-    use-case:usedIn id:identify .
+    use-case:usedIn id:identify ;
+    outcome:hasOutcome
+        result:reduced-unknown-asset-risk-and-clearer-accountability ,
+        result:faster-impact-analysis-for-change-outages-and-incidents ,
+        result:better-prioritization-of-investment-remediation-and-modernization ,
+        result:improved-compliance-reporting-through-clearer-scope-and-ownership .
+
+result:reduced-unknown-asset-risk-and-clearer-accountability a outcome:Outcome ;
+    rdfs:label "Reduced “unknown asset” risk and clearer accountability"@en .
+
+result:faster-impact-analysis-for-change-outages-and-incidents a outcome:Outcome ;
+    rdfs:label "Faster impact analysis for change, outages, and incidents"@en .
+
+result:better-prioritization-of-investment-remediation-and-modernization a outcome:Outcome ;
+    rdfs:label "Better prioritization of investment, remediation, and modernization"@en .
+
+result:improved-compliance-reporting-through-clearer-scope-and-ownership a outcome:Outcome ;
+    rdfs:label "Improved compliance reporting through clearer scope and ownership"@en .

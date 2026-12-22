@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/attack-surface-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:attack-surface-management a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:attack-surface-management a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:identify ;
     use-case:usedIn id:cloud ,
-        id:saas .
+        id:saas ;
+    outcome:hasOutcome
+        result:fewer-unknown-internet-facing-assets-and-services ,
+        result:faster-remediation-of-high-risk-exposures-and-misconfigurations ,
+        result:clear-ownership-for-externally-reachable-services-and-domains ,
+        result:better-prioritization-based-on-criticality-and-blast-radius .
+
+result:fewer-unknown-internet-facing-assets-and-services a outcome:Outcome ;
+    rdfs:label "Fewer unknown internet-facing assets and services"@en .
+
+result:faster-remediation-of-high-risk-exposures-and-misconfigurations a outcome:Outcome ;
+    rdfs:label "Faster remediation of high-risk exposures and misconfigurations"@en .
+
+result:clear-ownership-for-externally-reachable-services-and-domains a outcome:Outcome ;
+    rdfs:label "Clear ownership for externally reachable services and domains"@en .
+
+result:better-prioritization-based-on-criticality-and-blast-radius a outcome:Outcome ;
+    rdfs:label "Better prioritization based on criticality and blast radius"@en .

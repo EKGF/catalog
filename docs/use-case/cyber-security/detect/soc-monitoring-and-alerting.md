@@ -3,13 +3,6 @@ decisions and actions. This use case focuses on operating monitoring
 as a service with clear priorities, quality measures, and escalation
 paths.
 
-## Outcomes
-
-- Lower mean-time-to-detect (MTTD) for critical threats
-- Reduced alert noise and improved analyst productivity
-- Consistent triage and escalation aligned to business impact
-- Better reporting on detection coverage and operational performance
-
 ## Typical scope
 
 - Alert triage and case management processes

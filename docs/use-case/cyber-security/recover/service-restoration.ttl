@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/service-restoration/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:service-restoration a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:service-restoration a use-case:UseCase ;
     rdfs:label "Service Restoration"@en ;
     rdfs:comment "Restore critical services safely and in the right order after incidents, balancing speed with integrity, customer impact, and regulatory expectations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:recover .
+    use-case:partOf id:recover ;
+    outcome:hasOutcome
+        result:faster-return-of-critical-customer-facing-and-revenue-generating-services ,
+        result:reduced-risk-of-restoring-compromised-systems ,
+        result:clear-recovery-priorities-aligned-to-business-impact ,
+        result:improved-confidence-through-validation-and-documented-decisions .
+
+result:faster-return-of-critical-customer-facing-and-revenue-generating-services a outcome:Outcome ;
+    rdfs:label "Faster return of critical customer-facing and revenue-generating services"@en .
+
+result:reduced-risk-of-restoring-compromised-systems a outcome:Outcome ;
+    rdfs:label "Reduced risk of restoring compromised systems"@en .
+
+result:clear-recovery-priorities-aligned-to-business-impact a outcome:Outcome ;
+    rdfs:label "Clear recovery priorities aligned to business impact"@en .
+
+result:improved-confidence-through-validation-and-documented-decisions a outcome:Outcome ;
+    rdfs:label "Improved confidence through validation and documented decisions"@en .

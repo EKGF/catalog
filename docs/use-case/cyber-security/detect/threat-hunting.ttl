@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/threat-hunting/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:threat-hunting a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:threat-hunting a use-case:UseCase ;
     rdfs:label "Threat Hunting"@en ;
     rdfs:comment "Proactively search for signs of compromise and control weaknesses that automated monitoring may miss, focusing hunts on the highest-impact business scenarios."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect .
+    use-case:partOf id:detect ;
+    outcome:hasOutcome
+        result:earlier-discovery-of-stealthy-threats-and-control-gaps ,
+        result:improved-detection-content-based-on-real-findings ,
+        result:better-understanding-of-attacker-paths-and-business-impact ,
+        result:stronger-preparedness-through-repeatable-hunt-playbooks .
+
+result:earlier-discovery-of-stealthy-threats-and-control-gaps a outcome:Outcome ;
+    rdfs:label "Earlier discovery of stealthy threats and control gaps"@en .
+
+result:improved-detection-content-based-on-real-findings a outcome:Outcome ;
+    rdfs:label "Improved detection content based on real findings"@en .
+
+result:better-understanding-of-attacker-paths-and-business-impact a outcome:Outcome ;
+    rdfs:label "Better understanding of attacker paths and business impact"@en .
+
+result:stronger-preparedness-through-repeatable-hunt-playbooks a outcome:Outcome ;
+    rdfs:label "Stronger preparedness through repeatable hunt playbooks"@en .

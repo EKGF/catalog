@@ -47,18 +47,3 @@ capabilities:
   fraud across multiple customers
 - **Compliance documentation** — Maintain complete audit trail of
   identity verification processes
-
-## Business Value
-
-- **Fraud prevention** — Detect and prevent identity fraud and
-  synthetic identity creation
-- **Regulatory compliance** — Meet KYC requirements for identity
-  verification and documentation
-- **Customer experience** — Enable fast, seamless identity
-  verification across digital channels
-- **Risk reduction** — Reduce exposure to identity-related fraud and
-  financial crime
-- **Operational efficiency** — Automate identity verification and
-  reduce manual review
-- **Cost savings** — Reduce fraud losses and compliance penalties
-  through effective IDV

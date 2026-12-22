@@ -1,0 +1,44 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-customers-who-share-an-address> a story:Story ;
+    annotation:slug "find-customers-who-share-an-address" ;
+    rdfs:label "Find customers who share an address"@en ;
+    rdfs:comment "As an AML investigator, I want to know which other customers have the same address as a customer, so that I find connections nobody told us about."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:network-based-aml ;
+    story:playedBy who:aml-investigator ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/network-based-aml/network-insights> ;
+    story:hasInputConcept
+        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:customer-name ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:shared-detail ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-customers-who-share-an-address/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Two trading companies are at the same wharf"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
+            sbe:when [ a sbe:StoryRequest ;
+                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1002" ] ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Quillhaven Marine" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:shared-detail ; sbe:value "Unit 7, Cooper's Wharf, Saltmere" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-customers-who-share-an-address/sparql> a sparql:SELECT ;
+    rdfs:label "Find customers who share an address, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-customers-who-share-an-address.rq" .

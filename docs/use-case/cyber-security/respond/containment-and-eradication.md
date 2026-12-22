@@ -2,13 +2,6 @@ Containment decisions must balance speed with business impact:
 isolating the right systems quickly while avoiding unnecessary
 disruption.
 
-## Outcomes
-
-- Reduced blast radius and faster stabilization of critical services
-- Lower likelihood of repeat compromise from the same foothold
-- More predictable response actions with clear approvals
-- Better coordination between security and service owners
-
 ## Typical scope
 
 - Containment playbooks (network isolation, credential resets,

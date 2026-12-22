@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/backup-and-resilience-controls/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:backup-and-resilience-controls a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:backup-and-resilience-controls a use-case:UseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:faster-restoration-of-critical-services-after-disruption ,
+        result:reduced-data-loss-aligned-to-recovery-objectives ,
+        result:improved-readiness-against-ransomware-and-destructive-attacks ,
+        result:higher-confidence-through-regular-recovery-testing .
+
+result:faster-restoration-of-critical-services-after-disruption a outcome:Outcome ;
+    rdfs:label "Faster restoration of critical services after disruption"@en .
+
+result:reduced-data-loss-aligned-to-recovery-objectives a outcome:Outcome ;
+    rdfs:label "Reduced data loss aligned to recovery objectives (RTO/RPO)"@en .
+
+result:improved-readiness-against-ransomware-and-destructive-attacks a outcome:Outcome ;
+    rdfs:label "Improved readiness against ransomware and destructive attacks"@en .
+
+result:higher-confidence-through-regular-recovery-testing a outcome:Outcome ;
+    rdfs:label "Higher confidence through regular recovery testing"@en .

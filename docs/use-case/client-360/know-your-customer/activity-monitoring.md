@@ -41,18 +41,3 @@ monitoring:
   as new transactions occur
 - **Pattern discovery** — Use graph algorithms to identify new
   suspicious patterns not captured by rules
-
-## Business Value
-
-- **Enhanced risk detection** — Identify suspicious activity more
-  accurately with reduced false positives
-- **Regulatory compliance** — Meet ongoing monitoring requirements and
-  demonstrate effective oversight
-- **Operational efficiency** — Reduce manual review effort through
-  contextual, intelligent alerting
-- **Proactive risk management** — Detect emerging risks before they
-  become compliance violations
-- **Customer experience** — Minimize disruption to legitimate
-  customers while maintaining security
-- **Cost reduction** — Optimize resource allocation by focusing on
-  genuinely suspicious activity

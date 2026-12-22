@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/crime-records/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:crime-records a use-case:UseCase ;
     annotation:slug "crime-records" ;
     rdfs:label "Crime Records"@en ;
     rdfs:comment "Crime records screening checks customers against criminal databases from multiple jurisdictions to identify individuals with criminal histories that may pose financial or reputational risks. This use case addresses managing fragmented data sources across jurisdictions, reducing false positives through enhanced entity resolution, handling privacy and legal restrictions, interpreting crime relevance to financial risk, and maintaining continuous monitoring as records are updated or expunged."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:risk-mitigation ,
+        result:regulatory-compliance ,
+        result:fraud-prevention ,
+        result:reputational-protection ,
+        result:enhanced-decision-making ,
+        result:operational-efficiency .
+
+result:risk-mitigation a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Risk mitigation"@en ;
+    rdfs:comment "Identify high-risk customers with criminal histories before onboarding"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet due diligence requirements for screening customers against crime databases"@en .
+
+result:fraud-prevention a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Fraud prevention"@en ;
+    rdfs:comment "Detect customers who may pose fraud or money laundering risks"@en .
+
+result:reputational-protection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Reputational protection"@en ;
+    rdfs:comment "Avoid association with individuals involved in serious crimes"@en .
+
+result:enhanced-decision-making a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced decision-making"@en ;
+    rdfs:comment "Make informed risk decisions based on comprehensive crime record data"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Automate crime record screening and reduce manual review effort"@en .

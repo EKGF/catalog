@@ -47,18 +47,3 @@ transaction-based AML:
   patterns across trade finance networks
 - **Temporal analysis** — Track trade finance transactions over time
   to detect anomalies
-
-## Business Value
-
-- **Enhanced detection** — Identify sophisticated trade finance money
-  laundering schemes
-- **Regulatory compliance** — Meet enhanced due diligence requirements
-  for trade finance
-- **Risk mitigation** — Prevent money laundering through trade finance
-  channels
-- **Operational efficiency** — Automate detection of suspicious trade
-  finance patterns
-- **Cross-silo insights** — Gain insights by connecting data across
-  banking, shipping, and customs systems
-- **Agile response** — Quickly develop new detection methods as
-  criminals adapt their techniques

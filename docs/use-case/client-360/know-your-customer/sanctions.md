@@ -45,18 +45,3 @@ capabilities:
   sanctioned entities
 - **Compliance documentation** — Maintain complete audit trail of
   sanctions screening and decisions
-
-## Business Value
-
-- **Regulatory compliance** — Meet mandatory sanctions screening
-  requirements and avoid severe penalties
-- **Risk mitigation** — Prevent prohibited transactions and avoid
-  association with sanctioned entities
-- **Reputational protection** — Avoid damage from sanctions violations
-  and negative media attention
-- **Operational efficiency** — Reduce false positives and manual
-  review effort through intelligent matching
-- **Real-time protection** — Screen transactions in real-time to
-  prevent sanctions violations
-- **Cost reduction** — Avoid fines and penalties that can reach
-  billions of dollars

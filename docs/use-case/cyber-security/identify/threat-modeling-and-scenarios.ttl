@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/threat-modeling-and-scenarios/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:threat-modeling-and-scenarios a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:threat-modeling-and-scenarios a use-case:UseCase ;
     rdfs:label "Threat Modeling & Scenario Mapping"@en ;
     rdfs:comment "Describe the most important cyber threat scenarios for the business and map them to critical services, controls, detection, and response playbooks to improve preparedness."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:identify .
+    use-case:partOf id:identify ;
+    outcome:hasOutcome
+        result:clear-set-of-priority-cyber-scenarios-linked-to-business-impact ,
+        result:better-alignment-between-controls-detection-and-response-plans ,
+        result:more-realistic-tabletop-exercises-and-readiness-assessments ,
+        result:faster-decision-making-during-real-incidents .
+
+result:clear-set-of-priority-cyber-scenarios-linked-to-business-impact a outcome:Outcome ;
+    rdfs:label "Clear set of priority cyber scenarios linked to business impact"@en .
+
+result:better-alignment-between-controls-detection-and-response-plans a outcome:Outcome ;
+    rdfs:label "Better alignment between controls, detection, and response plans"@en .
+
+result:more-realistic-tabletop-exercises-and-readiness-assessments a outcome:Outcome ;
+    rdfs:label "More realistic tabletop exercises and readiness assessments"@en .
+
+result:faster-decision-making-during-real-incidents a outcome:Outcome ;
+    rdfs:label "Faster decision-making during real incidents (pre-agreed playbooks)"@en .

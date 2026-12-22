@@ -12,6 +12,15 @@
 <urn:catalog> ga:collector <urn:catalog:use-case-ontology> .
 <urn:catalog:use-case-ontology> a ga:CollectorUse ; ga:collectorType ga:GitRdfFileCollector ; ga:source "https://github.com/EKGF/ekg-ontologies.git" ; ga:sourcePath "ekgf-use-case.ttl" ; ga:gitRef "HEAD" .
 
+# The lifecycles name the states a use case or story can be in.
+<urn:catalog> ga:collector <urn:catalog:lifecycles> .
+<urn:catalog:lifecycles> a ga:CollectorUse ; ga:collectorType ga:GitRdfFileCollector ; ga:source "https://github.com/EKGF/ekg-ontologies.git" ; ga:sourcePath "dataset/well-known-lifecycles.ttl" ; ga:gitRef "HEAD" .
+
+# The story ontologies name the kinds of stories and the flavors of SPARQL.
+<urn:catalog> ga:collector <urn:catalog:story-ontology> , <urn:catalog:sparql-ontology> .
+<urn:catalog:story-ontology> a ga:CollectorUse ; ga:collectorType ga:GitRdfFileCollector ; ga:source "https://github.com/EKGF/ekg-ontologies.git" ; ga:sourcePath "ekgf-story.ttl" ; ga:gitRef "HEAD" .
+<urn:catalog:sparql-ontology> a ga:CollectorUse ; ga:collectorType ga:GitRdfFileCollector ; ga:source "https://github.com/EKGF/ekg-ontologies.git" ; ga:sourcePath "ekgf-story-impl-sparql.ttl" ; ga:gitRef "HEAD" .
+
 # The original shared dictionary supplies semantic abbreviations to every output.
 <urn:catalog> ga:collector <urn:catalog:abbreviations> .
 <urn:catalog:abbreviations> a ga:CollectorUse ; ga:collectorType ga:AbbreviationFileCollector; ga:source "abbreviations.md" .

@@ -1,0 +1,14 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?customerNumber ?customerName ?listedName ?listName
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:name ?customerName ;
+    kyc:ownedBy+ ?owner .
+  ?owner kyc:name ?listedName ;
+    kyc:dateOfBirth ?dateOfBirth .
+  ?listing kyc:listedName ?listedName ;
+    kyc:listedDateOfBirth ?dateOfBirth ;
+    kyc:onList/rdfs:label ?listName .
+}
+ORDER BY ?customerNumber

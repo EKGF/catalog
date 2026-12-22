@@ -1,0 +1,18 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?listName ?listedName ?matchBasis
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:name ?customerName ;
+    kyc:dateOfBirth ?dateOfBirth .
+  ?listing a kyc:Listing ;
+    kyc:onList/rdfs:label ?listName ;
+    kyc:listedName ?listedName ;
+    kyc:listedDateOfBirth ?listedDateOfBirth .
+  FILTER (LCASE(?listedName) = LCASE(?customerName))
+  BIND (IF(?listedDateOfBirth = ?dateOfBirth,
+    "Name and date of birth",
+    "Name only, another date of birth") AS ?matchBasis)
+}
+ORDER BY ?listName

@@ -1,11 +1,60 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/high-net-worth-individuals/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:high-net-worth-individuals a use-case:UseCase ;
     annotation:slug "high-net-worth-individuals" ;
     rdfs:label "High Net Worth Individuals"@en ;
     rdfs:comment "High net worth (HNW) individual monitoring requires contextual analysis of high-value transactions and lifestyle patterns to distinguish legitimate activity from suspicious behavior. This use case addresses reducing false positives from high-value purchases, understanding income sources and investment patterns, analyzing counterparty relationships, identifying money laundering networks, tracking behavioral changes over time, and enabling holistic multi-dimensional analysis that connects income sources, countries, investments, companies, and familial links."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:enhanced-risk-assessment ,
+        result:reduced-false-positives ,
+        result:proactive-monitoring ,
+        result:network-insights ,
+        result:operational-efficiency ,
+        result:regulatory-compliance ,
+        result:customer-experience .
+
+result:enhanced-risk-assessment a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced risk assessment"@en ;
+    rdfs:comment "This information can in turn be used to more effectively assess an individual for AML issues and risk"@en .
+
+result:reduced-false-positives a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Reduced false positives"@en ;
+    rdfs:comment "Contextual analysis reduces noise from legitimate high-value transactions"@en .
+
+result:proactive-monitoring a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Proactive monitoring"@en ;
+    rdfs:comment "Detect changes in customer behavior and financial patterns early"@en .
+
+result:network-insights a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Network insights"@en ;
+    rdfs:comment "Understand HNW customer networks and relationships for risk assessment"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Automate alert clustering and prioritization for HNW customers"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet enhanced due diligence requirements for HNW customers"@en .
+
+result:customer-experience a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Customer experience"@en ;
+    rdfs:comment "Minimize disruption to legitimate HNW customers while maintaining security"@en .

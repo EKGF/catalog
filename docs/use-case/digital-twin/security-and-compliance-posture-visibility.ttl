@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/security-and-compliance-posture-visibility/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:security-and-compliance-posture-visibility a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:security-and-compliance-posture-visibility a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:digital-twin ;
     use-case:usedIn id:compliance-and-audit ,
-        id:cyber-risk-management .
+        id:cyber-risk-management ;
+    outcome:hasOutcome
+        result:clear-business-relevant-view-of-posture-for-critical-services ,
+        result:better-prioritization-of-remediation-and-investment ,
+        result:stronger-audit-readiness-through-traceable-evidence ,
+        result:reduced-surprises-by-surfacing-material-changes-early .
+
+result:clear-business-relevant-view-of-posture-for-critical-services a outcome:Outcome ;
+    rdfs:label "Clear, business-relevant view of posture for critical services"@en .
+
+result:better-prioritization-of-remediation-and-investment a outcome:Outcome ;
+    rdfs:label "Better prioritization of remediation and investment"@en .
+
+result:stronger-audit-readiness-through-traceable-evidence a outcome:Outcome ;
+    rdfs:label "Stronger audit readiness through traceable evidence"@en .
+
+result:reduced-surprises-by-surfacing-material-changes-early a outcome:Outcome ;
+    rdfs:label "Reduced surprises by surfacing material changes early"@en .

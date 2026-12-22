@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/data-protection/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:data-protection a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:data-protection a use-case:UseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:data-privacy-governance .
+        id:data-privacy-governance ;
+    outcome:hasOutcome
+        result:reduced-likelihood-and-impact-of-data-breaches ,
+        result:improved-compliance-with-privacy-and-sector-regulations ,
+        result:clear-handling-rules-for-sensitive-data-and-regulated-records ,
+        result:better-detection-and-containment-of-data-exfiltration-attempts .
+
+result:reduced-likelihood-and-impact-of-data-breaches a outcome:Outcome ;
+    rdfs:label "Reduced likelihood and impact of data breaches"@en .
+
+result:improved-compliance-with-privacy-and-sector-regulations a outcome:Outcome ;
+    rdfs:label "Improved compliance with privacy and sector regulations"@en .
+
+result:clear-handling-rules-for-sensitive-data-and-regulated-records a outcome:Outcome ;
+    rdfs:label "Clear handling rules for sensitive data and regulated records"@en .
+
+result:better-detection-and-containment-of-data-exfiltration-attempts a outcome:Outcome ;
+    rdfs:label "Better detection and containment of data exfiltration attempts"@en .
