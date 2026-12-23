@@ -34,6 +34,11 @@ case with a directory of its own calls them `index.ttl` and
 
 Its page is at `https://ekgf.org/catalog/uc/<stereotype>/<slug>/`.
 
+Outcomes, stories, personas and data elements have pages of their own,
+such as `/catalog/outcome/<stereotype>/<outcome>/` and
+`/catalog/story/<use case>/<story>/`. The sections of every page are at
+`/-/<section>/` beneath its address.
+
 ### Outcomes
 
 The Turtle file also states the outcomes of the use case with
