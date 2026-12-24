@@ -8,6 +8,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
 @prefix who: <https://ekgf.org/catalog/id/persona/> .
 
@@ -20,7 +21,10 @@
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:network-based-aml ;
     story:playedBy who:aml-investigator ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/network-based-aml/enhanced-detection> ;
+    story:outcomeContribution
+        [ a outcome:OutcomeContribution ;
+            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/network-based-aml/enhanced-detection> ;
+            outcome:soThat "we detect laundering schemes that no single payment reveals"@en ] ;
     story:output
         [ a story:StoryOutput ; data-element:dataElement element:first-party ] ,
         [ a story:StoryOutput ; data-element:dataElement element:second-party ] ,

@@ -8,6 +8,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
 @prefix who: <https://ekgf.org/catalog/id/persona/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -21,7 +22,10 @@
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:peps ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/peps/risk-mitigation> ;
+    story:outcomeContribution
+        [ a outcome:OutcomeContribution ;
+            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/peps/risk-mitigation> ;
+            outcome:soThat "we recognize a risk of corruption or bribery in time"@en ] ;
     story:input
         [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ,
         [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
