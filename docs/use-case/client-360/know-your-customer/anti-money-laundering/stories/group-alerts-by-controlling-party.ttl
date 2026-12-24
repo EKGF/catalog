@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,9 +21,9 @@
     story:partOfUseCase id:anti-money-laundering ;
     story:playedBy who:aml-investigator ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/know-your-customer/cost-reduction> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:controlling-party ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:alert-count ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:controlling-party ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:alert-count ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -32,8 +32,8 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:alert-count ; sbe:value 3 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:alert-count ; sbe:value 3 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> a sparql:SELECT ;
     rdfs:label "Group the alerts by controlling party, in SPARQL"@en ;

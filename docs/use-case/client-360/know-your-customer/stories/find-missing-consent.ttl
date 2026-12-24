@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,9 +21,9 @@
     story:partOfUseCase id:gdpr ;
     story:playedBy who:privacy-officer ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/gdpr/risk-mitigation> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:processing-purpose ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:customer-number ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:processing-purpose ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-missing-consent/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -32,8 +32,8 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:processing-purpose ; sbe:value "Marketing" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:processing-purpose ; sbe:value "Marketing" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-missing-consent/sparql> a sparql:SELECT ;
     rdfs:label "Find missing consent, in SPARQL"@en ;

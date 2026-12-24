@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,24 +21,24 @@
     story:partOfUseCase id:high-net-worth-individuals ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/high-net-worth-individuals/network-insights> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:connected-company ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:payment-count ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:total-paid ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:connected-company ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:payment-count ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:total-paid ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two payments go to the customer's own company; a purchase in a shop is left out"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1001" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:connected-company ; sbe:value "Larkspur Freight" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 2 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 175000 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:connected-company ; sbe:value "Larkspur Freight" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 2 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 175000 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> a sparql:SELECT ;
     rdfs:label "Find money that goes to own companies, in SPARQL"@en ;

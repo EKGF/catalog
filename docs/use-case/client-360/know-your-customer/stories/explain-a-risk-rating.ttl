@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,28 +21,28 @@
     story:partOfUseCase id:customer-risk-management ;
     story:playedBy who:compliance-officer ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/customer-risk-management/regulatory-compliance> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:risk-factor ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:risk-points ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:risk-factor ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:risk-points ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/explain-a-risk-rating/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Three factors make up the rating"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-factor ; sbe:value "Name on a watch list" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-points ; sbe:value 50 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Name on a watch list" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 50 ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-factor ; sbe:value "Financial crime record" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-points ; sbe:value 25 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Financial crime record" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 25 ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-factor ; sbe:value "Customer for less than a year" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-points ; sbe:value 10 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Customer for less than a year" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 10 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/explain-a-risk-rating/sparql> a sparql:SELECT ;
     rdfs:label "Explain a risk rating, in SPARQL"@en ;

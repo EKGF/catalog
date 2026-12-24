@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -22,30 +22,30 @@
     story:partOfUseCase id:crime-records ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/crime-records/enhanced-decision-making> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ,
-        [ a story:StoryInput ; concept:hasConcept element:as-of-date ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:offence ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:conviction-date ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:financial-crime-indicator ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ,
+        [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:offence ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:conviction-date ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:financial-crime-indicator ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "An expunged record is left out"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1006" ] ;
-                sbe:conceptValue [ concept:hasConcept element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ;
+                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:offence ; sbe:value "Invoice fraud" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:conviction-date ; sbe:value "2019-10-08"^^xsd:date ] ;
-                    sbe:conceptValue [ concept:hasConcept element:financial-crime-indicator ; sbe:value true ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:offence ; sbe:value "Invoice fraud" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:conviction-date ; sbe:value "2019-10-08"^^xsd:date ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:financial-crime-indicator ; sbe:value true ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:offence ; sbe:value "Fishing without a permit" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:conviction-date ; sbe:value "2014-07-19"^^xsd:date ] ;
-                    sbe:conceptValue [ concept:hasConcept element:financial-crime-indicator ; sbe:value false ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:offence ; sbe:value "Fishing without a permit" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:conviction-date ; sbe:value "2014-07-19"^^xsd:date ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:financial-crime-indicator ; sbe:value false ] ] ] .
 
 <https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer/sparql> a sparql:SELECT ;
     rdfs:label "Weigh the crime records of a customer, in SPARQL"@en ;

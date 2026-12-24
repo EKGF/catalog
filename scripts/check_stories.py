@@ -19,7 +19,7 @@ OUTCOME = Namespace("https://ekgf.org/ontology/outcome#")
 STORY = Namespace("https://ekgf.org/ontology/story#")
 SPARQL = Namespace("https://ekgf.org/ontology/story-impl-sparql#")
 SBE = Namespace("https://ekgf.org/ontology/specification-by-example#")
-CONCEPT = Namespace("https://ekgf.org/ontology/concept#")
+DATA_ELEMENT = Namespace("https://ekgf.org/ontology/data-element#")
 
 ROOT = Path(__file__).resolve().parent.parent / "docs" / "use-case"
 
@@ -40,13 +40,13 @@ class Catalog:
             for triple in graph:
                 self.facts.add(triple)
 
-    def variable(self, concept):
+    def variable(self, element):
         """The name of the query variable that stands for a data element."""
-        for manifestation in self.facts.objects(concept, CONCEPT.hasManifestation):
+        for manifestation in self.facts.objects(element, DATA_ELEMENT.manifestation):
             kinds = self.facts.objects(manifestation, RDF.type)
-            if CONCEPT.SPARQLVariableManifestation in kinds:
-                return str(self.facts.value(manifestation, CONCEPT.manifestationValue))
-        raise ValueError(f"{concept} names no query variable")
+            if DATA_ELEMENT.SPARQLVariableManifestation in kinds:
+                return str(self.facts.value(manifestation, DATA_ELEMENT.manifestationValue))
+        raise ValueError(f"{element} names no query variable")
 
     def outcomes(self, story):
         """The outcomes of the use case of a story and of all above it."""
@@ -80,9 +80,9 @@ class Catalog:
     def values(self, state):
         """The values a request or a result states, by query variable."""
         return {
-            self.variable(self.facts.value(value, CONCEPT.hasConcept)):
+            self.variable(self.facts.value(value, DATA_ELEMENT.dataElement)):
                 self.facts.value(value, SBE.value)
-            for value in self.facts.objects(state, SBE.conceptValue)
+            for value in self.facts.objects(state, SBE.dataElementValue)
         }
 
     def run(self, query, scenario):

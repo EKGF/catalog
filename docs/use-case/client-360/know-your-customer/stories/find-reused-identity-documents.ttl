@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,10 +21,10 @@
     story:partOfUseCase id:identification-verification ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/identification-verification/fraud-prevention> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:document-number ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:customer-name ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:document-number ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:customer-number ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:customer-name ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-reused-identity-documents/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -33,13 +33,13 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:document-number ; sbe:value "VEL-203377" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Tobias Marrowdale" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:document-number ; sbe:value "VEL-203377" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:customer-name ; sbe:value "Tobias Marrowdale" ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:document-number ; sbe:value "VEL-203377" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1007" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Perpetua Wexcombe" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:document-number ; sbe:value "VEL-203377" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1007" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:customer-name ; sbe:value "Perpetua Wexcombe" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-reused-identity-documents/sparql> a sparql:SELECT ;
     rdfs:label "Find reused identity documents, in SPARQL"@en ;

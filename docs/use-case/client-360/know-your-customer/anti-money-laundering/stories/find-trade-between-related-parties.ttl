@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -21,11 +21,11 @@
     story:partOfUseCase id:transaction-based-aml ;
     story:playedBy who:aml-investigator ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/transaction-based-aml/enhanced-detection> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:trade-reference ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:exporter ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:importer ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:controlling-party ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:trade-reference ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:exporter ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:importer ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:controlling-party ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -34,10 +34,10 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:trade-reference ; sbe:value "TR-501" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:exporter ; sbe:value "Brindlewick Trading" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:importer ; sbe:value "Quillhaven Marine" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:trade-reference ; sbe:value "TR-501" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:exporter ; sbe:value "Brindlewick Trading" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:importer ; sbe:value "Quillhaven Marine" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> a sparql:SELECT ;
     rdfs:label "Find trade between related parties, in SPARQL"@en ;
