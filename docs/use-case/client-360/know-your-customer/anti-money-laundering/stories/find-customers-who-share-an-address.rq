@@ -1,0 +1,12 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?customerName ?sharedDetail
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:address ?sharedDetail .
+  ?other a kyc:Customer ;
+    kyc:address ?sharedDetail ;
+    kyc:name ?customerName .
+  FILTER (?other != ?customer)
+}
+ORDER BY ?customerName

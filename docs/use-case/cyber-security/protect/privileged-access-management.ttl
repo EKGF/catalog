@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/privileged-access-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:privileged-access-management a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:privileged-access-management a use-case:UseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:reduced-risk-of-catastrophic-breaches-from-privileged-misuse ,
+        result:better-traceability-of-administrative-actions-for-investigations-and-audits ,
+        result:faster-containment-during-incidents ,
+        result:more-consistent-operational-discipline .
+
+result:reduced-risk-of-catastrophic-breaches-from-privileged-misuse a outcome:Outcome ;
+    rdfs:label "Reduced risk of catastrophic breaches from privileged misuse"@en .
+
+result:better-traceability-of-administrative-actions-for-investigations-and-audits a outcome:Outcome ;
+    rdfs:label "Better traceability of administrative actions for investigations and audits"@en .
+
+result:faster-containment-during-incidents a outcome:Outcome ;
+    rdfs:label "Faster containment during incidents (disable/rotate privileged access)"@en .
+
+result:more-consistent-operational-discipline a outcome:Outcome ;
+    rdfs:label "More consistent operational discipline (break-glass use is explicit)"@en .

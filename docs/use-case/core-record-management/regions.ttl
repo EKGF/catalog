@@ -7,5 +7,6 @@ id:regions a use-case:UseCase ;
     annotation:slug "regions" ;
     rdfs:label "Regions"@en ;
     rdfs:comment "Region reference data in the Client 360/KYC context provides geographic risk classification at a higher level than countries, supporting risk assessment and sanctions compliance. This use case addresses managing regions defined in multiple ways (geographic, economic, political, regulatory), maintaining region risk ratings, understanding relationships between regions and countries, tracking dynamic region risk levels, and enabling region-based risk assessment and screening for customers with multi-regional operations."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:core-record-management .

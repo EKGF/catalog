@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/data-classification-and-criticality/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:data-classification-and-criticality a use-case:UseCase ;
@@ -9,4 +11,21 @@ id:data-classification-and-criticality a use-case:UseCase ;
     rdfs:comment "Classify data and services by sensitivity and criticality so security controls, monitoring, and response priorities align with business impact and obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:identify ;
-    use-case:usedIn id:data-privacy-governance .
+    use-case:usedIn id:data-privacy-governance ;
+    outcome:hasOutcome
+        result:clear-handling-requirements-for-sensitive-data ,
+        result:better-prioritization-of-controls-and-monitoring-based-on-criticality ,
+        result:faster-more-consistent-incident-classification-and-escalation ,
+        result:improved-compliance-with-privacy-and-sector-regulations .
+
+result:clear-handling-requirements-for-sensitive-data a outcome:Outcome ;
+    rdfs:label "Clear handling requirements for sensitive data"@en .
+
+result:better-prioritization-of-controls-and-monitoring-based-on-criticality a outcome:Outcome ;
+    rdfs:label "Better prioritization of controls and monitoring based on criticality"@en .
+
+result:faster-more-consistent-incident-classification-and-escalation a outcome:Outcome ;
+    rdfs:label "Faster, more consistent incident classification and escalation"@en .
+
+result:improved-compliance-with-privacy-and-sector-regulations a outcome:Outcome ;
+    rdfs:label "Improved compliance with privacy and sector regulations"@en .

@@ -7,4 +7,5 @@ id:legal-entity-management a use-case:UseCase ;
     annotation:slug "legal-entity-management" ;
     rdfs:label "Legal Entity Management"@en ;
     rdfs:comment "Legal Entity Management provides comprehensive information about corporate entities including legal structures, ownership, capital structure, corporate governance, financial information, lifecycle status, and compliance. This use case serves as a foundational data source for Client 360, CRM, and Vendor Management, enabling organizations to understand entity hierarchies, beneficial ownership, corporate actions, financial positions, and regulatory compliance across multiple jurisdictions."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapabilityArea .

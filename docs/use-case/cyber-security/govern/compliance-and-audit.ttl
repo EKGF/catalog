@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/compliance-and-audit/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:compliance-and-audit a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:compliance-and-audit a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:govern ;
     use-case:usedIn id:risk-management ,
-        id:regulatory-reports .
+        id:regulatory-reports ;
+    outcome:hasOutcome
+        result:faster-audits-with-fewer-disruptions-to-delivery-teams ,
+        result:higher-confidence-in-control-coverage-and-effectiveness ,
+        result:reduced-compliance-risk-through-earlier-issue-detection ,
+        result:clear-traceability-from-obligations-controls-evidence .
+
+result:faster-audits-with-fewer-disruptions-to-delivery-teams a outcome:Outcome ;
+    rdfs:label "Faster audits with fewer disruptions to delivery teams"@en .
+
+result:higher-confidence-in-control-coverage-and-effectiveness a outcome:Outcome ;
+    rdfs:label "Higher confidence in control coverage and effectiveness"@en .
+
+result:reduced-compliance-risk-through-earlier-issue-detection a outcome:Outcome ;
+    rdfs:label "Reduced compliance risk through earlier issue detection"@en .
+
+result:clear-traceability-from-obligations-controls-evidence a outcome:Outcome ;
+    rdfs:label "Clear traceability from obligations → controls → evidence"@en .

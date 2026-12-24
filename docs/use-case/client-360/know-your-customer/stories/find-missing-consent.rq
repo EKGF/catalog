@@ -1,0 +1,11 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?customerNumber ?processingPurpose
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:processedFor ?purpose .
+  ?purpose kyc:reliesOnConsent true ;
+    rdfs:label ?processingPurpose .
+  FILTER NOT EXISTS { ?customer kyc:consentsTo ?purpose }
+}
+ORDER BY ?customerNumber

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/secure-configuration-and-hardening/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:secure-configuration-and-hardening a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:secure-configuration-and-hardening a use-case:UseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:fewer-incidents-caused-by-insecure-defaults-and-configuration-drift ,
+        result:faster-detection-and-remediation-of-high-risk-misconfigurations ,
+        result:more-consistent-compliance-with-baseline-security-requirements ,
+        result:reduced-operational-overhead-through-standardization .
+
+result:fewer-incidents-caused-by-insecure-defaults-and-configuration-drift a outcome:Outcome ;
+    rdfs:label "Fewer incidents caused by insecure defaults and configuration drift"@en .
+
+result:faster-detection-and-remediation-of-high-risk-misconfigurations a outcome:Outcome ;
+    rdfs:label "Faster detection and remediation of high-risk misconfigurations"@en .
+
+result:more-consistent-compliance-with-baseline-security-requirements a outcome:Outcome ;
+    rdfs:label "More consistent compliance with baseline security requirements"@en .
+
+result:reduced-operational-overhead-through-standardization a outcome:Outcome ;
+    rdfs:label "Reduced operational overhead through standardization"@en .

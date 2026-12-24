@@ -41,18 +41,3 @@ management:
   when new crime records are discovered
 - **Privacy-preserving linking** — Connect crime records while
   maintaining appropriate data access controls
-
-## Business Value
-
-- **Risk mitigation** — Identify high-risk customers with criminal
-  histories before onboarding
-- **Regulatory compliance** — Meet due diligence requirements for
-  screening customers against crime databases
-- **Fraud prevention** — Detect customers who may pose fraud or money
-  laundering risks
-- **Reputational protection** — Avoid association with individuals
-  involved in serious crimes
-- **Enhanced decision-making** — Make informed risk decisions based on
-  comprehensive crime record data
-- **Operational efficiency** — Automate crime record screening and
-  reduce manual review effort

@@ -2,14 +2,6 @@ Security strategy and policy translate risk appetite and obligations
 into practical guidance: what must be protected, what “good” looks
 like, and how exceptions are handled.
 
-## Outcomes
-
-- Shared understanding of security priorities and decision criteria
-- Consistent policies and standards across products and teams
-- Reduced friction from unclear or conflicting guidance
-- Faster approvals through well-defined exception pathways
-- Stronger defensibility during audits and after incidents
-
 ## Typical scope
 
 - Security principles (e.g., least privilege, defense-in-depth)

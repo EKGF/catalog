@@ -2,14 +2,6 @@ DR and BCP connect technical recovery capabilities to business
 commitments: which processes must continue, what downtime is
 acceptable, and how decisions are made under pressure.
 
-## Outcomes
-
-- Reduced business disruption during major incidents
-- Clear recovery objectives (RTO/RPO) for critical services
-- Better alignment between service owners, IT, security, and
-  leadership
-- Higher confidence through regular exercises and validated plans
-
 ## Typical scope
 
 - Continuity plans for critical business processes

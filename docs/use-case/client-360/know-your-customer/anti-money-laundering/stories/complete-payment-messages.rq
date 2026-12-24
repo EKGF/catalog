@@ -1,0 +1,11 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?messageReference ?accountNumber ?accountHolder
+WHERE {
+  ?message a kyc:PaymentMessage ;
+    kyc:messageReference ?messageReference ;
+    kyc:orderingAccount ?accountNumber .
+  FILTER NOT EXISTS { ?message kyc:orderingName ?name }
+  ?account kyc:accountNumber ?accountNumber ;
+    kyc:accountOf/kyc:name ?accountHolder .
+}
+ORDER BY ?messageReference

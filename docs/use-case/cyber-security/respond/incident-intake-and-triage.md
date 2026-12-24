@@ -2,14 +2,6 @@ Incident intake and triage ensures signals (alerts, reports,
 anomalies) turn into timely decisions. It prevents delays caused by
 unclear thresholds, ownership, or escalation paths.
 
-## Outcomes
-
-- Faster time-to-triage and clearer prioritization
-- Consistent severity classification aligned to business criticality
-- Reduced confusion during high-pressure situations
-- Better coordination across security, IT, service owners, and
-  leadership
-
 ## Typical scope
 
 - What qualifies as an incident vs. an operational issue

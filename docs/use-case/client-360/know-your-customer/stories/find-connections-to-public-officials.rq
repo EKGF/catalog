@@ -1,0 +1,17 @@
+# Input: ?customerNumber, ?asOfDate
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?officialName ?officeName ?officeStatus
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber ;
+    (kyc:sisterOf|^kyc:sisterOf|kyc:businessPartnerOf|^kyc:businessPartnerOf)+ ?official .
+  ?official kyc:name ?officialName .
+  ?office a kyc:PublicOffice ;
+    kyc:heldBy ?official ;
+    rdfs:label ?officeName ;
+    kyc:from ?from .
+  OPTIONAL { ?office kyc:until ?until }
+  FILTER (?from <= ?asOfDate)
+  BIND (IF(BOUND(?until) && ?until < ?asOfDate, "Former", "Current") AS ?officeStatus)
+}
+ORDER BY ?officialName

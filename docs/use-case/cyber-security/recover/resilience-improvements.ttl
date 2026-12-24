@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/resilience-improvements/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:resilience-improvements a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:resilience-improvements a use-case:UseCase ;
     rdfs:label "Resilience Improvements"@en ;
     rdfs:comment "Strengthen resilience over time by turning incident learnings into targeted improvements to architecture, controls, processes, and operating practices for critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:recover .
+    use-case:partOf id:recover ;
+    outcome:hasOutcome
+        result:reduced-future-downtime-and-faster-recovery-for-critical-services ,
+        result:lower-risk-of-repeat-incidents-through-systemic-fixes ,
+        result:clear-prioritization-of-resilience-investments-by-business-impact ,
+        result:measurable-maturity-improvements-over-time .
+
+result:reduced-future-downtime-and-faster-recovery-for-critical-services a outcome:Outcome ;
+    rdfs:label "Reduced future downtime and faster recovery for critical services"@en .
+
+result:lower-risk-of-repeat-incidents-through-systemic-fixes a outcome:Outcome ;
+    rdfs:label "Lower risk of repeat incidents through systemic fixes"@en .
+
+result:clear-prioritization-of-resilience-investments-by-business-impact a outcome:Outcome ;
+    rdfs:label "Clear prioritization of resilience investments by business impact"@en .
+
+result:measurable-maturity-improvements-over-time a outcome:Outcome ;
+    rdfs:label "Measurable maturity improvements over time"@en .

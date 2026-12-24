@@ -3,15 +3,6 @@ decisions: what happened, where, when, and who was affected. Without
 consistent telemetry, monitoring and investigations become slow and
 unreliable.
 
-## Outcomes
-
-- Reduced blind spots for critical services and data flows
-- Faster incident investigation with higher confidence in findings
-- Better audit evidence and control validation through reliable
-  records
-- Clearer ownership of “telemetry gaps” with measurable improvement
-  plans
-
 ## Typical scope
 
 - Telemetry requirements by service criticality and data sensitivity

@@ -1,0 +1,46 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods> a story:Story ;
+    annotation:slug "compare-the-invoice-with-the-goods" ;
+    rdfs:label "Compare the invoice with the goods"@en ;
+    rdfs:comment "As an AML investigator, I want to find trade deals whose invoice is far above the value declared to customs, so that I can ask what the rest of the money was for."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:transaction-based-aml ;
+    story:playedBy who:aml-investigator ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/transaction-based-aml/cross-silo-insights> ;
+    story:hasInputConcept
+        [ a story:StoryInput ; concept:hasConcept element:times-customs-value ; story:isMandatory true ] ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:trade-reference ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:invoice-amount ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:customs-value ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "An invoice of two and a half times the customs value"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-activity ] ;
+            sbe:when [ a sbe:StoryRequest ;
+                sbe:conceptValue [ concept:hasConcept element:times-customs-value ; sbe:value 2 ] ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:trade-reference ; sbe:value "TR-501" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:invoice-amount ; sbe:value 80000 ] ;
+                    sbe:conceptValue [ concept:hasConcept element:customs-value ; sbe:value 32000 ] ] ] .
+
+<https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods/sparql> a sparql:SELECT ;
+    rdfs:label "Compare the invoice with the goods, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "compare-the-invoice-with-the-goods.rq" .

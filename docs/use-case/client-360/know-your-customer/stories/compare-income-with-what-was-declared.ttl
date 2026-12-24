@@ -1,0 +1,58 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/compare-income-with-what-was-declared> a story:Story ;
+    annotation:slug "compare-income-with-what-was-declared" ;
+    rdfs:label "Compare income with what was declared"@en ;
+    rdfs:comment "As a KYC analyst, I want to compare the income a customer receives from each source with what the customer declared, so that I look at where the money comes from and not only at how much there is."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:high-net-worth-individuals ;
+    story:playedBy who:kyc-analyst ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/high-net-worth-individuals/enhanced-risk-assessment> ;
+    story:hasInputConcept
+        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:income-source ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:country ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:declared-income ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:received-income ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/compare-income-with-what-was-declared/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Income arrives from a source the customer did not declare"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
+            sbe:when [ a sbe:StoryRequest ;
+                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1001" ] ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:income-source ; sbe:value "Amberley Vineyards" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:country ; sbe:value "Kelmoria" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:declared-income ; sbe:value 250000 ] ;
+                    sbe:conceptValue [ concept:hasConcept element:received-income ; sbe:value 250000 ] ] ,
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:income-source ; sbe:value "Fennimore Family Trust" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:country ; sbe:value "Kelmoria" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:declared-income ; sbe:value 150000 ] ;
+                    sbe:conceptValue [ concept:hasConcept element:received-income ; sbe:value 150000 ] ] ,
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:income-source ; sbe:value "Northlight Ventures" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:country ; sbe:value "Estrava" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:declared-income ; sbe:value 0 ] ;
+                    sbe:conceptValue [ concept:hasConcept element:received-income ; sbe:value 180000 ] ] ] .
+
+<https://ekgf.org/catalog/id/story/compare-income-with-what-was-declared/sparql> a sparql:SELECT ;
+    rdfs:label "Compare income with what was declared, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "compare-income-with-what-was-declared.rq" .

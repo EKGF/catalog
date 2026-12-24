@@ -56,20 +56,3 @@ This is an important lower level analysis task that knowledge graph
 excels at because as most large scale money laundering tends to
 involve networks of individuals and organizations with a controlling
 force.
-
-## Business Value
-
-- **Enhanced risk assessment** — This information can in turn be used
-  to more effectively assess an individual for AML issues and risk
-- **Reduced false positives** — Contextual analysis reduces noise from
-  legitimate high-value transactions
-- **Proactive monitoring** — Detect changes in customer behavior and
-  financial patterns early
-- **Network insights** — Understand HNW customer networks and
-  relationships for risk assessment
-- **Operational efficiency** — Automate alert clustering and
-  prioritization for HNW customers
-- **Regulatory compliance** — Meet enhanced due diligence requirements
-  for HNW customers
-- **Customer experience** — Minimize disruption to legitimate HNW
-  customers while maintaining security

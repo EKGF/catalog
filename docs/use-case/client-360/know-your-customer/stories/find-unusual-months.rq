@@ -1,0 +1,32 @@
+# Input: ?month, ?timesUsual
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?customerNumber ?monthTotal ?usualMonthTotal
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  {
+    SELECT ?customer ?month (SUM(?amount) AS ?monthTotal)
+    WHERE {
+      ?payment kyc:paidBy ?customer ; kyc:amount ?amount ; kyc:on ?date .
+      BIND (SUBSTR(STR(?date), 1, 7) AS ?month)
+    }
+    GROUP BY ?customer ?month
+  }
+  {
+    # The average of the months before each month.
+    SELECT ?customer ?month (SUM(?earlierAmount) / COUNT(DISTINCT ?earlier) AS ?usualMonthTotal)
+    WHERE {
+      { SELECT DISTINCT ?customer ?month
+        WHERE {
+          ?any kyc:paidBy ?customer ; kyc:on ?anyDate .
+          BIND (SUBSTR(STR(?anyDate), 1, 7) AS ?month)
+        }
+      }
+      ?payment kyc:paidBy ?customer ; kyc:amount ?earlierAmount ; kyc:on ?date .
+      BIND (SUBSTR(STR(?date), 1, 7) AS ?earlier)
+      FILTER (?earlier < ?month)
+    }
+    GROUP BY ?customer ?month
+  }
+  FILTER (?monthTotal > ?timesUsual * ?usualMonthTotal)
+}
+ORDER BY ?customerNumber

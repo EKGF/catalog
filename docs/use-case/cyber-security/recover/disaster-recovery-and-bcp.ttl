@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/disaster-recovery-and-bcp/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:disaster-recovery-and-bcp a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:disaster-recovery-and-bcp a use-case:UseCase ;
     use-case:partOf id:recover ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:reduced-business-disruption-during-major-incidents ,
+        result:clear-recovery-objectives-for-critical-services ,
+        result:better-alignment-between-service-owners-it-security-and-leadership ,
+        result:higher-confidence-through-regular-exercises-and-validated-plans .
+
+result:reduced-business-disruption-during-major-incidents a outcome:Outcome ;
+    rdfs:label "Reduced business disruption during major incidents"@en .
+
+result:clear-recovery-objectives-for-critical-services a outcome:Outcome ;
+    rdfs:label "Clear recovery objectives (RTO/RPO) for critical services"@en .
+
+result:better-alignment-between-service-owners-it-security-and-leadership a outcome:Outcome ;
+    rdfs:label "Better alignment between service owners, IT, security, and leadership"@en .
+
+result:higher-confidence-through-regular-exercises-and-validated-plans a outcome:Outcome ;
+    rdfs:label "Higher confidence through regular exercises and validated plans"@en .

@@ -2,13 +2,6 @@ Threat intelligence creates value when it is relevant and actionable:
 it helps the business decide where to focus defenses and how urgently
 to act.
 
-## Outcomes
-
-- Faster awareness of emerging threats relevant to the organization
-- Better prioritization of remediation and detection efforts
-- Improved investigations through enrichment and context
-- Reduced wasted effort on low-relevance intelligence noise
-
 ## Typical scope
 
 - Intelligence sources and relevance criteria

@@ -1,0 +1,41 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-missing-consent> a story:Story ;
+    annotation:slug "find-missing-consent" ;
+    rdfs:label "Find missing consent"@en ;
+    rdfs:comment "As a privacy officer, I want to know where data is used for a purpose that relies on consent while no consent is recorded, so that I can ask for it or stop."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:gdpr ;
+    story:playedBy who:privacy-officer ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/gdpr/risk-mitigation> ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:processing-purpose ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-missing-consent/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "One customer receives marketing without having agreed to it"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
+            sbe:when [ a sbe:StoryRequest ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:processing-purpose ; sbe:value "Marketing" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-missing-consent/sparql> a sparql:SELECT ;
+    rdfs:label "Find missing consent, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-missing-consent.rq" .

@@ -53,18 +53,3 @@ This allows you to use all data related to the entity (both internal
 and external) to heal or reconstitute the message, completing any
 missing data-points for subsequent and historic transactions. For this
 point alerts can be raised and suspicious transactions investigated.
-
-## Business Value
-
-- **Enhanced risk detection** — Identify genuine money laundering
-  risks in correspondent banking relationships
-- **Reduced false positives** — Better context reduces false flags and
-  inaccurate mappings
-- **Regulatory compliance** — Meet enhanced due diligence requirements
-  for correspondent banking
-- **Operational efficiency** — Focus resources on genuine risks rather
-  than false positives
-- **Network insights** — Understand the full network of correspondent
-  relationships and transactions
-- **Data quality improvement** — Heal and complete transaction data
-  for better analysis

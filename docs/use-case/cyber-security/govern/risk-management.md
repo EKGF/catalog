@@ -2,13 +2,6 @@ Cyber risk management helps the business decide where to invest, which
 risks to accept, and how to balance security controls with operational
 realities.
 
-## Outcomes
-
-- Risk decisions aligned to business priorities and critical services
-- Transparent risk ownership, acceptance, and treatment plans
-- Improved prioritization of remediation and control investments
-- Better executive reporting and regulatory defensibility
-
 ## Typical scope
 
 - A cyber risk register with clear ownership and status

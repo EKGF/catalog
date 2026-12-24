@@ -2,13 +2,6 @@ Detection is the bridge between preventative controls and effective
 response: it determines how quickly the business becomes aware of a
 threat.
 
-## Outcomes
-
-- Faster detection of attacks and misconfigurations
-- Higher-quality alerts with lower noise
-- Improved situational awareness for executives and service owners
-- Better prioritization of response actions based on impact
-
 ## What this includes
 
 - Logging and telemetry strategy (coverage, quality, retention)

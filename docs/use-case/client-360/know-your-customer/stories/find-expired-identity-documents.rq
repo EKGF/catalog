@@ -1,0 +1,11 @@
+# Input: ?asOfDate
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?customerNumber ?documentNumber ?expiryDate
+WHERE {
+  ?document a kyc:IdentityDocument ;
+    kyc:documentNumber ?documentNumber ;
+    kyc:expiresOn ?expiryDate ;
+    kyc:presentedBy/kyc:customerNumber ?customerNumber .
+  FILTER (?expiryDate < ?asOfDate)
+}
+ORDER BY ?expiryDate

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/logging-and-telemetry/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:logging-and-telemetry a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:logging-and-telemetry a use-case:UseCase ;
     use-case:partOf id:detect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:reduced-blind-spots-for-critical-services-and-data-flows ,
+        result:faster-incident-investigation-with-higher-confidence-in-findings ,
+        result:better-audit-evidence-and-control-validation-through-reliable-records ,
+        result:clearer-ownership-of-telemetry-gaps-with-measurable-improvement-plans .
+
+result:reduced-blind-spots-for-critical-services-and-data-flows a outcome:Outcome ;
+    rdfs:label "Reduced blind spots for critical services and data flows"@en .
+
+result:faster-incident-investigation-with-higher-confidence-in-findings a outcome:Outcome ;
+    rdfs:label "Faster incident investigation with higher confidence in findings"@en .
+
+result:better-audit-evidence-and-control-validation-through-reliable-records a outcome:Outcome ;
+    rdfs:label "Better audit evidence and control validation through reliable records"@en .
+
+result:clearer-ownership-of-telemetry-gaps-with-measurable-improvement-plans a outcome:Outcome ;
+    rdfs:label "Clearer ownership of “telemetry gaps” with measurable improvement plans"@en .

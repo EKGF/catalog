@@ -4,15 +4,6 @@ impact those connections create. It supports strategic planning, risk
 decisions, and day-to-day execution (changes, incidents, audits) with
 consistent context.
 
-## Outcomes
-
-- Clear ownership and criticality for systems and services
-- Faster and more reliable impact analysis for changes and incidents
-- Reduced technology cost through rationalization and optimization
-  decisions
-- Improved risk and compliance visibility with traceable evidence
-- Better prioritization of modernization and resilience investments
-
 ## Components
 
 - [Technology Estate Inventory](technology-estate-inventory.md)

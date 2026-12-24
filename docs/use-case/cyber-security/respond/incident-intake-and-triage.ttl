@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/incident-intake-and-triage/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:incident-intake-and-triage a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:incident-intake-and-triage a use-case:UseCase ;
     rdfs:label "Incident Intake & Triage"@en ;
     rdfs:comment "Standardize how potential security incidents are reported, classified, and routed so the right teams respond quickly and consistently based on business impact."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:respond .
+    use-case:partOf id:respond ;
+    outcome:hasOutcome
+        result:faster-time-to-triage-and-clearer-prioritization ,
+        result:consistent-severity-classification-aligned-to-business-criticality ,
+        result:reduced-confusion-during-high-pressure-situations ,
+        result:better-coordination-across-security-it-service-owners-and-leadership .
+
+result:faster-time-to-triage-and-clearer-prioritization a outcome:Outcome ;
+    rdfs:label "Faster time-to-triage and clearer prioritization"@en .
+
+result:consistent-severity-classification-aligned-to-business-criticality a outcome:Outcome ;
+    rdfs:label "Consistent severity classification aligned to business criticality"@en .
+
+result:reduced-confusion-during-high-pressure-situations a outcome:Outcome ;
+    rdfs:label "Reduced confusion during high-pressure situations"@en .
+
+result:better-coordination-across-security-it-service-owners-and-leadership a outcome:Outcome ;
+    rdfs:label "Better coordination across security, IT, service owners, and leadership"@en .

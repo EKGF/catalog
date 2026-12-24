@@ -2,13 +2,6 @@ An authoritative inventory helps answer basic but high-impact
 questions: What do we run? Who owns it? How critical is it? What
 depends on it?
 
-## Outcomes
-
-- Reduced “unknown asset” risk and clearer accountability
-- Faster impact analysis for change, outages, and incidents
-- Better prioritization of investment, remediation, and modernization
-- Improved compliance reporting through clearer scope and ownership
-
 ## Typical scope
 
 - Systems, applications, platforms, and infrastructure components

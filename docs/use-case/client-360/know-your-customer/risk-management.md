@@ -42,18 +42,3 @@ Enterprise Knowledge Graphs enable sophisticated risk management:
   ratings and contributing factors
 - **Model integration** — Connect risk models to customer data for
   real-time risk assessment
-
-## Business Value
-
-- **Enhanced risk detection** — Identify high-risk customers more
-  accurately through comprehensive assessment
-- **Regulatory compliance** — Demonstrate risk-based approach with
-  complete documentation and audit trail
-- **Resource optimization** — Allocate due diligence resources based
-  on actual risk levels
-- **Customer experience** — Streamline onboarding for low-risk
-  customers while maintaining security
-- **Proactive risk management** — Detect emerging risks before they
-  become compliance violations
-- **Cost reduction** — Reduce false positives and optimize risk
-  management operations

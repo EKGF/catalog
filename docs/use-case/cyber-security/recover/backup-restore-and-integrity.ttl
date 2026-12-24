@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/backup-restore-and-integrity/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:backup-restore-and-integrity a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:backup-restore-and-integrity a use-case:UseCase ;
     use-case:partOf id:recover ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:reduced-downtime-and-data-loss-aligned-to-business-recovery-objectives ,
+        result:lower-risk-of-reintroducing-compromised-data-or-systems ,
+        result:more-reliable-recovery-through-repeatable-restore-practices ,
+        result:clear-evidence-of-recovery-actions-for-regulators-and-auditors .
+
+result:reduced-downtime-and-data-loss-aligned-to-business-recovery-objectives a outcome:Outcome ;
+    rdfs:label "Reduced downtime and data loss aligned to business recovery objectives"@en .
+
+result:lower-risk-of-reintroducing-compromised-data-or-systems a outcome:Outcome ;
+    rdfs:label "Lower risk of reintroducing compromised data or systems"@en .
+
+result:more-reliable-recovery-through-repeatable-restore-practices a outcome:Outcome ;
+    rdfs:label "More reliable recovery through repeatable restore practices"@en .
+
+result:clear-evidence-of-recovery-actions-for-regulators-and-auditors a outcome:Outcome ;
+    rdfs:label "Clear evidence of recovery actions for regulators and auditors"@en .

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/cloud/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:cloud a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:cloud a use-case:UseCase ;
     rdfs:label "Cloud Security Context"@en ;
     rdfs:comment "Apply cybersecurity capabilities effectively in cloud environments by accounting for shared responsibility, rapid change, identity-centric controls, and configuration-driven risk."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:contexts .
+    use-case:partOf id:contexts ;
+    outcome:hasOutcome
+        result:clear-accountability-under-shared-responsibility-models ,
+        result:faster-detection-and-remediation-of-cloud-misconfigurations ,
+        result:more-consistent-guardrails-across-cloud-accounts-and-environments ,
+        result:better-risk-visibility-for-critical-cloud-hosted-services .
+
+result:clear-accountability-under-shared-responsibility-models a outcome:Outcome ;
+    rdfs:label "Clear accountability under shared responsibility models"@en .
+
+result:faster-detection-and-remediation-of-cloud-misconfigurations a outcome:Outcome ;
+    rdfs:label "Faster detection and remediation of cloud misconfigurations"@en .
+
+result:more-consistent-guardrails-across-cloud-accounts-and-environments a outcome:Outcome ;
+    rdfs:label "More consistent guardrails across cloud accounts and environments"@en .
+
+result:better-risk-visibility-for-critical-cloud-hosted-services a outcome:Outcome ;
+    rdfs:label "Better risk visibility for critical cloud-hosted services"@en .

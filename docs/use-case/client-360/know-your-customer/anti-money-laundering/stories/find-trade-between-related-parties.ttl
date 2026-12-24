@@ -1,0 +1,45 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-trade-between-related-parties> a story:Story ;
+    annotation:slug "find-trade-between-related-parties" ;
+    rdfs:label "Find trade between related parties"@en ;
+    rdfs:comment "As an AML investigator, I want to know which exporters and importers have the same owner, so that I look twice at a price they agreed between themselves."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:transaction-based-aml ;
+    story:playedBy who:aml-investigator ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/transaction-based-aml/enhanced-detection> ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:trade-reference ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:exporter ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:importer ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:controlling-party ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Exporter and importer have the same owner; another deal between strangers is left out"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
+            sbe:when [ a sbe:StoryRequest ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:trade-reference ; sbe:value "TR-501" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:exporter ; sbe:value "Brindlewick Trading" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:importer ; sbe:value "Quillhaven Marine" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> a sparql:SELECT ;
+    rdfs:label "Find trade between related parties, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-trade-between-related-parties.rq" .

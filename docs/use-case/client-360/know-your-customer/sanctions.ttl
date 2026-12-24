@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/sanctions/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:sanctions a use-case:UseCase ;
     annotation:slug "sanctions" ;
     rdfs:label "Sanctions"@en ;
     rdfs:comment "Sanctions screening checks customers and transactions against multiple sanctions lists from different jurisdictions (OFAC, EU, UN, UK) to prevent prohibited activity and avoid severe regulatory penalties. This use case addresses managing frequent list updates, reducing false positives from name matching through enhanced entity resolution, identifying indirect connections to sanctioned entities, providing real-time screening for transactions, and maintaining complete audit trails of screening decisions."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:regulatory-compliance ,
+        result:risk-mitigation ,
+        result:reputational-protection ,
+        result:operational-efficiency ,
+        result:real-time-protection ,
+        result:cost-reduction .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet mandatory sanctions screening requirements and avoid severe penalties"@en .
+
+result:risk-mitigation a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Risk mitigation"@en ;
+    rdfs:comment "Prevent prohibited transactions and avoid association with sanctioned entities"@en .
+
+result:reputational-protection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Reputational protection"@en ;
+    rdfs:comment "Avoid damage from sanctions violations and negative media attention"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Reduce false positives and manual review effort through intelligent matching"@en .
+
+result:real-time-protection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Real-time protection"@en ;
+    rdfs:comment "Screen transactions in real-time to prevent sanctions violations"@en .
+
+result:cost-reduction a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Cost reduction"@en ;
+    rdfs:comment "Avoid fines and penalties that can reach billions of dollars"@en .

@@ -7,5 +7,6 @@ id:addresses a use-case:UseCase ;
     annotation:slug "addresses" ;
     rdfs:label "Addresses"@en ;
     rdfs:comment "Address management from the Client 360/KYC perspective focuses on customer identity verification and risk assessment, handling diverse address formats across countries, managing multiple address types (residential, business, mailing), validating address authenticity, tracking address changes over time, and using addresses for geographic risk assessment and sanctions screening while maintaining compliance with privacy regulations."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:core-record-management .

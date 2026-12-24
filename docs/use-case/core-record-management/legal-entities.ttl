@@ -7,5 +7,6 @@ id:legal-entities a use-case:UseCase ;
     annotation:slug "legal-entities" ;
     rdfs:label "Legal Entities"@en ;
     rdfs:comment "Legal entity management from the Client 360/KYC perspective focuses on understanding corporate customer structures, identifying beneficial owners through complex ownership chains, analyzing entity relationships (parent, subsidiary, joint ventures), and using entity information for risk assessment and AML compliance. This use case depends on comprehensive Legal Entity Management for detailed entity data while providing the customer-facing view needed for KYC processes."@en ;
+    use-case:usedIn id:know-your-customer ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:core-record-management .

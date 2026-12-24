@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/security-strategy-and-policy/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:security-strategy-and-policy a use-case:UseCase ;
@@ -8,4 +10,25 @@ id:security-strategy-and-policy a use-case:UseCase ;
     rdfs:label "Security Strategy & Policy"@en ;
     rdfs:comment "Define a clear security strategy and policy framework so business units, delivery teams, and suppliers make consistent security decisions aligned to priorities and obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:govern .
+    use-case:partOf id:govern ;
+    outcome:hasOutcome
+        result:shared-understanding-of-security-priorities-and-decision-criteria ,
+        result:consistent-policies-and-standards-across-products-and-teams ,
+        result:reduced-friction-from-unclear-or-conflicting-guidance ,
+        result:faster-approvals-through-well-defined-exception-pathways ,
+        result:stronger-defensibility-during-audits-and-after-incidents .
+
+result:shared-understanding-of-security-priorities-and-decision-criteria a outcome:Outcome ;
+    rdfs:label "Shared understanding of security priorities and decision criteria"@en .
+
+result:consistent-policies-and-standards-across-products-and-teams a outcome:Outcome ;
+    rdfs:label "Consistent policies and standards across products and teams"@en .
+
+result:reduced-friction-from-unclear-or-conflicting-guidance a outcome:Outcome ;
+    rdfs:label "Reduced friction from unclear or conflicting guidance"@en .
+
+result:faster-approvals-through-well-defined-exception-pathways a outcome:Outcome ;
+    rdfs:label "Faster approvals through well-defined exception pathways"@en .
+
+result:stronger-defensibility-during-audits-and-after-incidents a outcome:Outcome ;
+    rdfs:label "Stronger defensibility during audits and after incidents"@en .

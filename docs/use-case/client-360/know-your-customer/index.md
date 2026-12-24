@@ -43,23 +43,6 @@ Enterprise Knowledge Graphs provide powerful KYC capabilities:
 - **Pattern detection** — Identify suspicious patterns and behaviors
   through graph algorithms
 
-## Business Value
-
-- **Regulatory compliance** — Meet KYC requirements and avoid
-  penalties and sanctions
-- **Risk mitigation** — Identify and address customer risks before
-  they become problems
-- **Fraud prevention** — Detect and prevent fraud through network
-  analysis and pattern detection
-- **Operational efficiency** — Automate KYC processes and reduce
-  manual review
-- **Cost reduction** — Reduce false positives and improve alert
-  accuracy
-- **Customer experience** — Streamline onboarding and reduce friction
-  for legitimate customers
-
-## Components
-
 ## Related Use Cases
 
 Know Your Customer depends on and integrates with several other use
@@ -96,5 +79,5 @@ authoritative reference data:
   Legal entity reference data for corporate customers
 
 The [Core Record Management](../../core-record-management/index.md)
-use case is a child of Know Your Customer, providing the foundational
-reference data needed for KYC processes.
+use case provides the foundational reference data needed for KYC
+processes.

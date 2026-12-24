@@ -1,0 +1,45 @@
+# Invented data: no name on these lists belongs to a real list.
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix ex: <https://example.org/kyc/> .
+@prefix kyc: <https://example.org/kyc/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+data:kyc-sample-watch-lists a dcat:Dataset ;
+    rdfs:label "Sample watch lists"@en ;
+    rdfs:comment "Two invented sanctions lists, an invented register of public offices and invented crime records. None of the names comes from a real list."@en .
+
+# Sanctions lists
+
+ex:list-a rdfs:label "Example list A" .
+ex:list-b rdfs:label "Example list B" .
+
+ex:listing-a1 a kyc:Listing ; kyc:onList ex:list-a ;
+    kyc:listedName "Kazimir Oddlestone" , "Casimir Oddlestone" ;
+    kyc:listedDateOfBirth "1968-01-22"^^xsd:date .
+ex:listing-a2 a kyc:Listing ; kyc:onList ex:list-a ;
+    kyc:listedName "Tobias Marrowdale" ;
+    kyc:listedDateOfBirth "1949-04-05"^^xsd:date .
+ex:listing-b1 a kyc:Listing ; kyc:onList ex:list-b ;
+    kyc:listedName "Zephyrin Coldwater" ;
+    kyc:listedDateOfBirth "1959-09-17"^^xsd:date .
+
+# Public offices
+
+ex:office-1 a kyc:PublicOffice ; kyc:heldBy ex:barnaby ;
+    rdfs:label "Minister of Harbours, Kelmoria" ;
+    kyc:from "2022-05-01"^^xsd:date ; kyc:until "2026-06-30"^^xsd:date .
+
+# Crime records
+
+ex:crime-1 a kyc:CrimeRecord ; kyc:convicted ex:casimir ;
+    rdfs:label "Invoice fraud" ; kyc:financialCrime true ;
+    kyc:convictedOn "2019-10-08"^^xsd:date .
+ex:crime-2 a kyc:CrimeRecord ; kyc:convicted ex:casimir ;
+    rdfs:label "Fishing without a permit" ; kyc:financialCrime false ;
+    kyc:convictedOn "2014-07-19"^^xsd:date .
+ex:crime-3 a kyc:CrimeRecord ; kyc:convicted ex:casimir ;
+    rdfs:label "Trespass" ; kyc:financialCrime false ;
+    kyc:convictedOn "2001-02-11"^^xsd:date ;
+    kyc:expungedOn "2011-02-11"^^xsd:date .

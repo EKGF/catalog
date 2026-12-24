@@ -1,0 +1,102 @@
+# Invented data: payments, alerts and trade of customers who do not exist.
+# Amounts are in one invented currency, the crown.
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix ex: <https://example.org/kyc/> .
+@prefix kyc: <https://example.org/kyc/terms#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+data:kyc-sample-activity a dcat:Dataset ;
+    rdfs:label "Sample payments and trade"@en ;
+    rdfs:comment "Invented payments, accounts, alerts, declared income, correspondent payment messages and trade deals of the sample customers."@en .
+
+# Channels
+
+ex:online rdfs:label "Online" .
+ex:mobile rdfs:label "Mobile" .
+ex:branch rdfs:label "Branch" .
+ex:atm rdfs:label "ATM" .
+
+# Tobias Marrowdale: a steady pattern, then a much busier March
+
+ex:payment-101 a kyc:Payment ; kyc:paidBy ex:tobias ; kyc:paidTo ex:grocer ;
+    kyc:amount 400 ; kyc:on "2026-01-12"^^xsd:date ; kyc:channel ex:online .
+ex:payment-102 a kyc:Payment ; kyc:paidBy ex:tobias ; kyc:paidTo ex:grocer ;
+    kyc:amount 600 ; kyc:on "2026-02-12"^^xsd:date ; kyc:channel ex:mobile .
+ex:payment-103 a kyc:Payment ; kyc:paidBy ex:tobias ; kyc:paidTo ex:grocer ;
+    kyc:amount 900 ; kyc:on "2026-03-05"^^xsd:date ; kyc:channel ex:atm .
+ex:payment-104 a kyc:Payment ; kyc:paidBy ex:tobias ; kyc:paidTo ex:grocer ;
+    kyc:amount 900 ; kyc:on "2026-03-06"^^xsd:date ; kyc:channel ex:atm .
+ex:payment-105 a kyc:Payment ; kyc:paidBy ex:tobias ; kyc:paidTo ex:grocer ;
+    kyc:amount 700 ; kyc:on "2026-03-09"^^xsd:date ; kyc:channel ex:branch .
+ex:grocer kyc:name "Highmarch Grocers" .
+
+# Ysolde Tarnwick: the same amount every month
+
+ex:payment-111 a kyc:Payment ; kyc:paidBy ex:ysolde ; kyc:paidTo ex:landlord ;
+    kyc:amount 1200 ; kyc:on "2026-01-02"^^xsd:date ; kyc:channel ex:online .
+ex:payment-112 a kyc:Payment ; kyc:paidBy ex:ysolde ; kyc:paidTo ex:landlord ;
+    kyc:amount 1200 ; kyc:on "2026-02-02"^^xsd:date ; kyc:channel ex:online .
+ex:payment-113 a kyc:Payment ; kyc:paidBy ex:ysolde ; kyc:paidTo ex:landlord ;
+    kyc:amount 1200 ; kyc:on "2026-03-02"^^xsd:date ; kyc:channel ex:online .
+ex:landlord kyc:name "Gannet Lane Lettings" .
+
+# Orla Fennimore-Quill: declared income, income received, and a company of her own
+
+ex:orla kyc:declaredIncome
+    [ kyc:from ex:amberley-vineyards ; kyc:amount 250000 ] ,
+    [ kyc:from ex:fennimore-trust ; kyc:amount 150000 ] .
+ex:amberley-vineyards kyc:name "Amberley Vineyards" ; kyc:country ex:kelmoria .
+ex:fennimore-trust kyc:name "Fennimore Family Trust" ; kyc:country ex:kelmoria .
+ex:northlight kyc:name "Northlight Ventures" ; kyc:country ex:estrava .
+ex:payment-201 a kyc:Payment ; kyc:paidBy ex:amberley-vineyards ; kyc:paidTo ex:orla ;
+    kyc:amount 250000 ; kyc:on "2026-01-15"^^xsd:date ; kyc:channel ex:online .
+ex:payment-202 a kyc:Payment ; kyc:paidBy ex:fennimore-trust ; kyc:paidTo ex:orla ;
+    kyc:amount 150000 ; kyc:on "2026-02-15"^^xsd:date ; kyc:channel ex:online .
+ex:payment-203 a kyc:Payment ; kyc:paidBy ex:northlight ; kyc:paidTo ex:orla ;
+    kyc:amount 180000 ; kyc:on "2026-02-20"^^xsd:date ; kyc:channel ex:online .
+ex:payment-204 a kyc:Payment ; kyc:paidBy ex:orla ; kyc:paidTo ex:larkspur ;
+    kyc:amount 90000 ; kyc:on "2026-01-20"^^xsd:date ; kyc:channel ex:online .
+ex:payment-205 a kyc:Payment ; kyc:paidBy ex:orla ; kyc:paidTo ex:larkspur ;
+    kyc:amount 85000 ; kyc:on "2026-02-25"^^xsd:date ; kyc:channel ex:online .
+ex:payment-206 a kyc:Payment ; kyc:paidBy ex:orla ; kyc:paidTo ex:couture ;
+    kyc:amount 20000 ; kyc:on "2026-02-26"^^xsd:date ; kyc:channel ex:branch .
+ex:couture kyc:name "Maison Pellerine" .
+
+# Three companies that pay each other in a circle
+
+ex:payment-301 a kyc:Payment ; kyc:paidBy ex:brindlewick ; kyc:paidTo ex:quillhaven ;
+    kyc:amount 50000 ; kyc:on "2026-03-01"^^xsd:date ; kyc:channel ex:online .
+ex:payment-302 a kyc:Payment ; kyc:paidBy ex:quillhaven ; kyc:paidTo ex:saltglass ;
+    kyc:amount 49500 ; kyc:on "2026-03-03"^^xsd:date ; kyc:channel ex:online .
+ex:payment-303 a kyc:Payment ; kyc:paidBy ex:saltglass ; kyc:paidTo ex:brindlewick ;
+    kyc:amount 49000 ; kyc:on "2026-03-05"^^xsd:date ; kyc:channel ex:online .
+ex:saltglass kyc:name "Saltglass Imports" .
+
+# Alerts
+
+ex:alert-1 a kyc:Alert ; kyc:about ex:brindlewick .
+ex:alert-2 a kyc:Alert ; kyc:about ex:quillhaven .
+ex:alert-3 a kyc:Alert ; kyc:about ex:quillhaven .
+ex:alert-4 a kyc:Alert ; kyc:about ex:larkspur .
+
+# Correspondent payment messages, some with the name left out
+
+ex:account-1 kyc:accountNumber "KM-20-4471" ; kyc:accountOf ex:quillhaven .
+ex:account-2 kyc:accountNumber "ES-88-1032" ; kyc:accountOf ex:brindlewick .
+ex:message-1 a kyc:PaymentMessage ; kyc:messageReference "MSG-7001" ;
+    kyc:orderingAccount "KM-20-4471" .
+ex:message-2 a kyc:PaymentMessage ; kyc:messageReference "MSG-7002" ;
+    kyc:orderingAccount "ES-88-1032" ; kyc:orderingName "Brindlewick Trading" .
+ex:message-3 a kyc:PaymentMessage ; kyc:messageReference "MSG-7003" ;
+    kyc:orderingAccount "VE-13-9000" .
+
+# Trade: what was paid, and what customs saw
+
+ex:trade-1 a kyc:TradeDeal ; kyc:tradeReference "TR-501" ;
+    kyc:exporter ex:brindlewick ; kyc:importer ex:quillhaven ;
+    kyc:invoiceAmount 80000 ; kyc:customsValue 32000 .
+ex:trade-2 a kyc:TradeDeal ; kyc:tradeReference "TR-502" ;
+    kyc:exporter ex:larkspur ; kyc:importer ex:brindlewick ;
+    kyc:invoiceAmount 41000 ; kyc:customsValue 40000 .

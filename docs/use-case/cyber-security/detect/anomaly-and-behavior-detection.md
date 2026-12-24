@@ -2,13 +2,6 @@ Anomaly and behavior detection helps identify threats that don’t match
 known patterns. It is most useful when aligned to business context and
 governed to avoid privacy and fairness issues.
 
-## Outcomes
-
-- Earlier detection of novel attacks and insider-risk signals
-- Reduced time to identify scope and impacted assets
-- Better prioritization of investigations by criticality and risk
-- Stronger governance of behavioral monitoring to protect trust
-
 ## Typical scope
 
 - Behavior baselines aligned to roles and service criticality

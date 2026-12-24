@@ -3,15 +3,6 @@ trust, operational continuity, and regulatory standing. This tree
 organizes the key capabilities in a way that helps business analysts
 and stakeholders discuss scope, ownership, outcomes, and dependencies.
 
-## Outcomes
-
-- Reduced likelihood and impact of cyber incidents
-- Faster detection and response, with clearer accountability
-- Improved audit readiness and evidence quality
-- Better prioritization of security investments based on business
-  criticality
-- Increased resilience and faster recovery for critical services
-
 ## Components
 
 - [Govern](govern/index.md) — operating model, policies, risk,

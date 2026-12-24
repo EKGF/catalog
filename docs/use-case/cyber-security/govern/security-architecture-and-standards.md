@@ -2,13 +2,6 @@ Security architecture and standards help the business scale security
 by making secure-by-default design the easiest path for delivery
 teams.
 
-## Outcomes
-
-- Faster delivery through pre-approved security patterns
-- Reduced architectural risk and fewer late-stage security surprises
-- Consistent controls across services and environments
-- Clear exception handling with compensating controls
-
 ## Typical scope
 
 - Reference architectures (cloud, SaaS integration, OT/ICS where

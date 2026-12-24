@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/contexts/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:contexts a use-case:UseCase ;
@@ -8,4 +10,17 @@ id:contexts a use-case:UseCase ;
     rdfs:label "Contexts"@en ;
     rdfs:comment "Contexts capture environment-specific considerations (cloud, SaaS, OT/ICS) so cybersecurity capabilities can be applied consistently without duplicating content across the tree."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security .
+    use-case:partOf id:cyber-security ;
+    outcome:hasOutcome
+        result:reduced-duplication-by-centralizing-context-specific-considerations ,
+        result:more-consistent-security-decisions-across-environments ,
+        result:faster-onboarding-of-teams-by-clarifying-how-this-works-here .
+
+result:reduced-duplication-by-centralizing-context-specific-considerations a outcome:Outcome ;
+    rdfs:label "Reduced duplication by centralizing context-specific considerations"@en .
+
+result:more-consistent-security-decisions-across-environments a outcome:Outcome ;
+    rdfs:label "More consistent security decisions across environments"@en .
+
+result:faster-onboarding-of-teams-by-clarifying-how-this-works-here a outcome:Outcome ;
+    rdfs:label "Faster onboarding of teams by clarifying “how this works here”"@en .

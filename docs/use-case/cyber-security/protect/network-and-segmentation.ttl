@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/network-and-segmentation/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:network-and-segmentation a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:network-and-segmentation a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:protect ;
     use-case:usedIn id:cloud ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:reduced-lateral-movement-and-blast-radius-during-incidents ,
+        result:clearer-control-of-who-what-can-reach-critical-systems ,
+        result:improved-reliability-through-more-intentional-connectivity ,
+        result:faster-containment-actions .
+
+result:reduced-lateral-movement-and-blast-radius-during-incidents a outcome:Outcome ;
+    rdfs:label "Reduced lateral movement and blast radius during incidents"@en .
+
+result:clearer-control-of-who-what-can-reach-critical-systems a outcome:Outcome ;
+    rdfs:label "Clearer control of who/what can reach critical systems"@en .
+
+result:improved-reliability-through-more-intentional-connectivity a outcome:Outcome ;
+    rdfs:label "Improved reliability through more intentional connectivity"@en .
+
+result:faster-containment-actions a outcome:Outcome ;
+    rdfs:label "Faster containment actions (isolate segments with known impact)"@en .

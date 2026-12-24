@@ -1,0 +1,13 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT ?companyName (COUNT(?payment) AS ?paymentCount) (SUM(?amount) AS ?totalPaid)
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  ?company kyc:ownedBy+ ?customer ;
+    kyc:name ?companyName .
+  ?payment kyc:paidBy ?customer ;
+    kyc:paidTo ?company ;
+    kyc:amount ?amount .
+}
+GROUP BY ?companyName
+ORDER BY DESC(?totalPaid)

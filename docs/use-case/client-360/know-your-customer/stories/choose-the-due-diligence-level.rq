@@ -1,0 +1,17 @@
+# Input: ?customerNumber
+PREFIX kyc: <https://example.org/kyc/terms#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?riskPoints ?dueDiligenceLevel
+WHERE {
+  ?customer kyc:customerNumber ?customerNumber .
+  {
+    SELECT ?customer (SUM(?points) AS ?riskPoints)
+    WHERE { ?customer kyc:riskFactor/kyc:points ?points }
+    GROUP BY ?customer
+  }
+  ?level a kyc:DueDiligenceLevel ;
+    rdfs:label ?dueDiligenceLevel ;
+    kyc:fromPoints ?from ;
+    kyc:belowPoints ?below .
+  FILTER (?riskPoints >= ?from && ?riskPoints < ?below)
+}

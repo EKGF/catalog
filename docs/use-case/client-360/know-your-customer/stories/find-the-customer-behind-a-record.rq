@@ -1,0 +1,18 @@
+PREFIX kyc: <https://example.org/kyc/terms#>
+SELECT DISTINCT ?recordNumber ?recordedName ?customerNumber ?customerName
+WHERE {
+  ?record a kyc:Record ;
+    kyc:recordNumber ?recordNumber ;
+    kyc:recordedName ?recordedName ;
+    kyc:recordedDateOfBirth ?dateOfBirth ;
+    kyc:recordedPhone ?phone .
+  FILTER NOT EXISTS { ?record kyc:describes ?anyone }
+
+  # A record that is linked already, with the same date of birth and phone.
+  ?linked kyc:recordedDateOfBirth ?dateOfBirth ;
+    kyc:recordedPhone ?phone ;
+    kyc:describes ?customer .
+  ?customer kyc:customerNumber ?customerNumber ;
+    kyc:name ?customerName .
+}
+ORDER BY ?recordNumber

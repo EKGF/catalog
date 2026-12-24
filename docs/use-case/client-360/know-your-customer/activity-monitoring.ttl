@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/activity-monitoring/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:activity-monitoring a use-case:UseCase ;
     annotation:slug "activity-monitoring" ;
     rdfs:label "Activity Monitoring"@en ;
     rdfs:comment "Activity monitoring continuously tracks customer transactions and behaviors across all channels to detect suspicious patterns and ensure regulatory compliance. This use case addresses processing high volumes of transactions, reducing false positive alerts through contextual analysis, understanding customer behavior in context rather than isolated transactions, detecting evolving risk patterns, providing cross-channel visibility, and enabling proactive risk management through behavioral baselines and network analysis."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf id:know-your-customer ;
+    outcome:hasOutcome
+        result:enhanced-risk-detection ,
+        result:regulatory-compliance ,
+        result:operational-efficiency ,
+        result:proactive-risk-management ,
+        result:customer-experience ,
+        result:cost-reduction .
+
+result:enhanced-risk-detection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced risk detection"@en ;
+    rdfs:comment "Identify suspicious activity more accurately with reduced false positives"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet ongoing monitoring requirements and demonstrate effective oversight"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Reduce manual review effort through contextual, intelligent alerting"@en .
+
+result:proactive-risk-management a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Proactive risk management"@en ;
+    rdfs:comment "Detect emerging risks before they become compliance violations"@en .
+
+result:customer-experience a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Customer experience"@en ;
+    rdfs:comment "Minimize disruption to legitimate customers while maintaining security"@en .
+
+result:cost-reduction a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Cost reduction"@en ;
+    rdfs:comment "Optimize resource allocation by focusing on genuinely suspicious activity"@en .

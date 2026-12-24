@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/protect/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:protect a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:protect a use-case:UseCase ;
     rdfs:label "Protect (Cybersecurity Controls)"@en ;
     rdfs:comment "Protect covers the preventative measures that reduce the likelihood of compromise and limit the blast radius when something goes wrong, balancing risk reduction with operational practicality."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security .
+    use-case:partOf id:cyber-security ;
+    outcome:hasOutcome
+        result:reduced-probability-of-successful-attacks ,
+        result:smaller-impact-when-incidents-occur ,
+        result:fewer-security-exceptions-and-more-consistent-control-adoption ,
+        result:stronger-resilience-against-common-threats .
+
+result:reduced-probability-of-successful-attacks a outcome:Outcome ;
+    rdfs:label "Reduced probability of successful attacks"@en .
+
+result:smaller-impact-when-incidents-occur a outcome:Outcome ;
+    rdfs:label "Smaller impact when incidents occur (segmentation, least privilege)"@en .
+
+result:fewer-security-exceptions-and-more-consistent-control-adoption a outcome:Outcome ;
+    rdfs:label "Fewer security exceptions and more consistent control adoption"@en .
+
+result:stronger-resilience-against-common-threats a outcome:Outcome ;
+    rdfs:label "Stronger resilience against common threats (e.g., ransomware)"@en .

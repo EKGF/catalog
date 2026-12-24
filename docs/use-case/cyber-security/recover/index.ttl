@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/recover/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:recover a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:recover a use-case:UseCase ;
     rdfs:label "Recover (Cybersecurity Recovery)"@en ;
     rdfs:comment "Recover ensures the organization can restore services and data after a security incident, validate integrity, and improve resilience based on lessons learned."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security .
+    use-case:partOf id:cyber-security ;
+    outcome:hasOutcome
+        result:faster-restoration-of-critical-services-with-validated-integrity ,
+        result:reduced-data-loss-and-improved-confidence-in-recovery-processes ,
+        result:improved-disaster-recovery-and-business-continuity-readiness ,
+        result:measurable-resilience-improvements-after-incidents .
+
+result:faster-restoration-of-critical-services-with-validated-integrity a outcome:Outcome ;
+    rdfs:label "Faster restoration of critical services with validated integrity"@en .
+
+result:reduced-data-loss-and-improved-confidence-in-recovery-processes a outcome:Outcome ;
+    rdfs:label "Reduced data loss and improved confidence in recovery processes"@en .
+
+result:improved-disaster-recovery-and-business-continuity-readiness a outcome:Outcome ;
+    rdfs:label "Improved disaster recovery (DR) and business continuity (BCP) readiness"@en .
+
+result:measurable-resilience-improvements-after-incidents a outcome:Outcome ;
+    rdfs:label "Measurable resilience improvements after incidents"@en .

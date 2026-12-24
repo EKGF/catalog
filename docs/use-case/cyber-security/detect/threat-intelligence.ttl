@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/threat-intelligence/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:threat-intelligence a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:threat-intelligence a use-case:UseCase ;
     rdfs:label "Threat Intelligence"@en ;
     rdfs:comment "Use threat intelligence to anticipate relevant threats, prioritize defenses, and enrich investigations, focusing on what matters to the organization’s industry, footprint, and critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect .
+    use-case:partOf id:detect ;
+    outcome:hasOutcome
+        result:faster-awareness-of-emerging-threats-relevant-to-the-organization ,
+        result:better-prioritization-of-remediation-and-detection-efforts ,
+        result:improved-investigations-through-enrichment-and-context ,
+        result:reduced-wasted-effort-on-low-relevance-intelligence-noise .
+
+result:faster-awareness-of-emerging-threats-relevant-to-the-organization a outcome:Outcome ;
+    rdfs:label "Faster awareness of emerging threats relevant to the organization"@en .
+
+result:better-prioritization-of-remediation-and-detection-efforts a outcome:Outcome ;
+    rdfs:label "Better prioritization of remediation and detection efforts"@en .
+
+result:improved-investigations-through-enrichment-and-context a outcome:Outcome ;
+    rdfs:label "Improved investigations through enrichment and context"@en .
+
+result:reduced-wasted-effort-on-low-relevance-intelligence-noise a outcome:Outcome ;
+    rdfs:label "Reduced wasted effort on low-relevance intelligence noise"@en .

@@ -1,11 +1,54 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/correspondent-based-aml/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:correspondent-based-aml a use-case:UseCase ;
     annotation:slug "correspondent-based-aml" ;
     rdfs:label "Correspondent-based AML"@en ;
     rdfs:comment "Correspondent-based AML monitors correspondent banking relationships where banks provide services to foreign counterparties, addressing limited visibility into ultimate customers, fragmented transaction data, and difficulty performing KYC on foreign parties. This use case enables holistic views of correspondent networks, reconstructs transaction links, analyzes cash flows and ownership structures, heals incomplete transaction data, and reduces false positives while identifying genuine money laundering risks in correspondent relationships."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:anti-money-laundering .
+    use-case:partOf id:anti-money-laundering ;
+    outcome:hasOutcome
+        result:enhanced-risk-detection ,
+        result:reduced-false-positives ,
+        result:regulatory-compliance ,
+        result:operational-efficiency ,
+        result:network-insights ,
+        result:data-quality-improvement .
+
+result:enhanced-risk-detection a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Enhanced risk detection"@en ;
+    rdfs:comment "Identify genuine money laundering risks in correspondent banking relationships"@en .
+
+result:reduced-false-positives a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Reduced false positives"@en ;
+    rdfs:comment "Better context reduces false flags and inaccurate mappings"@en .
+
+result:regulatory-compliance a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Regulatory compliance"@en ;
+    rdfs:comment "Meet enhanced due diligence requirements for correspondent banking"@en .
+
+result:operational-efficiency a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Operational efficiency"@en ;
+    rdfs:comment "Focus resources on genuine risks rather than false positives"@en .
+
+result:network-insights a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Network insights"@en ;
+    rdfs:comment "Understand the full network of correspondent relationships and transactions"@en .
+
+result:data-quality-improvement a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Data quality improvement"@en ;
+    rdfs:comment "Heal and complete transaction data for better analysis"@en .

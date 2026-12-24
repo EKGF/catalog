@@ -1,0 +1,45 @@
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data: <https://ekgf.org/catalog/id/dataset/> .
+@prefix element: <https://ekgf.org/catalog/id/concept/> .
+@prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
+@prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
+@prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix story: <https://ekgf.org/ontology/story#> .
+@prefix who: <https://ekgf.org/catalog/id/persona/> .
+
+<https://ekgf.org/catalog/id/story/find-the-customer-behind-a-record> a story:Story ;
+    annotation:slug "find-the-customer-behind-a-record" ;
+    rdfs:label "Find the customer behind a record"@en ;
+    rdfs:comment "As a KYC analyst, I want to know which customer an unlinked record probably belongs to, so that one person is not treated as two."@en ;
+    lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
+    lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
+    story:hasStereoType story:StoryStereoTypeQuery ;
+    story:partOfUseCase id:know-your-customer ;
+    story:playedBy who:kyc-analyst ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/know-your-customer/risk-mitigation> ;
+    story:hasOutputConcept
+        [ a story:StoryOutput ; concept:hasConcept element:record-number ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:recorded-name ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
+        [ a story:StoryOutput ; concept:hasConcept element:customer-name ] ;
+    story:implementedBy <https://ekgf.org/catalog/id/story/find-the-customer-behind-a-record/sparql> ;
+    sbe:hasScenario
+        [ a sbe:Scenario ;
+            rdfs:label "Date of birth and phone number agree; a record with another phone number is left out"@en ;
+            sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
+            sbe:when [ a sbe:StoryRequest ] ;
+            sbe:then
+                [ a sbe:State ;
+                    sbe:conceptValue [ concept:hasConcept element:record-number ; sbe:value "M-901" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:recorded-name ; sbe:value "Toby Marrowdale" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ;
+                    sbe:conceptValue [ concept:hasConcept element:customer-name ; sbe:value "Tobias Marrowdale" ] ] ] .
+
+<https://ekgf.org/catalog/id/story/find-the-customer-behind-a-record/sparql> a sparql:SELECT ;
+    rdfs:label "Find the customer behind a record, in SPARQL"@en ;
+    sparql:flavor sparql:SPARQL11 ;
+    sparql:fileName "find-the-customer-behind-a-record.rq" .

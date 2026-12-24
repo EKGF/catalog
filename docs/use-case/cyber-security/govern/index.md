@@ -1,14 +1,6 @@
 Governance turns “security” into a managed business capability by
 defining decision rights, policies, risk appetite, and measurement.
 
-## Outcomes
-
-- Clear accountability for security decisions and exceptions
-- Consistent policies and standards across teams and suppliers
-- Risk-based prioritization of security investments
-- Improved compliance posture and audit readiness
-- Transparent reporting to executives and regulators
-
 ## What this includes
 
 - Security strategy, policies, and standards

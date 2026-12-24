@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/saas/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:saas a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:saas a use-case:UseCase ;
     rdfs:label "SaaS Security Context"@en ;
     rdfs:comment "Apply cybersecurity capabilities to SaaS by managing third-party risk, identity and access, configuration hygiene, and data exposure across externally operated services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:contexts .
+    use-case:partOf id:contexts ;
+    outcome:hasOutcome
+        result:reduced-risk-from-misconfiguration-and-over-privileged-access ,
+        result:better-visibility-into-data-exposure-and-sharing ,
+        result:clear-accountability-for-vendor-security-requirements-and-changes ,
+        result:faster-response-when-saas-incidents-occur .
+
+result:reduced-risk-from-misconfiguration-and-over-privileged-access a outcome:Outcome ;
+    rdfs:label "Reduced risk from misconfiguration and over-privileged access"@en .
+
+result:better-visibility-into-data-exposure-and-sharing a outcome:Outcome ;
+    rdfs:label "Better visibility into data exposure and sharing"@en .
+
+result:clear-accountability-for-vendor-security-requirements-and-changes a outcome:Outcome ;
+    rdfs:label "Clear accountability for vendor security requirements and changes"@en .
+
+result:faster-response-when-saas-incidents-occur a outcome:Outcome ;
+    rdfs:label "Faster response when SaaS incidents occur (provider coordination)"@en .

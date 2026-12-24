@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/detection-engineering/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:detection-engineering a use-case:UseCase ;
@@ -8,4 +10,21 @@ id:detection-engineering a use-case:UseCase ;
     rdfs:label "Detection Engineering"@en ;
     rdfs:comment "Build and maintain detection content as a managed lifecycle so monitoring stays effective as threats, systems, and business priorities evolve."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect .
+    use-case:partOf id:detect ;
+    outcome:hasOutcome
+        result:higher-quality-alerts-with-fewer-false-positives ,
+        result:faster-adaptation-to-new-threats-and-business-changes ,
+        result:clearer-coverage-mapping-from-scenarios-to-detections ,
+        result:measurable-improvement-in-detection-performance-over-time .
+
+result:higher-quality-alerts-with-fewer-false-positives a outcome:Outcome ;
+    rdfs:label "Higher-quality alerts with fewer false positives"@en .
+
+result:faster-adaptation-to-new-threats-and-business-changes a outcome:Outcome ;
+    rdfs:label "Faster adaptation to new threats and business changes"@en .
+
+result:clearer-coverage-mapping-from-scenarios-to-detections a outcome:Outcome ;
+    rdfs:label "Clearer coverage mapping from scenarios to detections"@en .
+
+result:measurable-improvement-in-detection-performance-over-time a outcome:Outcome ;
+    rdfs:label "Measurable improvement in detection performance over time"@en .

@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/data-flow-and-lineage-mapping/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:data-flow-and-lineage-mapping a use-case:UseCase ;
@@ -10,4 +12,21 @@ id:data-flow-and-lineage-mapping a use-case:UseCase ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
     use-case:partOf id:digital-twin ;
     use-case:usedIn id:compliance-and-audit ,
-        id:data-protection .
+        id:data-protection ;
+    outcome:hasOutcome
+        result:faster-breach-and-incident-impact-assessment ,
+        result:stronger-compliance-reporting-and-defensibility ,
+        result:better-prioritization-of-protective-controls-for-sensitive-flows ,
+        result:reduced-operational-overhead-in-answering-where-is-this-data-used-questions .
+
+result:faster-breach-and-incident-impact-assessment a outcome:Outcome ;
+    rdfs:label "Faster breach and incident impact assessment (what data was exposed)"@en .
+
+result:stronger-compliance-reporting-and-defensibility a outcome:Outcome ;
+    rdfs:label "Stronger compliance reporting and defensibility (scope and lineage)"@en .
+
+result:better-prioritization-of-protective-controls-for-sensitive-flows a outcome:Outcome ;
+    rdfs:label "Better prioritization of protective controls for sensitive flows"@en .
+
+result:reduced-operational-overhead-in-answering-where-is-this-data-used-questions a outcome:Outcome ;
+    rdfs:label "Reduced operational overhead in answering “where is this data used?” questions"@en .

@@ -44,21 +44,6 @@ capabilities:
 - **Compliance documentation** — Maintain complete audit trail of PEP
   screening and risk decisions
 
-## Business Value
-
-- **Regulatory compliance** — Meet AML/KYC requirements for PEP
-  screening and enhanced due diligence
-- **Risk mitigation** — Avoid corruption, bribery, and money
-  laundering risks associated with PEPs
-- **Reputational protection** — Prevent association with sanctioned or
-  compromised political figures
-- **Efficiency gains** — Reduce false positives and manual review
-  effort through contextual analysis
-- **Proactive monitoring** — Identify emerging PEP risks before they
-  become compliance violations
-- **Audit trail** — Maintain complete record of PEP screening and
-  decisions for regulatory review
-
 ## Related Topics
 
 See also

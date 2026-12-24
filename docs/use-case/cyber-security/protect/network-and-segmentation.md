@@ -2,13 +2,6 @@ Segmentation is a business resilience control: it reduces blast radius
 by making it harder for attackers (or mistakes) to move from one area
 of the environment to another.
 
-## Outcomes
-
-- Reduced lateral movement and blast radius during incidents
-- Clearer control of who/what can reach critical systems
-- Improved reliability through more intentional connectivity
-- Faster containment actions (isolate segments with known impact)
-
 ## Typical scope
 
 - Segmentation strategy based on critical services and data

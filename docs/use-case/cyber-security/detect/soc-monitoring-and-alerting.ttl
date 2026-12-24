@@ -1,6 +1,8 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix result: <https://ekgf.org/catalog/id/outcome/soc-monitoring-and-alerting/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
 id:soc-monitoring-and-alerting a use-case:UseCase ;
@@ -11,4 +13,21 @@ id:soc-monitoring-and-alerting a use-case:UseCase ;
     use-case:partOf id:detect ;
     use-case:usedIn id:cloud ,
         id:saas ,
-        id:ot-ics .
+        id:ot-ics ;
+    outcome:hasOutcome
+        result:lower-mean-time-to-detect-for-critical-threats ,
+        result:reduced-alert-noise-and-improved-analyst-productivity ,
+        result:consistent-triage-and-escalation-aligned-to-business-impact ,
+        result:better-reporting-on-detection-coverage-and-operational-performance .
+
+result:lower-mean-time-to-detect-for-critical-threats a outcome:Outcome ;
+    rdfs:label "Lower mean-time-to-detect (MTTD) for critical threats"@en .
+
+result:reduced-alert-noise-and-improved-analyst-productivity a outcome:Outcome ;
+    rdfs:label "Reduced alert noise and improved analyst productivity"@en .
+
+result:consistent-triage-and-escalation-aligned-to-business-impact a outcome:Outcome ;
+    rdfs:label "Consistent triage and escalation aligned to business impact"@en .
+
+result:better-reporting-on-detection-coverage-and-operational-performance a outcome:Outcome ;
+    rdfs:label "Better reporting on detection coverage and operational performance"@en .
