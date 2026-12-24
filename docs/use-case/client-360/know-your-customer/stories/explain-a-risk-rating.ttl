@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/explain-a-risk-rating> a story:Story ;
     annotation:slug "explain-a-risk-rating" ;
     rdfs:label "Explain a risk rating"@en ;
-    rdfs:comment "As a compliance officer, I want to see which factors make up the risk rating of a customer, so that I can explain the rating."@en ;
+    rdfs:comment "Each risk factor of the customer has points, and together they make the rating."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

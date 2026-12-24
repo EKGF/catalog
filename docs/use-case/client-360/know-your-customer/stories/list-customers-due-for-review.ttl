@@ -14,8 +14,8 @@
 
 <https://ekgf.org/catalog/id/story/list-customers-due-for-review> a story:Story ;
     annotation:slug "list-customers-due-for-review" ;
-    rdfs:label "List customers due for review"@en ;
-    rdfs:comment "As a compliance officer, I want a list of the customers whose review is due, with their country, so that I can report on it and nobody is forgotten."@en ;
+    rdfs:label "List the customers due for review"@en ;
+    rdfs:comment "Reviews that are overdue on the given date are included."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
@@ -49,6 +49,6 @@
                     sbe:conceptValue [ concept:hasConcept element:review-due-date ; sbe:value "2026-05-31"^^xsd:date ] ] ] .
 
 <https://ekgf.org/catalog/id/story/list-customers-due-for-review/sparql> a sparql:SELECT ;
-    rdfs:label "List customers due for review, in SPARQL"@en ;
+    rdfs:label "List the customers due for review, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "list-customers-due-for-review.rq" .

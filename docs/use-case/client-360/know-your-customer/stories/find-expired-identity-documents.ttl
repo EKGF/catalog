@@ -15,7 +15,6 @@
 <https://ekgf.org/catalog/id/story/find-expired-identity-documents> a story:Story ;
     annotation:slug "find-expired-identity-documents" ;
     rdfs:label "Find expired identity documents"@en ;
-    rdfs:comment "As a KYC analyst, I want to know which customers have an identity document that has expired, so that I can ask them for a new one."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

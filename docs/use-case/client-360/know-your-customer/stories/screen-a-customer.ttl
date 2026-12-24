@@ -13,8 +13,8 @@
 
 <https://ekgf.org/catalog/id/story/screen-a-customer> a story:Story ;
     annotation:slug "screen-a-customer" ;
-    rdfs:label "Screen a customer against the lists"@en ;
-    rdfs:comment "As a KYC analyst, I want to see where a customer appears on a sanctions list and whether the date of birth agrees, so that I can tell a real match from a namesake."@en ;
+    rdfs:label "Screen a customer against the sanctions lists"@en ;
+    rdfs:comment "A listing with the same name counts. Whether the date of birth agrees too tells a real match from a namesake."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
@@ -51,6 +51,6 @@
                     sbe:conceptValue [ concept:hasConcept element:match-basis ; sbe:value "Name only, another date of birth" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/screen-a-customer/sparql> a sparql:SELECT ;
-    rdfs:label "Screen a customer against the lists, in SPARQL"@en ;
+    rdfs:label "Screen a customer against the sanctions lists, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "screen-a-customer.rq" .

@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/compare-income-with-what-was-declared> a story:Story ;
     annotation:slug "compare-income-with-what-was-declared" ;
     rdfs:label "Compare income with what was declared"@en ;
-    rdfs:comment "As a KYC analyst, I want to compare the income a customer receives from each source with what the customer declared, so that I look at where the money comes from and not only at how much there is."@en ;
+    rdfs:comment "Each source of income is compared with what the customer declared for it. A source that was not declared counts as zero."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

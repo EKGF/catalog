@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-the-customer-behind-a-record> a story:Story ;
     annotation:slug "find-the-customer-behind-a-record" ;
     rdfs:label "Find the customer behind a record"@en ;
-    rdfs:comment "As a KYC analyst, I want to know which customer an unlinked record probably belongs to, so that one person is not treated as two."@en ;
+    rdfs:comment "It looks at records that are not linked to a customer yet. A match has the same date of birth and phone number as a record that is."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

@@ -15,13 +15,13 @@
 <https://ekgf.org/catalog/id/story/find-connections-to-public-officials> a story:Story ;
     annotation:slug "find-connections-to-public-officials" ;
     rdfs:label "Find connections to public officials"@en ;
-    rdfs:comment "As a KYC analyst, I want to see which public officials a customer is connected to through family or business, and whether they are still in office, so that I can weigh the risk."@en ;
+    rdfs:comment "A connection can be through family or business, and through other people. Officials who have left office are included, and marked as former."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:peps ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/peps/proactive-monitoring> ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/peps/risk-mitigation> ;
     story:hasInputConcept
         [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ,
         [ a story:StoryInput ; concept:hasConcept element:as-of-date ; story:isMandatory true ] ;

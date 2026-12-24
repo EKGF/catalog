@@ -13,8 +13,8 @@
 
 <https://ekgf.org/catalog/id/story/complete-payment-messages> a story:Story ;
     annotation:slug "complete-payment-messages" ;
-    rdfs:label "Complete payment messages"@en ;
-    rdfs:comment "As an AML investigator, I want a payment message without the name of the ordering party to be completed from the accounts we know, so that I can see who is behind the payment."@en ;
+    rdfs:label "Complete the payment messages without a payer name"@en ;
+    rdfs:comment "The name comes from the account in the message, when the bank knows who holds that account."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
@@ -38,6 +38,6 @@
                     sbe:conceptValue [ concept:hasConcept element:account-holder ; sbe:value "Quillhaven Marine" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/complete-payment-messages/sparql> a sparql:SELECT ;
-    rdfs:label "Complete payment messages, in SPARQL"@en ;
+    rdfs:label "Complete the payment messages without a payer name, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "complete-payment-messages.rq" .

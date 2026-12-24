@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies> a story:Story ;
     annotation:slug "find-money-that-goes-to-own-companies" ;
     rdfs:label "Find money that goes to own companies"@en ;
-    rdfs:comment "As a KYC analyst, I want to see how much a customer pays to companies the customer owns, so that a steady flow of money into an investment stands out from ordinary spending."@en ;
+    rdfs:comment "Companies that the customer owns through other companies count too."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

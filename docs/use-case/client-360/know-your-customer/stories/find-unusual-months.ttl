@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-unusual-months> a story:Story ;
     annotation:slug "find-unusual-months" ;
     rdfs:label "Find customers with an unusual month"@en ;
-    rdfs:comment "As a KYC analyst, I want to know which customers paid far more in a month than they usually do, so that I look at a change in behavior and not at every large payment."@en ;
+    rdfs:comment "A month is unusual when the customer paid more than a given number of times the average of the earlier months."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

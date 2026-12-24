@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle> a story:Story ;
     annotation:slug "find-money-that-goes-round-in-a-circle" ;
     rdfs:label "Find money that goes round in a circle"@en ;
-    rdfs:comment "As an AML investigator, I want to find three parties that pay each other in a circle, so that I see a pattern that no single payment shows."@en ;
+    rdfs:comment "A circle is three parties that pay each other in turn."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

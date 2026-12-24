@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-customers-with-a-listed-owner> a story:Story ;
     annotation:slug "find-customers-with-a-listed-owner" ;
     rdfs:label "Find customers with a listed owner"@en ;
-    rdfs:comment "As a KYC analyst, I want to know which customers are owned by someone on a sanctions list, however many companies are in between, so that an indirect connection does not go unseen."@en ;
+    rdfs:comment "The owner counts however many companies are in between."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

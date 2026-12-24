@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step> a story:Story ;
     annotation:slug "find-the-next-onboarding-step" ;
     rdfs:label "Find the next onboarding step"@en ;
-    rdfs:comment "As a relationship manager, I want to know which step a new customer has to take next, so that onboarding does not come to a halt unnoticed."@en ;
+    rdfs:comment "The next step is the first one that is not completed."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

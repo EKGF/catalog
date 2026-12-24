@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods> a story:Story ;
     annotation:slug "compare-the-invoice-with-the-goods" ;
     rdfs:label "Compare the invoice with the goods"@en ;
-    rdfs:comment "As an AML investigator, I want to find trade deals whose invoice is far above the value declared to customs, so that I can ask what the rest of the money was for."@en ;
+    rdfs:comment "The goods are worth what was declared to customs. A deal stands out when its invoice is more than a given number of times that value."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

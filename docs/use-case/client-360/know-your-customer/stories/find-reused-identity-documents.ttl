@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-reused-identity-documents> a story:Story ;
     annotation:slug "find-reused-identity-documents" ;
     rdfs:label "Find reused identity documents"@en ;
-    rdfs:comment "As a KYC analyst, I want to know when more than one customer has presented the same identity document, so that I can look into possible identity fraud."@en ;
+    rdfs:comment "A document is reused when more than one customer has presented it."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

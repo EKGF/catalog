@@ -13,14 +13,14 @@
 
 <https://ekgf.org/catalog/id/story/see-activity-across-channels> a story:Story ;
     annotation:slug "see-activity-across-channels" ;
-    rdfs:label "See activity across channels"@en ;
-    rdfs:comment "As a KYC analyst, I want to see how much a customer paid through each channel, so that activity in one channel is not judged apart from the others."@en ;
+    rdfs:label "See the activity of a customer across channels"@en ;
+    rdfs:comment "Activity is what the customer paid, added up for each channel."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:activity-monitoring ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/operational-efficiency> ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
     story:hasInputConcept
         [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
     story:hasOutputConcept
@@ -53,6 +53,6 @@
                     sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 400 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/see-activity-across-channels/sparql> a sparql:SELECT ;
-    rdfs:label "See activity across channels, in SPARQL"@en ;
+    rdfs:label "See the activity of a customer across channels, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "see-activity-across-channels.rq" .

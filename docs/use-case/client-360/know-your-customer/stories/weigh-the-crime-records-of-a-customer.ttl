@@ -15,7 +15,7 @@
 <https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer> a story:Story ;
     annotation:slug "weigh-the-crime-records-of-a-customer" ;
     rdfs:label "Weigh the crime records of a customer"@en ;
-    rdfs:comment "As a KYC analyst, I want to see the convictions of a customer that have not been expunged, financial crime first and the latest first, so that I can judge what they mean for the bank."@en ;
+    rdfs:comment "Convictions that have been expunged are left out. Financial crime comes first."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

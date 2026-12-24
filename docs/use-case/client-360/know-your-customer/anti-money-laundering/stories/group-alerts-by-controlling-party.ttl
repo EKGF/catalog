@@ -13,8 +13,8 @@
 
 <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party> a story:Story ;
     annotation:slug "group-alerts-by-controlling-party" ;
-    rdfs:label "Group alerts by controlling party"@en ;
-    rdfs:comment "As an AML investigator, I want alerts about companies with the same controlling party brought together, so that I investigate one network and not a pile of separate alerts."@en ;
+    rdfs:label "Group the alerts by controlling party"@en ;
+    rdfs:comment "The controlling party is the owner at the top. Only parties with more than one alert are listed."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
@@ -36,6 +36,6 @@
                     sbe:conceptValue [ concept:hasConcept element:alert-count ; sbe:value 3 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> a sparql:SELECT ;
-    rdfs:label "Group alerts by controlling party, in SPARQL"@en ;
+    rdfs:label "Group the alerts by controlling party, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "group-alerts-by-controlling-party.rq" .

@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-trade-between-related-parties> a story:Story ;
     annotation:slug "find-trade-between-related-parties" ;
     rdfs:label "Find trade between related parties"@en ;
-    rdfs:comment "As an AML investigator, I want to know which exporters and importers have the same owner, so that I look twice at a price they agreed between themselves."@en ;
+    rdfs:comment "Two parties are related when the same owner is at the top of both."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

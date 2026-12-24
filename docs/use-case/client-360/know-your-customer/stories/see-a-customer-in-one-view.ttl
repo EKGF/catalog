@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/see-a-customer-in-one-view> a story:Story ;
     annotation:slug "see-a-customer-in-one-view" ;
     rdfs:label "See a customer in one view"@en ;
-    rdfs:comment "As a KYC analyst, I want to see every record the bank has of a customer, whichever system holds it, so that I do not have to search each system."@en ;
+    rdfs:comment "The view has every record of the customer, whichever system holds it."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

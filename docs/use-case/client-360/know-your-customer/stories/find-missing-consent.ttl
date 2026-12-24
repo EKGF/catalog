@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-missing-consent> a story:Story ;
     annotation:slug "find-missing-consent" ;
     rdfs:label "Find missing consent"@en ;
-    rdfs:comment "As a privacy officer, I want to know where data is used for a purpose that relies on consent while no consent is recorded, so that I can ask for it or stop."@en ;
+    rdfs:comment "Only data that is used for a purpose that relies on consent counts."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

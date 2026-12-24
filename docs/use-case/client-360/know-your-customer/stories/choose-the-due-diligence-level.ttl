@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level> a story:Story ;
     annotation:slug "choose-the-due-diligence-level" ;
     rdfs:label "Choose the due diligence level"@en ;
-    rdfs:comment "As a KYC analyst, I want the risk factors of a customer to lead to a due diligence level, so that our time goes to the customers who need it."@en ;
+    rdfs:comment "The risk points of the customer, added up, decide the level."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

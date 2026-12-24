@@ -62,8 +62,20 @@ the example of a use case that is described in full:
   it is invented. Never use the name of a real person or company, or
   one from a real sanctions list.
 
-Every query runs on the sample data of its scenarios, and has to
-return exactly the rows they state:
+A story reads as one sentence: "As a KYC analyst, I want to see a
+customer in one view, so that I can achieve operational efficiency."
+The site makes it from the persona, the label and the outcome of the
+story, so do not write it yourself:
+
+- The label starts with a verb and reads well after "I want to".
+- The outcome is one of the use case of the story, or of a use case
+  above that one in the tree.
+- `rdfs:comment` is optional. It says in one or two sentences what the
+  sentence does not, such as which records count.
+
+The check reports a story without a persona, a label or such an
+outcome. It also runs every query on the sample data of its scenarios,
+and the query has to return exactly the rows they state:
 
 ```sh
 pip install -r scripts/requirements.txt

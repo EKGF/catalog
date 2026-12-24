@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-customers-who-share-an-address> a story:Story ;
     annotation:slug "find-customers-who-share-an-address" ;
     rdfs:label "Find customers who share an address"@en ;
-    rdfs:comment "As an AML investigator, I want to know which other customers have the same address as a customer, so that I find connections nobody told us about."@en ;
+    rdfs:comment "It starts from one customer and finds the others at the same address."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;

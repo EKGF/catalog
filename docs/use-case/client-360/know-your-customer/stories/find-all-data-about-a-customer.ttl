@@ -14,7 +14,7 @@
 <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer> a story:Story ;
     annotation:slug "find-all-data-about-a-customer" ;
     rdfs:label "Find all data about a customer"@en ;
-    rdfs:comment "As a privacy officer, I want to know which systems hold data about a customer and of what kind, so that I can answer a request for access or erasure completely."@en ;
+    rdfs:comment "This is what a request for access or erasure needs: each system, and the kinds of data it holds."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
