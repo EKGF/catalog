@@ -11,7 +11,4 @@ check-stories:
 	$(PYTHON) scripts/check_stories.py
 
 docs-build:
-	$(GRAPHARCH) publication build-site --strict \
-		--source . --definitions .grapharch/project.ttl \
-		--project urn:catalog --target urn:catalog:site \
-		--output-root "$(OUTPUT_ROOT)"
+	$(GRAPHARCH) build --strict --output "$(OUTPUT_ROOT)"
