@@ -70,12 +70,31 @@ class Catalog:
         for persona in personas:
             if self.facts.value(persona, RDFS.label) is None:
                 yield f"its persona {persona} has no label"
-        outcomes = list(self.facts.objects(story, STORY.contributesTo))
+        outcomes = set(self.facts.objects(story, STORY.contributesTo))
+        for contribution in self.facts.objects(story, STORY.outcomeContribution):
+            targets = list(self.facts.objects(contribution, OUTCOME.targetOutcome))
+            if len(targets) != 1:
+                yield f"a contribution names {len(targets)} outcomes instead of one"
+            outcomes.update(targets)
+            yield from self.unclear(contribution)
         if not outcomes:
             yield "it names no outcome"
-        for outcome in outcomes:
+        for outcome in sorted(outcomes):
             if outcome not in self.outcomes(story):
                 yield f"neither its use case nor one above it has the outcome {outcome}"
+
+    def unclear(self, contribution):
+        """What is wrong with the words that follow "so that"."""
+        phrases = list(self.facts.objects(contribution, OUTCOME.soThat))
+        languages = [phrase.language for phrase in phrases]
+        if len(set(languages)) < len(languages):
+            yield "a contribution has several phrases in one language"
+        for phrase in phrases:
+            words = " ".join(phrase.split())
+            if not words:
+                yield "a contribution has an empty phrase"
+            elif words.lower().startswith("so that") or words.endswith("."):
+                yield f'"{words}" has a "so that" or a full stop, which the page adds'
 
     def values(self, state):
         """The values a request or a result states, by query variable."""

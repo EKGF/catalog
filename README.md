@@ -63,13 +63,19 @@ the example of a use case that is described in full:
   one from a real sanctions list.
 
 A story reads as one sentence: "As a KYC analyst, I want to see a
-customer in one view, so that I can achieve operational efficiency."
-The site makes it from the persona, the label and the outcome of the
-story, so do not write it yourself:
+customer in one view, so that we spend less time on manual reviews
+(Operational efficiency)." The site makes it from the persona, the
+label and the outcome of the story, so do not write it yourself:
 
 - The label starts with a verb and reads well after "I want to".
 - The outcome is one of the use case of the story, or of a use case
   above that one in the tree.
+- `story:outcomeContribution` names the outcome and gives the words
+  after "so that" in `outcome:soThat`: what this one story brings
+  about, as a part of the outcome. Leave out "so that" and the full
+  stop, write what is true for every reader ("we", "customers"), and
+  do not repeat the label. `story:contributesTo` names an outcome
+  without such words.
 - `rdfs:comment` is optional. It says in one or two sentences what the
   sentence does not, such as which records count.
 

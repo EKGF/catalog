@@ -8,6 +8,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
 @prefix who: <https://ekgf.org/catalog/id/persona/> .
 
@@ -20,7 +21,10 @@
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:activity-monitoring ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
+    story:outcomeContribution
+        [ a outcome:OutcomeContribution ;
+            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
+            outcome:soThat "suspicious behavior does not go unnoticed because it is spread over several channels"@en ] ;
     story:input
         [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
     story:output

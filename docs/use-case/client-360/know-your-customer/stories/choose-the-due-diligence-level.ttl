@@ -8,6 +8,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sbe: <https://ekgf.org/ontology/specification-by-example#> .
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
 @prefix who: <https://ekgf.org/catalog/id/persona/> .
 
@@ -20,7 +21,10 @@
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:customer-risk-management ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/customer-risk-management/resource-optimization> ;
+    story:outcomeContribution
+        [ a outcome:OutcomeContribution ;
+            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/customer-risk-management/resource-optimization> ;
+            outcome:soThat "we spend our time on the customers who need it most"@en ] ;
     story:input
         [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
     story:output
