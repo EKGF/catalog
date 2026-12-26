@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -14,38 +14,38 @@
 <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level> a story:Story ;
     annotation:slug "choose-the-due-diligence-level" ;
     rdfs:label "Choose the due diligence level"@en ;
-    rdfs:comment "As a KYC analyst, I want the risk factors of a customer to lead to a due diligence level, so that our time goes to the customers who need it."@en ;
+    rdfs:comment "The risk points of the customer, added up, decide the level."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:customer-risk-management ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/customer-risk-management/resource-optimization> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:risk-points ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:due-diligence-level ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:risk-points ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:due-diligence-level ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "A few points keep the due diligence standard"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-points ; sbe:value 10 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:due-diligence-level ; sbe:value "Standard" ] ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 10 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:due-diligence-level ; sbe:value "Standard" ] ] ] ,
         [ a sbe:Scenario ;
             rdfs:label "Many points call for enhanced due diligence"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:risk-points ; sbe:value 85 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:due-diligence-level ; sbe:value "Enhanced" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 85 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:due-diligence-level ; sbe:value "Enhanced" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level/sparql> a sparql:SELECT ;
     rdfs:label "Choose the due diligence level, in SPARQL"@en ;

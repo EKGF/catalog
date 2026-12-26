@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -13,46 +13,46 @@
 
 <https://ekgf.org/catalog/id/story/see-activity-across-channels> a story:Story ;
     annotation:slug "see-activity-across-channels" ;
-    rdfs:label "See activity across channels"@en ;
-    rdfs:comment "As a KYC analyst, I want to see how much a customer paid through each channel, so that activity in one channel is not judged apart from the others."@en ;
+    rdfs:label "See the activity of a customer across channels"@en ;
+    rdfs:comment "Activity is what the customer paid, added up for each channel."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:activity-monitoring ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/operational-efficiency> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:channel ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:payment-count ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:total-paid ] ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:channel ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:payment-count ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:total-paid ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/see-activity-across-channels/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "One customer uses four channels"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:channel ; sbe:value "ATM" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 2 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 1800 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "ATM" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 2 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 1800 ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:channel ; sbe:value "Branch" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 1 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 700 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Branch" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 700 ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:channel ; sbe:value "Mobile" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 1 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 600 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Mobile" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 600 ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:channel ; sbe:value "Online" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:payment-count ; sbe:value 1 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:total-paid ; sbe:value 400 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Online" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 400 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/see-activity-across-channels/sparql> a sparql:SELECT ;
-    rdfs:label "See activity across channels, in SPARQL"@en ;
+    rdfs:label "See the activity of a customer across channels, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "see-activity-across-channels.rq" .

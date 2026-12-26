@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -14,17 +14,17 @@
 <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle> a story:Story ;
     annotation:slug "find-money-that-goes-round-in-a-circle" ;
     rdfs:label "Find money that goes round in a circle"@en ;
-    rdfs:comment "As an AML investigator, I want to find three parties that pay each other in a circle, so that I see a pattern that no single payment shows."@en ;
+    rdfs:comment "A circle is three parties that pay each other in turn."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:network-based-aml ;
     story:playedBy who:aml-investigator ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/network-based-aml/enhanced-detection> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:first-party ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:second-party ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:third-party ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:first-party ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:second-party ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:third-party ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -33,9 +33,9 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:first-party ; sbe:value "Brindlewick Trading" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:second-party ; sbe:value "Quillhaven Marine" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:third-party ; sbe:value "Saltglass Imports" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:first-party ; sbe:value "Brindlewick Trading" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:second-party ; sbe:value "Quillhaven Marine" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:third-party ; sbe:value "Saltglass Imports" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle/sparql> a sparql:SELECT ;
     rdfs:label "Find money that goes round in a circle, in SPARQL"@en ;

@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -15,44 +15,44 @@
 <https://ekgf.org/catalog/id/story/find-connections-to-public-officials> a story:Story ;
     annotation:slug "find-connections-to-public-officials" ;
     rdfs:label "Find connections to public officials"@en ;
-    rdfs:comment "As a KYC analyst, I want to see which public officials a customer is connected to through family or business, and whether they are still in office, so that I can weigh the risk."@en ;
+    rdfs:comment "A connection can be through family or business, and through other people. Officials who have left office are included, and marked as former."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:peps ;
     story:playedBy who:kyc-analyst ;
-    story:contributesTo <https://ekgf.org/catalog/id/outcome/peps/proactive-monitoring> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ,
-        [ a story:StoryInput ; concept:hasConcept element:as-of-date ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:public-official ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:public-office ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:office-status ] ;
+    story:contributesTo <https://ekgf.org/catalog/id/outcome/peps/risk-mitigation> ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ,
+        [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:public-official ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:public-office ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:office-status ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-connections-to-public-officials/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "The business partner of a sister is a minister"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1004" ] ;
-                sbe:conceptValue [ concept:hasConcept element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1004" ] ;
+                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:public-official ; sbe:value "Barnaby Gildersleet" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:public-office ; sbe:value "Minister of Harbours, Kelmoria" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:office-status ; sbe:value "Current" ] ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:public-official ; sbe:value "Barnaby Gildersleet" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:public-office ; sbe:value "Minister of Harbours, Kelmoria" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:office-status ; sbe:value "Current" ] ] ] ,
         [ a sbe:Scenario ;
             rdfs:label "A year later the minister has left office"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1004" ] ;
-                sbe:conceptValue [ concept:hasConcept element:as-of-date ; sbe:value "2027-03-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1004" ] ;
+                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2027-03-31"^^xsd:date ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:public-official ; sbe:value "Barnaby Gildersleet" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:public-office ; sbe:value "Minister of Harbours, Kelmoria" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:office-status ; sbe:value "Former" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:public-official ; sbe:value "Barnaby Gildersleet" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:public-office ; sbe:value "Minister of Harbours, Kelmoria" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:office-status ; sbe:value "Former" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-connections-to-public-officials/sparql> a sparql:SELECT ;
     rdfs:label "Find connections to public officials, in SPARQL"@en ;

@@ -1,4 +1,7 @@
-"""Run the query of every story on the data of its scenarios.
+"""Check who and what every story is for, and run its query.
+
+A story has a label, a persona, and an outcome of its use case or of a
+use case above that one: its sentence follows from these.
 
 A scenario passes when the query returns exactly the rows it states: no
 row is missing, and none is extra. The order of the rows is not checked.
@@ -11,10 +14,12 @@ from pathlib import Path
 from rdflib import Graph, Namespace, RDF
 from rdflib.namespace import DCAT, RDFS
 
+USE_CASE = Namespace("https://ekgf.org/ontology/use-case#")
+OUTCOME = Namespace("https://ekgf.org/ontology/outcome#")
 STORY = Namespace("https://ekgf.org/ontology/story#")
 SPARQL = Namespace("https://ekgf.org/ontology/story-impl-sparql#")
 SBE = Namespace("https://ekgf.org/ontology/specification-by-example#")
-CONCEPT = Namespace("https://ekgf.org/ontology/concept#")
+DATA_ELEMENT = Namespace("https://ekgf.org/ontology/data-element#")
 
 ROOT = Path(__file__).resolve().parent.parent / "docs" / "use-case"
 
@@ -35,20 +40,49 @@ class Catalog:
             for triple in graph:
                 self.facts.add(triple)
 
-    def variable(self, concept):
+    def variable(self, element):
         """The name of the query variable that stands for a data element."""
-        for manifestation in self.facts.objects(concept, CONCEPT.hasManifestation):
+        for manifestation in self.facts.objects(element, DATA_ELEMENT.manifestation):
             kinds = self.facts.objects(manifestation, RDF.type)
-            if CONCEPT.SPARQLVariableManifestation in kinds:
-                return str(self.facts.value(manifestation, CONCEPT.manifestationValue))
-        raise ValueError(f"{concept} names no query variable")
+            if DATA_ELEMENT.SPARQLVariableManifestation in kinds:
+                return str(self.facts.value(manifestation, DATA_ELEMENT.manifestationValue))
+        raise ValueError(f"{element} names no query variable")
+
+    def outcomes(self, story):
+        """The outcomes of the use case of a story and of all above it."""
+        seen, above = set(), list(self.facts.objects(story, STORY.partOfUseCase))
+        while above:
+            case = above.pop()
+            if case not in seen:
+                seen.add(case)
+                above.extend(self.facts.objects(case, USE_CASE.partOf))
+        return {
+            outcome for case in seen for outcome in self.facts.objects(case, OUTCOME.hasOutcome)
+        }
+
+    def missing(self, story):
+        """What the sentence of a story lacks, in words."""
+        if self.facts.value(story, RDFS.label) is None:
+            yield "it has no label"
+        personas = list(self.facts.objects(story, STORY.playedBy))
+        if not personas:
+            yield "it names no persona"
+        for persona in personas:
+            if self.facts.value(persona, RDFS.label) is None:
+                yield f"its persona {persona} has no label"
+        outcomes = list(self.facts.objects(story, STORY.contributesTo))
+        if not outcomes:
+            yield "it names no outcome"
+        for outcome in outcomes:
+            if outcome not in self.outcomes(story):
+                yield f"neither its use case nor one above it has the outcome {outcome}"
 
     def values(self, state):
         """The values a request or a result states, by query variable."""
         return {
-            self.variable(self.facts.value(value, CONCEPT.hasConcept)):
+            self.variable(self.facts.value(value, DATA_ELEMENT.dataElement)):
                 self.facts.value(value, SBE.value)
-            for value in self.facts.objects(state, SBE.conceptValue)
+            for value in self.facts.objects(state, SBE.dataElementValue)
         }
 
     def run(self, query, scenario):
@@ -96,7 +130,10 @@ def main():
     facts = catalog.facts
     scenarios = failures = 0
     for story in sorted(facts.subjects(RDF.type, STORY.Story)):
-        title = facts.value(story, RDFS.label)
+        title = facts.value(story, RDFS.label) or story
+        for problem in catalog.missing(story):
+            print(f"FAILED {title}: {problem}")
+            failures += 1
         queries = [
             catalog.queries[implementation]
             for implementation in facts.objects(story, STORY.implementedBy)

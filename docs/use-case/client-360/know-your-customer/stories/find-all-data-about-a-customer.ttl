@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -14,38 +14,38 @@
 <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer> a story:Story ;
     annotation:slug "find-all-data-about-a-customer" ;
     rdfs:label "Find all data about a customer"@en ;
-    rdfs:comment "As a privacy officer, I want to know which systems hold data about a customer and of what kind, so that I can answer a request for access or erasure completely."@en ;
+    rdfs:comment "This is what a request for access or erasure needs: each system, and the kinds of data it holds."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:gdpr ;
     story:playedBy who:privacy-officer ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/gdpr/customer-trust> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:source-system ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:data-category ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:source-system ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:data-category ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two systems hold data about the customer"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1001" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:source-system ; sbe:value "Branch system" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:data-category ; sbe:value "Contact details" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Branch system" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Contact details" ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:source-system ; sbe:value "Branch system" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:data-category ; sbe:value "Identity documents" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Branch system" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Identity documents" ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:source-system ; sbe:value "Mobile app" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:data-category ; sbe:value "Contact details" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Mobile app" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Contact details" ] ] ,
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:source-system ; sbe:value "Mobile app" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:data-category ; sbe:value "Device details" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Mobile app" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Device details" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer/sparql> a sparql:SELECT ;
     rdfs:label "Find all data about a customer, in SPARQL"@en ;

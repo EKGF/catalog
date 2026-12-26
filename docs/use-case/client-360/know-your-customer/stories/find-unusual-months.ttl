@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -14,33 +14,33 @@
 <https://ekgf.org/catalog/id/story/find-unusual-months> a story:Story ;
     annotation:slug "find-unusual-months" ;
     rdfs:label "Find customers with an unusual month"@en ;
-    rdfs:comment "As a KYC analyst, I want to know which customers paid far more in a month than they usually do, so that I look at a change in behavior and not at every large payment."@en ;
+    rdfs:comment "A month is unusual when the customer paid more than a given number of times the average of the earlier months."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:activity-monitoring ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:month ; story:isMandatory true ] ,
-        [ a story:StoryInput ; concept:hasConcept element:times-usual ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:customer-number ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:month-total ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:usual-month-total ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:month ; story:isMandatory true ] ,
+        [ a story:StoryInput ; data-element:dataElement element:times-usual ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:customer-number ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:month-total ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:usual-month-total ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/find-unusual-months/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "One customer paid five times the usual amount; one who always pays the same is left out"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:month ; sbe:value "2026-03" ] ;
-                sbe:conceptValue [ concept:hasConcept element:times-usual ; sbe:value 3 ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:month ; sbe:value "2026-03" ] ;
+                sbe:dataElementValue [ data-element:dataElement element:times-usual ; sbe:value 3 ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:month-total ; sbe:value 2500 ] ;
-                    sbe:conceptValue [ concept:hasConcept element:usual-month-total ; sbe:value 500 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:month-total ; sbe:value 2500 ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:usual-month-total ; sbe:value 500 ] ] ] .
 
 <https://ekgf.org/catalog/id/story/find-unusual-months/sparql> a sparql:SELECT ;
     rdfs:label "Find customers with an unusual month, in SPARQL"@en ;

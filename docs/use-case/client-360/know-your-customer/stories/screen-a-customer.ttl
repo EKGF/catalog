@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -13,44 +13,44 @@
 
 <https://ekgf.org/catalog/id/story/screen-a-customer> a story:Story ;
     annotation:slug "screen-a-customer" ;
-    rdfs:label "Screen a customer against the lists"@en ;
-    rdfs:comment "As a KYC analyst, I want to see where a customer appears on a sanctions list and whether the date of birth agrees, so that I can tell a real match from a namesake."@en ;
+    rdfs:label "Screen a customer against the sanctions lists"@en ;
+    rdfs:comment "A listing with the same name counts. Whether the date of birth agrees too tells a real match from a namesake."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:sanctions ;
     story:playedBy who:kyc-analyst ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/sanctions/operational-efficiency> ;
-    story:hasInputConcept
-        [ a story:StoryInput ; concept:hasConcept element:customer-number ; story:isMandatory true ] ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:watch-list ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:listed-name ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:match-basis ] ;
+    story:input
+        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:watch-list ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:listed-name ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:match-basis ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/screen-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Name and date of birth agree"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:watch-list ; sbe:value "Example list A" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:listed-name ; sbe:value "Casimir Oddlestone" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:match-basis ; sbe:value "Name and date of birth" ] ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement element:watch-list ; sbe:value "Example list A" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:listed-name ; sbe:value "Casimir Oddlestone" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:match-basis ; sbe:value "Name and date of birth" ] ] ] ,
         [ a sbe:Scenario ;
             rdfs:label "A namesake was born on another day"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:conceptValue [ concept:hasConcept element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:watch-list ; sbe:value "Example list A" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:listed-name ; sbe:value "Tobias Marrowdale" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:match-basis ; sbe:value "Name only, another date of birth" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:watch-list ; sbe:value "Example list A" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:listed-name ; sbe:value "Tobias Marrowdale" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:match-basis ; sbe:value "Name only, another date of birth" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/screen-a-customer/sparql> a sparql:SELECT ;
-    rdfs:label "Screen a customer against the lists, in SPARQL"@en ;
+    rdfs:label "Screen a customer against the sanctions lists, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "screen-a-customer.rq" .

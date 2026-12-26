@@ -1,5 +1,5 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix concept: <https://ekgf.org/ontology/concept#> .
+@prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
 @prefix element: <https://ekgf.org/catalog/id/concept/> .
 @prefix id: <https://ekgf.org/catalog/id/use-case/> .
@@ -13,18 +13,18 @@
 
 <https://ekgf.org/catalog/id/story/complete-payment-messages> a story:Story ;
     annotation:slug "complete-payment-messages" ;
-    rdfs:label "Complete payment messages"@en ;
-    rdfs:comment "As an AML investigator, I want a payment message without the name of the ordering party to be completed from the accounts we know, so that I can see who is behind the payment."@en ;
+    rdfs:label "Complete the payment messages without a payer name"@en ;
+    rdfs:comment "The name comes from the account in the message, when the bank knows who holds that account."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
     story:partOfUseCase id:correspondent-based-aml ;
     story:playedBy who:aml-investigator ;
     story:contributesTo <https://ekgf.org/catalog/id/outcome/correspondent-based-aml/data-quality-improvement> ;
-    story:hasOutputConcept
-        [ a story:StoryOutput ; concept:hasConcept element:message-reference ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:account-number ] ,
-        [ a story:StoryOutput ; concept:hasConcept element:account-holder ] ;
+    story:output
+        [ a story:StoryOutput ; data-element:dataElement element:message-reference ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:account-number ] ,
+        [ a story:StoryOutput ; data-element:dataElement element:account-holder ] ;
     story:implementedBy <https://ekgf.org/catalog/id/story/complete-payment-messages/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -33,11 +33,11 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:conceptValue [ concept:hasConcept element:message-reference ; sbe:value "MSG-7001" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:account-number ; sbe:value "KM-20-4471" ] ;
-                    sbe:conceptValue [ concept:hasConcept element:account-holder ; sbe:value "Quillhaven Marine" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement element:message-reference ; sbe:value "MSG-7001" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:account-number ; sbe:value "KM-20-4471" ] ;
+                    sbe:dataElementValue [ data-element:dataElement element:account-holder ; sbe:value "Quillhaven Marine" ] ] ] .
 
 <https://ekgf.org/catalog/id/story/complete-payment-messages/sparql> a sparql:SELECT ;
-    rdfs:label "Complete payment messages, in SPARQL"@en ;
+    rdfs:label "Complete the payment messages without a payer name, in SPARQL"@en ;
     sparql:flavor sparql:SPARQL11 ;
     sparql:fileName "complete-payment-messages.rq" .
