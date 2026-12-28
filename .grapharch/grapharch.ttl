@@ -2,6 +2,7 @@
 # The use cases are RDF files beside their Markdown in docs/use-case; they need no configuration here.
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 <urn:catalog> a ga:Project; ga:repository <https://github.com/EKGF/catalog>; ga:contentSource "docs"; ga:includeRoot "."; dct:title "EKG Catalog"; ga:target <urn:catalog:site>; ga:collector <urn:catalog:nav> .
 <urn:catalog:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector; ga:source "docs"; ga:navigationProfile <urn:catalog:profile> .
 <urn:catalog:site> a ga:Target; ga:scope <urn:catalog:scope>; ga:profile <urn:catalog:profile>; ga:renderer ga:WebsiteRenderer; ga:publicationUrl <https://ekgf.org/catalog/>; ga:tocDepth 1; ga:pdfChapterPath "glos/index.md"; ga:destination "catalog" .
@@ -28,3 +29,7 @@
 <urn:catalog:abbreviations> a ga:CollectorUse ; ga:collectorType ga:AbbreviationFileCollector; ga:source "abbreviations.md" .
 
 <urn:catalog:profile> ga:umbrella <https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> .
+
+# Family "Method", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+<https://github.com/EKGF/catalog> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:dbac5496-b145-41ca-8162-6e95a912ec6f> .

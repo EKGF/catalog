@@ -11,7 +11,7 @@ Install [GraphArch](https://github.com/EKGF/grapharch), then run
 `make docs-build`. The site and PDF are in
 `output/grapharch/catalog/`.
 
-The GraphArch project configuration is in `.grapharch/project.ttl`.
+The GraphArch project configuration is in `.grapharch/grapharch.ttl`.
 The use cases are described in RDF, one Turtle file per use case in
 `docs/use-case/`.
 
