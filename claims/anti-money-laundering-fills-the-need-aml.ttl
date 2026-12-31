@@ -1,0 +1,10 @@
+# github.com/EKGF/catalog: claims/anti-money-laundering-fills-the-need-aml.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<> a claim:NeedClaim ;
+    rdfs:label "Anti Money Laundering (AML) fills the need anti-money laundering (AML)"@en ;
+    rdfs:comment "EKGF claims that the use case Anti Money Laundering (AML) of the EKG Catalog fills the need anti-money laundering (AML)."@en ;
+    claim:need <urn:uuid:01a2cdb9-c086-7999-a847-d5ce7b60cf56> ;       # the need Anti-money laundering (AML)
+    claim:filledBy <urn:uuid:01a2cd98-eef3-7cbe-8cdd-ada1d8e29026> ;   # Anti Money Laundering (AML)
+    claim:claimedBy <https://github.com/EKGF> .

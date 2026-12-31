@@ -1,0 +1,8 @@
+# github.com/acme/use-cases: claims/client-retention-for-profitability.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
+
+<> a outcome:ContributionClaim ;
+    claim:child <urn:uuid:01a2cdb9-c099-739d-8a0f-84325d36200b> ;    # Higher client retention, from Acme
+    claim:parent <urn:uuid:01a2cd7b-97f8-726a-8b7c-5170ee9b6267> ;   # the theme Manage Profitability
+    claim:claimedBy <https://github.com/acme> .

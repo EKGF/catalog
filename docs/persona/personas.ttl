@@ -1,0 +1,31 @@
+# The general personas: the shared top of the persona tree. No use case owns
+# them, so every use case, here or in another repository, can place its own
+# personas under them. The catalog decides nothing about what goes below.
+@prefix annotation: <https://ekgf.org/ontology/annotation#> .
+@prefix persona: <https://ekgf.org/ontology/persona#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:uuid:01a2cdb9-c064-738f-af9c-34388fe4a325> a persona:Persona ;
+    annotation:slug "executive" ;
+    rdfs:label "Executive"@en ;
+    rdfs:comment "Leads the organization or a large part of it, and decides about its direction and its money."@en .
+
+<urn:uuid:01a2cdb9-c068-7da3-b3b6-71b05a36bce7> a persona:Persona ;
+    annotation:slug "manager" ;
+    rdfs:label "Manager"@en ;
+    rdfs:comment "Is responsible for a team, a portfolio or a group of customers, and for its results."@en .
+
+<urn:uuid:01a2cdb9-c06c-7bf6-89cb-bcf87080d916> a persona:Persona ;
+    annotation:slug "officer" ;
+    rdfs:label "Officer"@en ;
+    rdfs:comment "Holds a duty that the organization has to fulfill, such as compliance or privacy, and reports on it."@en .
+
+<urn:uuid:01a2cdb9-c06f-7fb7-ab5d-2ef9b294dbfc> a persona:Persona ;
+    annotation:slug "analyst" ;
+    rdfs:label "Analyst"@en ;
+    rdfs:comment "Studies records and data to answer a question or to prepare a decision."@en .
+
+<urn:uuid:01a2cdb9-c073-75f4-8ee5-ae00172fd0a5> a persona:Persona ;
+    annotation:slug "investigator" ;
+    rdfs:label "Investigator"@en ;
+    rdfs:comment "Looks into one case in depth to find out what happened and who is behind it."@en .

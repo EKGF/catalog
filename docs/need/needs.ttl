@@ -1,0 +1,26 @@
+# The list of needs: what organizations need and several use cases can fill.
+# Use cases that fill the same need are alternatives for each other. A use case
+# says so with a claim:NeedClaim in a file in the repository of its publisher;
+# those of the catalog are in claims/ at the root of this repository.
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:uuid:01a2cdb9-c07b-7591-972b-cccf99b163fb> a claim:Need ;
+    rdfs:label "Customer relationship management (CRM)"@en ;
+    rdfs:comment "Keeping track of every customer and of every contact with them, from the first lead to the running account."@en .
+
+<urn:uuid:01a2cdb9-c07e-715f-b987-67b2ca683a57> a claim:Need ;
+    rdfs:label "Know your customer (KYC)"@en ;
+    rdfs:comment "Knowing who a customer is, how much risk they bring, and showing that the rules about this are met."@en .
+
+<urn:uuid:01a2cdb9-c082-755b-8ce7-54336106dd0b> a claim:Need ;
+    rdfs:label "Sanctions screening"@en ;
+    rdfs:comment "Checking customers and transactions against sanctions lists, so that nothing prohibited is done."@en .
+
+<urn:uuid:01a2cdb9-c086-7999-a847-d5ce7b60cf56> a claim:Need ;
+    rdfs:label "Anti-money laundering (AML)"@en ;
+    rdfs:comment "Finding and reporting money that comes from crime or pays for it."@en .
+
+<urn:uuid:01a2cdb9-c08a-75f2-8437-ef5db14f504a> a claim:Need ;
+    rdfs:label "Fraud detection"@en ;
+    rdfs:comment "Finding fraud across the channels and products of an organization, before or soon after it does damage."@en .

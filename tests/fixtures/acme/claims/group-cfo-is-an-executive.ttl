@@ -1,0 +1,8 @@
+# github.com/acme/use-cases: claims/group-cfo-is-an-executive.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix persona: <https://ekgf.org/ontology/persona#> .
+
+<> a persona:SubPersonaClaim ;
+    claim:child <urn:uuid:01a2cdb9-c095-7f73-87b0-061ceee53214> ;    # Group CFO, from Acme
+    claim:parent <urn:uuid:01a2cdb9-c064-738f-af9c-34388fe4a325> ;   # Executive, from the catalog
+    claim:claimedBy <https://github.com/acme> .

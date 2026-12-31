@@ -1,0 +1,10 @@
+# github.com/EKGF/catalog: claims/fraud-detection-fills-the-need-fraud-detection.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<> a claim:NeedClaim ;
+    rdfs:label "Enterprise Fraud Detection fills the need fraud detection"@en ;
+    rdfs:comment "EKGF claims that the use case Enterprise Fraud Detection of the EKG Catalog fills the need fraud detection."@en ;
+    claim:need <urn:uuid:01a2cdb9-c08a-75f2-8437-ef5db14f504a> ;       # the need Fraud detection
+    claim:filledBy <urn:uuid:01a2cd98-eef8-74c7-8fe7-c2ea51fe65fa> ;   # Enterprise Fraud Detection
+    claim:claimedBy <https://github.com/EKGF> .
