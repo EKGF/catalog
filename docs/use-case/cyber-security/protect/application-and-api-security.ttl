@@ -1,32 +1,30 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/application-and-api-security/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:application-and-api-security a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef3-70aa-a6d5-a4f69845c39c> a use-case:UseCase ;
     annotation:slug "application-and-api-security" ;
     rdfs:label "Application & API Security"@en ;
     rdfs:comment "Reduce business risk from software flaws by building security into how applications and APIs are designed, changed, and operated across their lifecycle."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:protect ;
-    use-case:usedIn id:cloud ,
-        id:saas ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-77ef-95e2-ca6116f827c8> ; # Protect (Cybersecurity Controls)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> ; # SaaS Security Context
     outcome:hasOutcome
-        result:fewer-high-impact-vulnerabilities-reaching-production ,
-        result:reduced-likelihood-of-data-exposure-through-insecure-apis ,
-        result:faster-safer-releases-through-clear-security-requirements ,
-        result:improved-confidence-in-third-party-and-open-source-dependency-use .
+        <urn:uuid:01a2cd98-ef34-78ba-ad2f-b8046003de8d> , # Fewer high-impact vulnerabilities reaching production
+        <urn:uuid:01a2cd98-ef34-716e-804e-4207bde1f6c4> , # Reduced likelihood of data exposure through insecure APIs
+        <urn:uuid:01a2cd98-ef34-7c2c-a89c-49ec32d980bf> , # Faster, safer releases through clear security requirements
+        <urn:uuid:01a2cd98-ef34-7568-aae8-0b5bc53ea59d> . # Improved confidence in third-party and open-source dependency use
 
-result:fewer-high-impact-vulnerabilities-reaching-production a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-78ba-ad2f-b8046003de8d> a outcome:Outcome ;
     rdfs:label "Fewer high-impact vulnerabilities reaching production"@en .
 
-result:reduced-likelihood-of-data-exposure-through-insecure-apis a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-716e-804e-4207bde1f6c4> a outcome:Outcome ;
     rdfs:label "Reduced likelihood of data exposure through insecure APIs"@en .
 
-result:faster-safer-releases-through-clear-security-requirements a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7c2c-a89c-49ec32d980bf> a outcome:Outcome ;
     rdfs:label "Faster, safer releases through clear security requirements"@en .
 
-result:improved-confidence-in-third-party-and-open-source-dependency-use a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7568-aae8-0b5bc53ea59d> a outcome:Outcome ;
     rdfs:label "Improved confidence in third-party and open-source dependency use"@en .

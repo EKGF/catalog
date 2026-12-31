@@ -1,32 +1,30 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/security-and-compliance-posture-visibility/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:security-and-compliance-posture-visibility a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-77f8-8d55-72d546377daa> a use-case:UseCase ;
     annotation:slug "security-and-compliance-posture-visibility" ;
     rdfs:label "Security & Compliance Posture Visibility"@en ;
     rdfs:comment "Provide a consolidated view of security and compliance posture across the technology estate so leadership can prioritize improvements and demonstrate progress with evidence."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:digital-twin ;
-    use-case:usedIn id:compliance-and-audit ,
-        id:cyber-risk-management ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7753-a0bb-26bcfa5792ee> ; # Digital Twin of Technology and Data Landscape
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7121-b9d0-50efad995b79> , # Compliance, Controls & Audit Evidence
+        <urn:uuid:01a2cd98-eef8-7e97-b333-c5ac9624e090> ; # Cyber Risk Management
     outcome:hasOutcome
-        result:clear-business-relevant-view-of-posture-for-critical-services ,
-        result:better-prioritization-of-remediation-and-investment ,
-        result:stronger-audit-readiness-through-traceable-evidence ,
-        result:reduced-surprises-by-surfacing-material-changes-early .
+        <urn:uuid:01a2cd98-ef35-7a0e-b1af-a2b5635c583d> , # Clear, business-relevant view of posture for critical services
+        <urn:uuid:01a2cd98-ef35-7030-a461-9f4a3fba255c> , # Better prioritization of remediation and investment
+        <urn:uuid:01a2cd98-ef35-76a4-a375-dcea5b377109> , # Stronger audit readiness through traceable evidence
+        <urn:uuid:01a2cd98-ef35-7795-89c5-4c8cabff047b> . # Reduced surprises by surfacing material changes early
 
-result:clear-business-relevant-view-of-posture-for-critical-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7a0e-b1af-a2b5635c583d> a outcome:Outcome ;
     rdfs:label "Clear, business-relevant view of posture for critical services"@en .
 
-result:better-prioritization-of-remediation-and-investment a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7030-a461-9f4a3fba255c> a outcome:Outcome ;
     rdfs:label "Better prioritization of remediation and investment"@en .
 
-result:stronger-audit-readiness-through-traceable-evidence a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-76a4-a375-dcea5b377109> a outcome:Outcome ;
     rdfs:label "Stronger audit readiness through traceable evidence"@en .
 
-result:reduced-surprises-by-surfacing-material-changes-early a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7795-89c5-4c8cabff047b> a outcome:Outcome ;
     rdfs:label "Reduced surprises by surfacing material changes early"@en .

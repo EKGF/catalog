@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,39 +8,38 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ekgf.org/catalog/id/story/find-expired-identity-documents> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7fcf-b63c-92064071e88f> a story:Story ;
     annotation:slug "find-expired-identity-documents" ;
     rdfs:label "Find expired identity documents"@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:identification-verification ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7aca-ab4a-6a0ea153ffcc> ; # Identification Verification
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/identification-verification/regulatory-compliance> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-7977-9603-f395e9e020c4> ; # Regulatory compliance
             outcome:soThat "we keep our proof of identity up to date"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; story:isMandatory true ] ; # As-of date
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:customer-number ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:document-number ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:document-expiry-date ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ] , # Customer number
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7a3b-a7b2-8941bc27fe4d> ] , # Document number
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7e4e-b0bc-f15233b3246a> ] ; # Document expiry date
     story:implementedBy <https://ekgf.org/catalog/id/story/find-expired-identity-documents/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "One document expired in February"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; sbe:value "2026-03-31"^^xsd:date ] ] ; # As-of date
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:document-number ; sbe:value "KEL-448120" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:document-expiry-date ; sbe:value "2026-02-28"^^xsd:date ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1001" ] ; # Customer number
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7a3b-a7b2-8941bc27fe4d> ; sbe:value "KEL-448120" ] ; # Document number
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7e4e-b0bc-f15233b3246a> ; sbe:value "2026-02-28"^^xsd:date ] ] ] . # Document expiry date
 
 <https://ekgf.org/catalog/id/story/find-expired-identity-documents/sparql> a sparql:SELECT ;
     rdfs:label "Find expired identity documents, in SPARQL"@en ;

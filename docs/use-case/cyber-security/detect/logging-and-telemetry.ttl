@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/logging-and-telemetry/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:logging-and-telemetry a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7c94-a33f-d4b819adf8b1> a use-case:UseCase ;
     annotation:slug "logging-and-telemetry" ;
     rdfs:label "Logging & Telemetry"@en ;
     rdfs:comment "Establish consistent, trustworthy logging and telemetry so the business can detect threats, investigate incidents, and demonstrate control effectiveness without gaps or guesswork."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7cdb-a778-4a9b3be5b475> ; # Detect (Cybersecurity Monitoring)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:reduced-blind-spots-for-critical-services-and-data-flows ,
-        result:faster-incident-investigation-with-higher-confidence-in-findings ,
-        result:better-audit-evidence-and-control-validation-through-reliable-records ,
-        result:clearer-ownership-of-telemetry-gaps-with-measurable-improvement-plans .
+        <urn:uuid:01a2cd98-ef35-785b-bcf8-4515beaadf86> , # Reduced blind spots for critical services and data flows
+        <urn:uuid:01a2cd98-ef35-7473-b6bf-c8e8a363bd4a> , # Faster incident investigation with higher confidence in findings
+        <urn:uuid:01a2cd98-ef35-78ba-8905-4ecfe5e6b2de> , # Better audit evidence and control validation through reliable records
+        <urn:uuid:01a2cd98-ef35-72aa-9981-4eca351940be> . # Clearer ownership of “telemetry gaps” with measurable improvement plans
 
-result:reduced-blind-spots-for-critical-services-and-data-flows a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-785b-bcf8-4515beaadf86> a outcome:Outcome ;
     rdfs:label "Reduced blind spots for critical services and data flows"@en .
 
-result:faster-incident-investigation-with-higher-confidence-in-findings a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7473-b6bf-c8e8a363bd4a> a outcome:Outcome ;
     rdfs:label "Faster incident investigation with higher confidence in findings"@en .
 
-result:better-audit-evidence-and-control-validation-through-reliable-records a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-78ba-8905-4ecfe5e6b2de> a outcome:Outcome ;
     rdfs:label "Better audit evidence and control validation through reliable records"@en .
 
-result:clearer-ownership-of-telemetry-gaps-with-measurable-improvement-plans a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-72aa-9981-4eca351940be> a outcome:Outcome ;
     rdfs:label "Clearer ownership of “telemetry gaps” with measurable improvement plans"@en .

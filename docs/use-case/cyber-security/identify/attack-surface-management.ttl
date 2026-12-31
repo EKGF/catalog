@@ -1,32 +1,30 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/attack-surface-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:attack-surface-management a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef3-7b9a-9cc9-05c7d3a94c26> a use-case:UseCase ;
     annotation:slug "attack-surface-management" ;
     rdfs:label "Attack Surface Management"@en ;
     rdfs:comment "Maintain visibility of the organization’s internal and external attack surface so exposures are discovered early, ownership is clear, and remediation is prioritized by business impact."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:identify ;
-    use-case:usedIn id:cloud ,
-        id:saas ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7c85-ac61-0d9b51e2982c> ; # Identify (Cybersecurity Understanding)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> ; # SaaS Security Context
     outcome:hasOutcome
-        result:fewer-unknown-internet-facing-assets-and-services ,
-        result:faster-remediation-of-high-risk-exposures-and-misconfigurations ,
-        result:clear-ownership-for-externally-reachable-services-and-domains ,
-        result:better-prioritization-based-on-criticality-and-blast-radius .
+        <urn:uuid:01a2cd98-ef34-79ec-9bef-88662014e6c5> , # Fewer unknown internet-facing assets and services
+        <urn:uuid:01a2cd98-ef34-734a-969e-03befa95a94e> , # Faster remediation of high-risk exposures and misconfigurations
+        <urn:uuid:01a2cd98-ef34-7445-8f15-63ecec6949bc> , # Clear ownership for externally reachable services and domains
+        <urn:uuid:01a2cd98-ef34-76f4-ae8b-f5d7e2608d87> . # Better prioritization based on criticality and blast radius
 
-result:fewer-unknown-internet-facing-assets-and-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-79ec-9bef-88662014e6c5> a outcome:Outcome ;
     rdfs:label "Fewer unknown internet-facing assets and services"@en .
 
-result:faster-remediation-of-high-risk-exposures-and-misconfigurations a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-734a-969e-03befa95a94e> a outcome:Outcome ;
     rdfs:label "Faster remediation of high-risk exposures and misconfigurations"@en .
 
-result:clear-ownership-for-externally-reachable-services-and-domains a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7445-8f15-63ecec6949bc> a outcome:Outcome ;
     rdfs:label "Clear ownership for externally reachable services and domains"@en .
 
-result:better-prioritization-based-on-criticality-and-blast-radius a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-76f4-ae8b-f5d7e2608d87> a outcome:Outcome ;
     rdfs:label "Better prioritization based on criticality and blast radius"@en .

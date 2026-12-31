@@ -1,54 +1,52 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/crime-records/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:crime-records a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7acd-910c-e39433c7e664> a use-case:UseCase ;
     annotation:slug "crime-records" ;
     rdfs:label "Crime Records"@en ;
     rdfs:comment "Crime records screening checks customers against criminal databases from multiple jurisdictions to identify individuals with criminal histories that may pose financial or reputational risks. This use case addresses managing fragmented data sources across jurisdictions, reducing false positives through enhanced entity resolution, handling privacy and legal restrictions, interpreting crime relevance to financial risk, and maintaining continuous monitoring as records are updated or expunged."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
     outcome:hasOutcome
-        result:risk-mitigation ,
-        result:regulatory-compliance ,
-        result:fraud-prevention ,
-        result:reputational-protection ,
-        result:enhanced-decision-making ,
-        result:operational-efficiency .
+        <urn:uuid:01a2cd98-ef34-787e-8dbe-38194723c37b> , # Risk mitigation
+        <urn:uuid:01a2cd98-ef34-7a12-8d01-24275bdc2470> , # Regulatory compliance
+        <urn:uuid:01a2cd98-ef34-7004-a591-dd80958c7fa5> , # Fraud prevention
+        <urn:uuid:01a2cd98-ef34-7788-ac69-d6dd72919537> , # Reputational protection
+        <urn:uuid:01a2cd98-ef34-7c1a-ac86-75f89b18c82d> , # Enhanced decision-making
+        <urn:uuid:01a2cd98-ef34-745a-9991-705a28c8dffb> . # Operational efficiency
 
-result:risk-mitigation a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-787e-8dbe-38194723c37b> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Risk mitigation"@en ;
     rdfs:comment "Identify high-risk customers with criminal histories before onboarding"@en .
 
-result:regulatory-compliance a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7a12-8d01-24275bdc2470> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Regulatory compliance"@en ;
     rdfs:comment "Meet due diligence requirements for screening customers against crime databases"@en .
 
-result:fraud-prevention a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7004-a591-dd80958c7fa5> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Fraud prevention"@en ;
     rdfs:comment "Detect customers who may pose fraud or money laundering risks"@en .
 
-result:reputational-protection a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7788-ac69-d6dd72919537> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Reputational protection"@en ;
     rdfs:comment "Avoid association with individuals involved in serious crimes"@en .
 
-result:enhanced-decision-making a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7c1a-ac86-75f89b18c82d> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Enhanced decision-making"@en ;
     rdfs:comment "Make informed risk decisions based on comprehensive crime record data"@en .
 
-result:operational-efficiency a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-745a-9991-705a28c8dffb> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Operational efficiency"@en ;
     rdfs:comment "Automate crime record screening and reduce manual review effort"@en .

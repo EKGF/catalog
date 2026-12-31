@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,25 +8,24 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle> a story:Story ;
+<urn:uuid:01a2cd98-ef30-70f1-ac39-4d8c119f39e3> a story:Story ;
     annotation:slug "find-money-that-goes-round-in-a-circle" ;
     rdfs:label "Find money that goes round in a circle"@en ;
     rdfs:comment "A circle is three parties that pay each other in turn."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:network-based-aml ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7dfa-821a-267af1c74dfd> ; # Network Based AML
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/network-based-aml/enhanced-detection> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-75a1-87a1-dc655cd2e0fa> ; # Enhanced detection
             outcome:soThat "we detect laundering schemes that no single payment reveals"@en ] ;
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:first-party ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:second-party ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:third-party ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-732a-a8ab-6a2992b05d43> ] , # First party
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-74a2-92e2-3481798aa5cd> ] , # Second party
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7d3f-a934-7501de6b72de> ] ; # Third party
     story:implementedBy <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -37,9 +34,9 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:first-party ; sbe:value "Brindlewick Trading" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:second-party ; sbe:value "Quillhaven Marine" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:third-party ; sbe:value "Saltglass Imports" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-732a-a8ab-6a2992b05d43> ; sbe:value "Brindlewick Trading" ] ; # First party
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-74a2-92e2-3481798aa5cd> ; sbe:value "Quillhaven Marine" ] ; # Second party
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7d3f-a934-7501de6b72de> ; sbe:value "Saltglass Imports" ] ] ] . # Third party
 
 <https://ekgf.org/catalog/id/story/find-money-that-goes-round-in-a-circle/sparql> a sparql:SELECT ;
     rdfs:label "Find money that goes round in a circle, in SPARQL"@en ;

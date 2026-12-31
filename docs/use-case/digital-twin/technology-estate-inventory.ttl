@@ -1,31 +1,29 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/technology-estate-inventory/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:technology-estate-inventory a use-case:UseCase ;
+<urn:uuid:01a2cd98-ef2d-7091-b6f6-2df47b4c0824> a use-case:UseCase ;
     annotation:slug "technology-estate-inventory" ;
     rdfs:label "Technology Estate Inventory"@en ;
     rdfs:comment "Create and maintain an authoritative inventory of systems, applications, platforms, and services with clear ownership and criticality so the business can make faster, better-informed decisions."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:digital-twin ;
-    use-case:usedIn id:identify ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7753-a0bb-26bcfa5792ee> ; # Digital Twin of Technology and Data Landscape
+    use-case:usedIn <urn:uuid:01a2cd98-eef8-7c85-ac61-0d9b51e2982c> ; # Identify (Cybersecurity Understanding)
     outcome:hasOutcome
-        result:reduced-unknown-asset-risk-and-clearer-accountability ,
-        result:faster-impact-analysis-for-change-outages-and-incidents ,
-        result:better-prioritization-of-investment-remediation-and-modernization ,
-        result:improved-compliance-reporting-through-clearer-scope-and-ownership .
+        <urn:uuid:01a2cd98-ef35-7ac2-916d-5593e176aa84> , # Reduced “unknown asset” risk and clearer accountability
+        <urn:uuid:01a2cd98-ef35-771e-8fe0-cdda5173bce3> , # Faster impact analysis for change, outages, and incidents
+        <urn:uuid:01a2cd98-ef35-7545-b09a-3f363f0c7bd9> , # Better prioritization of investment, remediation, and modernization
+        <urn:uuid:01a2cd98-ef35-7d50-a576-14b4364a4a06> . # Improved compliance reporting through clearer scope and ownership
 
-result:reduced-unknown-asset-risk-and-clearer-accountability a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7ac2-916d-5593e176aa84> a outcome:Outcome ;
     rdfs:label "Reduced “unknown asset” risk and clearer accountability"@en .
 
-result:faster-impact-analysis-for-change-outages-and-incidents a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-771e-8fe0-cdda5173bce3> a outcome:Outcome ;
     rdfs:label "Faster impact analysis for change, outages, and incidents"@en .
 
-result:better-prioritization-of-investment-remediation-and-modernization a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7545-b09a-3f363f0c7bd9> a outcome:Outcome ;
     rdfs:label "Better prioritization of investment, remediation, and modernization"@en .
 
-result:improved-compliance-reporting-through-clearer-scope-and-ownership a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7d50-a576-14b4364a4a06> a outcome:Outcome ;
     rdfs:label "Improved compliance reporting through clearer scope and ownership"@en .

@@ -1,32 +1,30 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/network-and-segmentation/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:network-and-segmentation a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-713d-9f68-882ac2d77331> a use-case:UseCase ;
     annotation:slug "network-and-segmentation" ;
     rdfs:label "Network Security & Segmentation"@en ;
     rdfs:comment "Limit the spread of attacks and reduce exposure by designing and operating networks with clear boundaries, controlled access paths, and monitoring aligned to critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:protect ;
-    use-case:usedIn id:cloud ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-77ef-95e2-ca6116f827c8> ; # Protect (Cybersecurity Controls)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:reduced-lateral-movement-and-blast-radius-during-incidents ,
-        result:clearer-control-of-who-what-can-reach-critical-systems ,
-        result:improved-reliability-through-more-intentional-connectivity ,
-        result:faster-containment-actions .
+        <urn:uuid:01a2cd98-ef35-723f-a0e3-9bef5c9f2e14> , # Reduced lateral movement and blast radius during incidents
+        <urn:uuid:01a2cd98-ef35-79d2-adbc-0d4f46790cc0> , # Clearer control of who/what can reach critical systems
+        <urn:uuid:01a2cd98-ef35-76ee-845c-1a5f766640d0> , # Improved reliability through more intentional connectivity
+        <urn:uuid:01a2cd98-ef35-7482-bef4-f2aa2de2ee9e> . # Faster containment actions (isolate segments with known impact)
 
-result:reduced-lateral-movement-and-blast-radius-during-incidents a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-723f-a0e3-9bef5c9f2e14> a outcome:Outcome ;
     rdfs:label "Reduced lateral movement and blast radius during incidents"@en .
 
-result:clearer-control-of-who-what-can-reach-critical-systems a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-79d2-adbc-0d4f46790cc0> a outcome:Outcome ;
     rdfs:label "Clearer control of who/what can reach critical systems"@en .
 
-result:improved-reliability-through-more-intentional-connectivity a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-76ee-845c-1a5f766640d0> a outcome:Outcome ;
     rdfs:label "Improved reliability through more intentional connectivity"@en .
 
-result:faster-containment-actions a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7482-bef4-f2aa2de2ee9e> a outcome:Outcome ;
     rdfs:label "Faster containment actions (isolate segments with known impact)"@en .

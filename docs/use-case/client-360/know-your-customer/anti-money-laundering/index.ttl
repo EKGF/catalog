@@ -1,15 +1,14 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:anti-money-laundering a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef3-7cbe-8cdd-ada1d8e29026> a use-case:UseCase ;
     annotation:slug "anti-money-laundering" ;
     rdfs:label "Anti Money Laundering (AML)"@en ;
     rdfs:comment "Anti-money laundering (AML) detects and prevents money laundering and terrorist financing by analyzing complex patterns and relationships in financial data. This use case addresses the challenge of identifying suspicious transactions among vast volumes of data, reducing high false positive rates that plague traditional systems, detecting evolving money laundering schemes, and enabling investigators to navigate complex relationship networks without requiring deep technical expertise, as demonstrated by graph technology's role in uncovering the Panama Papers."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:know-your-customer .
+    use-case:partOf <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> . # Know Your Customer

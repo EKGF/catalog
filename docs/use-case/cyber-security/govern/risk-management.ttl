@@ -1,31 +1,29 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/cyber-risk-management/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:cyber-risk-management a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7e97-b333-c5ac9624e090> a use-case:UseCase ;
     annotation:slug "cyber-risk-management" ;
     rdfs:label "Cyber Risk Management"@en ;
     rdfs:comment "Manage cyber risk as a business risk by identifying key scenarios, assessing impact and likelihood, prioritizing treatments, and explicitly accepting or transferring residual risk."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:govern ;
-    use-case:usedIn id:risk-management ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-70b2-8def-8041a9174ff2> ; # Govern (Cybersecurity Governance)
+    use-case:usedIn <urn:uuid:01a2cd98-eef8-7864-b5a5-baad297843d9> ; # Enterprise Risk & Compliance Management
     outcome:hasOutcome
-        result:risk-decisions-aligned-to-business-priorities-and-critical-services ,
-        result:transparent-risk-ownership-acceptance-and-treatment-plans ,
-        result:improved-prioritization-of-remediation-and-control-investments ,
-        result:better-executive-reporting-and-regulatory-defensibility .
+        <urn:uuid:01a2cd98-ef34-7a4c-9348-7f1ddd568327> , # Risk decisions aligned to business priorities and critical services
+        <urn:uuid:01a2cd98-ef34-741b-ae71-0ab2db126e88> , # Transparent risk ownership, acceptance, and treatment plans
+        <urn:uuid:01a2cd98-ef34-77fd-b0d2-06babeee06c9> , # Improved prioritization of remediation and control investments
+        <urn:uuid:01a2cd98-ef34-7d65-9453-5f4048e36d32> . # Better executive reporting and regulatory defensibility
 
-result:risk-decisions-aligned-to-business-priorities-and-critical-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7a4c-9348-7f1ddd568327> a outcome:Outcome ;
     rdfs:label "Risk decisions aligned to business priorities and critical services"@en .
 
-result:transparent-risk-ownership-acceptance-and-treatment-plans a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-741b-ae71-0ab2db126e88> a outcome:Outcome ;
     rdfs:label "Transparent risk ownership, acceptance, and treatment plans"@en .
 
-result:improved-prioritization-of-remediation-and-control-investments a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-77fd-b0d2-06babeee06c9> a outcome:Outcome ;
     rdfs:label "Improved prioritization of remediation and control investments"@en .
 
-result:better-executive-reporting-and-regulatory-defensibility a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7d65-9453-5f4048e36d32> a outcome:Outcome ;
     rdfs:label "Better executive reporting and regulatory defensibility"@en .

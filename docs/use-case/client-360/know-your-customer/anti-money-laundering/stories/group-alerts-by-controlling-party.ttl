@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,24 +8,23 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party> a story:Story ;
+<urn:uuid:01a2cd98-ef30-749e-94af-162a091d54a6> a story:Story ;
     annotation:slug "group-alerts-by-controlling-party" ;
     rdfs:label "Group the alerts by controlling party"@en ;
     rdfs:comment "The controlling party is the owner at the top. Only parties with more than one alert are listed."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:anti-money-laundering ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef3-7cbe-8cdd-ada1d8e29026> ; # Anti Money Laundering (AML)
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/know-your-customer/cost-reduction> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-7fcb-afd4-db33737833eb> ; # Cost reduction
             outcome:soThat "we investigate a network once instead of every alert separately"@en ] ;
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:controlling-party ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:alert-count ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-72ec-a21d-b457f49056d9> ] , # Controlling party
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7534-9147-ac3c33a97cdd> ] ; # Number of alerts
     story:implementedBy <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -36,8 +33,8 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:alert-count ; sbe:value 3 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-72ec-a21d-b457f49056d9> ; sbe:value "Zephyrin Coldwater" ] ; # Controlling party
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7534-9147-ac3c33a97cdd> ; sbe:value 3 ] ] ] . # Number of alerts
 
 <https://ekgf.org/catalog/id/story/group-alerts-by-controlling-party/sparql> a sparql:SELECT ;
     rdfs:label "Group the alerts by controlling party, in SPARQL"@en ;

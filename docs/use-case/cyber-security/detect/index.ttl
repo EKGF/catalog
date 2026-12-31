@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/detect/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:detect a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7cdb-a778-4a9b3be5b475> a use-case:UseCase ;
     annotation:slug "detect" ;
     rdfs:label "Detect (Cybersecurity Monitoring)"@en ;
     rdfs:comment "Detect ensures suspicious activity is discovered quickly and consistently by establishing the right telemetry, monitoring, detection content, and investigation triggers across the environment."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7bde-b532-560b7aaac3cd> ; # Cybersecurity
     outcome:hasOutcome
-        result:faster-detection-of-attacks-and-misconfigurations ,
-        result:higher-quality-alerts-with-lower-noise ,
-        result:improved-situational-awareness-for-executives-and-service-owners ,
-        result:better-prioritization-of-response-actions-based-on-impact .
+        <urn:uuid:01a2cd98-ef35-70c1-a096-ec6703960e70> , # Faster detection of attacks and misconfigurations
+        <urn:uuid:01a2cd98-ef35-7bfd-aef8-2189a9a9db15> , # Higher-quality alerts with lower noise
+        <urn:uuid:01a2cd98-ef35-7762-aebf-c3dc59e95c50> , # Improved situational awareness for executives and service owners
+        <urn:uuid:01a2cd98-ef35-7fa2-ad50-cd0ca1546305> . # Better prioritization of response actions based on impact
 
-result:faster-detection-of-attacks-and-misconfigurations a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-70c1-a096-ec6703960e70> a outcome:Outcome ;
     rdfs:label "Faster detection of attacks and misconfigurations"@en .
 
-result:higher-quality-alerts-with-lower-noise a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7bfd-aef8-2189a9a9db15> a outcome:Outcome ;
     rdfs:label "Higher-quality alerts with lower noise"@en .
 
-result:improved-situational-awareness-for-executives-and-service-owners a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7762-aebf-c3dc59e95c50> a outcome:Outcome ;
     rdfs:label "Improved situational awareness for executives and service owners"@en .
 
-result:better-prioritization-of-response-actions-based-on-impact a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7fa2-ad50-cd0ca1546305> a outcome:Outcome ;
     rdfs:label "Better prioritization of response actions based on impact"@en .

@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/investigation-and-forensics/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:investigation-and-forensics a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7381-b353-bcedddae89e7> a use-case:UseCase ;
     annotation:slug "investigation-and-forensics" ;
     rdfs:label "Investigation & Forensics"@en ;
     rdfs:comment "Determine what happened, what was affected, and what evidence supports decisions, enabling confident containment, disclosure, and recovery actions."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:respond ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-706c-9703-4078b9054078> ; # Respond (Cybersecurity Incident Response)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:clear-understanding-of-impacted-services-data-and-customers ,
-        result:faster-containment-decisions-with-higher-confidence ,
-        result:stronger-evidence-for-regulators-auditors-insurers-and-legal-teams ,
-        result:improved-root-cause-understanding-to-prevent-recurrence .
+        <urn:uuid:01a2cd98-ef35-7608-8621-9466a827d740> , # Clear understanding of impacted services, data, and customers
+        <urn:uuid:01a2cd98-ef35-742f-af60-2fd526a405d3> , # Faster containment decisions with higher confidence
+        <urn:uuid:01a2cd98-ef35-7a18-83ac-216cfa7ea4eb> , # Stronger evidence for regulators, auditors, insurers, and legal teams
+        <urn:uuid:01a2cd98-ef35-7c51-9d3d-ee94d75aeb94> . # Improved root-cause understanding to prevent recurrence
 
-result:clear-understanding-of-impacted-services-data-and-customers a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7608-8621-9466a827d740> a outcome:Outcome ;
     rdfs:label "Clear understanding of impacted services, data, and customers"@en .
 
-result:faster-containment-decisions-with-higher-confidence a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-742f-af60-2fd526a405d3> a outcome:Outcome ;
     rdfs:label "Faster containment decisions with higher confidence"@en .
 
-result:stronger-evidence-for-regulators-auditors-insurers-and-legal-teams a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7a18-83ac-216cfa7ea4eb> a outcome:Outcome ;
     rdfs:label "Stronger evidence for regulators, auditors, insurers, and legal teams"@en .
 
-result:improved-root-cause-understanding-to-prevent-recurrence a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7c51-9d3d-ee94d75aeb94> a outcome:Outcome ;
     rdfs:label "Improved root-cause understanding to prevent recurrence"@en .

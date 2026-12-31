@@ -1,34 +1,32 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/security-strategy-and-policy/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:security-strategy-and-policy a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-700e-bf43-3e04c06ceffa> a use-case:UseCase ;
     annotation:slug "security-strategy-and-policy" ;
     rdfs:label "Security Strategy & Policy"@en ;
     rdfs:comment "Define a clear security strategy and policy framework so business units, delivery teams, and suppliers make consistent security decisions aligned to priorities and obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:govern ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-70b2-8def-8041a9174ff2> ; # Govern (Cybersecurity Governance)
     outcome:hasOutcome
-        result:shared-understanding-of-security-priorities-and-decision-criteria ,
-        result:consistent-policies-and-standards-across-products-and-teams ,
-        result:reduced-friction-from-unclear-or-conflicting-guidance ,
-        result:faster-approvals-through-well-defined-exception-pathways ,
-        result:stronger-defensibility-during-audits-and-after-incidents .
+        <urn:uuid:01a2cd98-ef35-74c0-9c49-016c314ec694> , # Shared understanding of security priorities and decision criteria
+        <urn:uuid:01a2cd98-ef35-7687-8211-78e7ed3dcb6e> , # Consistent policies and standards across products and teams
+        <urn:uuid:01a2cd98-ef35-70e5-bdfe-69719ca24182> , # Reduced friction from unclear or conflicting guidance
+        <urn:uuid:01a2cd98-ef35-7eda-b7a1-84cd561bfcf7> , # Faster approvals through well-defined exception pathways
+        <urn:uuid:01a2cd98-ef35-7952-a5c7-cfecda912674> . # Stronger defensibility during audits and after incidents
 
-result:shared-understanding-of-security-priorities-and-decision-criteria a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-74c0-9c49-016c314ec694> a outcome:Outcome ;
     rdfs:label "Shared understanding of security priorities and decision criteria"@en .
 
-result:consistent-policies-and-standards-across-products-and-teams a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7687-8211-78e7ed3dcb6e> a outcome:Outcome ;
     rdfs:label "Consistent policies and standards across products and teams"@en .
 
-result:reduced-friction-from-unclear-or-conflicting-guidance a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-70e5-bdfe-69719ca24182> a outcome:Outcome ;
     rdfs:label "Reduced friction from unclear or conflicting guidance"@en .
 
-result:faster-approvals-through-well-defined-exception-pathways a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7eda-b7a1-84cd561bfcf7> a outcome:Outcome ;
     rdfs:label "Faster approvals through well-defined exception pathways"@en .
 
-result:stronger-defensibility-during-audits-and-after-incidents a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7952-a5c7-cfecda912674> a outcome:Outcome ;
     rdfs:label "Stronger defensibility during audits and after incidents"@en .

@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/service-restoration/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:service-restoration a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-70a0-bd3c-30c0b0af2461> a use-case:UseCase ;
     annotation:slug "service-restoration" ;
     rdfs:label "Service Restoration"@en ;
     rdfs:comment "Restore critical services safely and in the right order after incidents, balancing speed with integrity, customer impact, and regulatory expectations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:recover ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7af9-b91e-e4fba9de4f0f> ; # Recover (Cybersecurity Recovery)
     outcome:hasOutcome
-        result:faster-return-of-critical-customer-facing-and-revenue-generating-services ,
-        result:reduced-risk-of-restoring-compromised-systems ,
-        result:clear-recovery-priorities-aligned-to-business-impact ,
-        result:improved-confidence-through-validation-and-documented-decisions .
+        <urn:uuid:01a2cd98-ef35-7ea1-bca6-c6e2979c7d62> , # Faster return of critical customer-facing and revenue-generating services
+        <urn:uuid:01a2cd98-ef35-7e0a-9cd0-5d2f519159e1> , # Reduced risk of restoring compromised systems
+        <urn:uuid:01a2cd98-ef35-7622-8454-be3f7f042f8b> , # Clear recovery priorities aligned to business impact
+        <urn:uuid:01a2cd98-ef35-7952-832b-bcb635cba45a> . # Improved confidence through validation and documented decisions
 
-result:faster-return-of-critical-customer-facing-and-revenue-generating-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7ea1-bca6-c6e2979c7d62> a outcome:Outcome ;
     rdfs:label "Faster return of critical customer-facing and revenue-generating services"@en .
 
-result:reduced-risk-of-restoring-compromised-systems a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7e0a-9cd0-5d2f519159e1> a outcome:Outcome ;
     rdfs:label "Reduced risk of restoring compromised systems"@en .
 
-result:clear-recovery-priorities-aligned-to-business-impact a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7622-8454-be3f7f042f8b> a outcome:Outcome ;
     rdfs:label "Clear recovery priorities aligned to business impact"@en .
 
-result:improved-confidence-through-validation-and-documented-decisions a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7952-832b-bcb635cba45a> a outcome:Outcome ;
     rdfs:label "Improved confidence through validation and documented decisions"@en .

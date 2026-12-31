@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,49 +8,48 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/screen-a-customer> a story:Story ;
+<urn:uuid:01a2cd98-ef30-70ed-a828-c36e21445d38> a story:Story ;
     annotation:slug "screen-a-customer" ;
     rdfs:label "Screen a customer against the sanctions lists"@en ;
     rdfs:comment "A listing with the same name counts. Whether the date of birth agrees too tells a real match from a namesake."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:sanctions ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7e23-85b9-013b3bfb7325> ; # Sanctions
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/sanctions/operational-efficiency> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-7760-b119-3ecce400a4b4> ; # Operational efficiency
             outcome:soThat "we lose less time on people who only share a name with someone on a list"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:watch-list ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:listed-name ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:match-basis ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7b40-91e2-99645e1b5a24> ] , # Watch list
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7f45-9dc4-6239f45395db> ] , # Listed name
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-78af-abbb-3718b0bb5edf> ] ; # Match basis
     story:implementedBy <https://ekgf.org/catalog/id/story/screen-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Name and date of birth agree"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1006" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:watch-list ; sbe:value "Example list A" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:listed-name ; sbe:value "Casimir Oddlestone" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:match-basis ; sbe:value "Name and date of birth" ] ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7b40-91e2-99645e1b5a24> ; sbe:value "Example list A" ] ; # Watch list
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7f45-9dc4-6239f45395db> ; sbe:value "Casimir Oddlestone" ] ; # Listed name
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-78af-abbb-3718b0bb5edf> ; sbe:value "Name and date of birth" ] ] ] , # Match basis
         [ a sbe:Scenario ;
             rdfs:label "A namesake was born on another day"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1003" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:watch-list ; sbe:value "Example list A" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:listed-name ; sbe:value "Tobias Marrowdale" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:match-basis ; sbe:value "Name only, another date of birth" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7b40-91e2-99645e1b5a24> ; sbe:value "Example list A" ] ; # Watch list
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7f45-9dc4-6239f45395db> ; sbe:value "Tobias Marrowdale" ] ; # Listed name
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-78af-abbb-3718b0bb5edf> ; sbe:value "Name only, another date of birth" ] ] ] . # Match basis
 
 <https://ekgf.org/catalog/id/story/screen-a-customer/sparql> a sparql:SELECT ;
     rdfs:label "Screen a customer against the sanctions lists, in SPARQL"@en ;

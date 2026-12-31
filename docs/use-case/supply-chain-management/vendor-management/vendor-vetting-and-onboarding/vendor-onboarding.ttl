@@ -1,11 +1,10 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:vendor-onboarding a use-case:UseCase ;
+<urn:uuid:01a2cd98-ef2d-7c88-a0bf-e4f7effc074e> a use-case:UseCase ;
     annotation:slug "vendor-onboarding" ;
     rdfs:label "Vendor Onboarding"@en ;
     rdfs:comment "Vendor onboarding is the process of integrating new suppliers into an organization's systems and processes, ensuring compliance documentation is collected, contracts are established, and appropriate access is provisioned. This use case addresses the complexity of coordinating onboarding across multiple departments and systems while maintaining data quality and regulatory compliance."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:vendor-vetting-and-onboarding .
+    use-case:partOf <urn:uuid:01a2cd98-ef2d-72a5-9963-c491a9069ff6> . # Vendor Vetting & Onboarding

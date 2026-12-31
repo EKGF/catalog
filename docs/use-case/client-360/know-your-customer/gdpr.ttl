@@ -1,60 +1,58 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/gdpr/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:gdpr a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7539-abc9-8e224904e78f> a use-case:UseCase ;
     annotation:slug "gdpr" ;
     rdfs:label "GDPR"@en ;
     rdfs:comment "GDPR compliance ensures organizations meet European data protection requirements including data subject rights (access, rectification, erasure, portability), consent management, data minimization, and the right to be forgotten. This use case addresses managing fragmented customer data across systems, tracking complete data lifecycles from lead to customer, integrating data from all touchpoints and systems, maintaining audit trails, and enabling data discovery while respecting privacy rights and maintaining necessary compliance records."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:know-your-customer ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
     outcome:hasOutcome
-        result:regulatory-compliance ,
-        result:customer-trust ,
-        result:operational-efficiency ,
-        result:risk-mitigation ,
-        result:data-quality ,
-        result:customer-insights ,
-        result:competitive-advantage .
+        <urn:uuid:01a2cd98-ef35-7297-94f4-0da782a82bef> , # Regulatory compliance
+        <urn:uuid:01a2cd98-ef35-77ae-b7a2-9b420dac129b> , # Customer trust
+        <urn:uuid:01a2cd98-ef35-7bd5-96da-e60ca104b605> , # Operational efficiency
+        <urn:uuid:01a2cd98-ef35-76e1-9288-75a448314f32> , # Risk mitigation
+        <urn:uuid:01a2cd98-ef35-7348-8c4c-59fb410613f1> , # Data quality
+        <urn:uuid:01a2cd98-ef35-7500-a3fb-2cf1f2171ab1> , # Customer insights
+        <urn:uuid:01a2cd98-ef35-7981-8fe2-811b01026a76> . # Competitive advantage
 
-result:regulatory-compliance a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7297-94f4-0da782a82bef> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Regulatory compliance"@en ;
     rdfs:comment "It would make any organization compliant with GDPR for instance"@en .
 
-result:customer-trust a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-77ae-b7a2-9b420dac129b> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Customer trust"@en ;
     rdfs:comment "Demonstrate commitment to data protection and privacy"@en .
 
-result:operational-efficiency a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7bd5-96da-e60ca104b605> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Operational efficiency"@en ;
     rdfs:comment "Centralized data management reduces complexity and improves data quality"@en .
 
-result:risk-mitigation a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-76e1-9288-75a448314f32> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Risk mitigation"@en ;
     rdfs:comment "Avoid GDPR fines and penalties through effective compliance"@en .
 
-result:data-quality a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7348-8c4c-59fb410613f1> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Data quality"@en ;
     rdfs:comment "Improved data quality through unified data management"@en .
 
-result:customer-insights a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7500-a3fb-2cf1f2171ab1> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Customer insights"@en ;
     rdfs:comment "Better understanding of customers through holistic data view"@en .
 
-result:competitive-advantage a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7981-8fe2-811b01026a76> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Competitive advantage"@en ;
     rdfs:comment "GDPR compliance as a differentiator in the market"@en .

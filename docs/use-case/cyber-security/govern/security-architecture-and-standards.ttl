@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/security-architecture-and-standards/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:security-architecture-and-standards a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7edd-938b-997b98926c09> a use-case:UseCase ;
     annotation:slug "security-architecture-and-standards" ;
     rdfs:label "Security Architecture & Standards"@en ;
     rdfs:comment "Provide security architecture guidance and reusable standards so product teams can design solutions that meet security requirements without re-litigating decisions for every project."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:govern ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-70b2-8def-8041a9174ff2> ; # Govern (Cybersecurity Governance)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:faster-delivery-through-pre-approved-security-patterns ,
-        result:reduced-architectural-risk-and-fewer-late-stage-security-surprises ,
-        result:consistent-controls-across-services-and-environments ,
-        result:clear-exception-handling-with-compensating-controls .
+        <urn:uuid:01a2cd98-ef35-700d-a841-85ee76a0f67a> , # Faster delivery through pre-approved security patterns
+        <urn:uuid:01a2cd98-ef35-7a11-aa97-742ef6542d88> , # Reduced architectural risk and fewer late-stage security surprises
+        <urn:uuid:01a2cd98-ef35-7d4b-8102-7337033a91cc> , # Consistent controls across services and environments
+        <urn:uuid:01a2cd98-ef35-798f-9137-f4020dacea51> . # Clear exception handling with compensating controls
 
-result:faster-delivery-through-pre-approved-security-patterns a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-700d-a841-85ee76a0f67a> a outcome:Outcome ;
     rdfs:label "Faster delivery through pre-approved security patterns"@en .
 
-result:reduced-architectural-risk-and-fewer-late-stage-security-surprises a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7a11-aa97-742ef6542d88> a outcome:Outcome ;
     rdfs:label "Reduced architectural risk and fewer late-stage security surprises"@en .
 
-result:consistent-controls-across-services-and-environments a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7d4b-8102-7337033a91cc> a outcome:Outcome ;
     rdfs:label "Consistent controls across services and environments"@en .
 
-result:clear-exception-handling-with-compensating-controls a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-798f-9137-f4020dacea51> a outcome:Outcome ;
     rdfs:label "Clear exception handling with compensating controls"@en .

@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,47 +8,46 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ekgf.org/catalog/id/story/list-customers-due-for-review> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7ed0-bb46-767c28f0a0e2> a story:Story ;
     annotation:slug "list-customers-due-for-review" ;
     rdfs:label "List the customers due for review"@en ;
     rdfs:comment "Reviews that are overdue on the given date are included."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:know-your-customer ;
-    story:playedBy who:compliance-officer ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76aa-a1ed-9b1109c1eda0> ; # Compliance officer
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/know-your-customer/regulatory-compliance> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-74d7-b433-e585588243e5> ; # Regulatory compliance
             outcome:soThat "we review every customer on time"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; story:isMandatory true ] ; # As-of date
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:customer-number ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:customer-name ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:country ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:review-due-date ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ] , # Customer number
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> ] , # Customer name
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-78bb-9c60-dba9948bde8a> ] , # Country
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-71bb-be76-f925edc61119> ] ; # Review due date
     story:implementedBy <https://ekgf.org/catalog/id/story/list-customers-due-for-review/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two reviews are due by the end of May; the others are later"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2026-05-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; sbe:value "2026-05-31"^^xsd:date ] ] ; # As-of date
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-name ; sbe:value "Orla Fennimore-Quill" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:country ; sbe:value "Kelmoria" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:review-due-date ; sbe:value "2026-04-30"^^xsd:date ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1001" ] ; # Customer number
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> ; sbe:value "Orla Fennimore-Quill" ] ; # Customer name
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-78bb-9c60-dba9948bde8a> ; sbe:value "Kelmoria" ] ; # Country
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71bb-be76-f925edc61119> ; sbe:value "2026-04-30"^^xsd:date ] ] , # Review due date
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1004" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-name ; sbe:value "Ysolde Tarnwick" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:country ; sbe:value "Kelmoria" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:review-due-date ; sbe:value "2026-05-31"^^xsd:date ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1004" ] ; # Customer number
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> ; sbe:value "Ysolde Tarnwick" ] ; # Customer name
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-78bb-9c60-dba9948bde8a> ; sbe:value "Kelmoria" ] ; # Country
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71bb-be76-f925edc61119> ; sbe:value "2026-05-31"^^xsd:date ] ] ] . # Review due date
 
 <https://ekgf.org/catalog/id/story/list-customers-due-for-review/sparql> a sparql:SELECT ;
     rdfs:label "List the customers due for review, in SPARQL"@en ;

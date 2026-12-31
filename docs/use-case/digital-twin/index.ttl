@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/digital-twin/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:digital-twin a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7753-a0bb-26bcfa5792ee> a use-case:UseCase ;
     annotation:slug "digital-twin" ;
     rdfs:label "Digital Twin of Technology and Data Landscape"@en ;
     rdfs:comment "Digital twin of technology and data landscape creates a comprehensive digital representation of an organization's complete technology estate including systems, applications, infrastructure, data flows, dependencies, business processes, security, compliance, costs, and performance. This use case addresses lack of visibility into the technology estate, understanding dependencies between systems, impact analysis for changes and migrations, optimizing technology costs and performance, risk assessment and compliance monitoring, and enabling strategic planning through comprehensive understanding built from reusable, composable components."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapabilityArea ;
     outcome:hasOutcome
-        result:clear-ownership-and-criticality-for-systems-and-services ,
-        result:faster-and-more-reliable-impact-analysis-for-changes-and-incidents ,
-        result:reduced-technology-cost-through-rationalization-and-optimization-decisions ,
-        result:improved-risk-and-compliance-visibility-with-traceable-evidence ,
-        result:better-prioritization-of-modernization-and-resilience-investments .
+        <urn:uuid:01a2cd98-ef35-7855-aaed-65d5c7d66bf5> , # Clear ownership and criticality for systems and services
+        <urn:uuid:01a2cd98-ef35-7e42-a027-61497b761885> , # Faster and more reliable impact analysis for changes and incidents
+        <urn:uuid:01a2cd98-ef35-705f-a949-e00be76ac898> , # Reduced technology cost through rationalization and optimization decisions
+        <urn:uuid:01a2cd98-ef35-7630-b3ab-6eddcaa9087b> , # Improved risk and compliance visibility with traceable evidence
+        <urn:uuid:01a2cd98-ef35-7413-af8d-ffb69bdf9935> . # Better prioritization of modernization and resilience investments
 
-result:clear-ownership-and-criticality-for-systems-and-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7855-aaed-65d5c7d66bf5> a outcome:Outcome ;
     rdfs:label "Clear ownership and criticality for systems and services"@en .
 
-result:faster-and-more-reliable-impact-analysis-for-changes-and-incidents a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7e42-a027-61497b761885> a outcome:Outcome ;
     rdfs:label "Faster and more reliable impact analysis for changes and incidents"@en .
 
-result:reduced-technology-cost-through-rationalization-and-optimization-decisions a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-705f-a949-e00be76ac898> a outcome:Outcome ;
     rdfs:label "Reduced technology cost through rationalization and optimization decisions"@en .
 
-result:improved-risk-and-compliance-visibility-with-traceable-evidence a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7630-b3ab-6eddcaa9087b> a outcome:Outcome ;
     rdfs:label "Improved risk and compliance visibility with traceable evidence"@en .
 
-result:better-prioritization-of-modernization-and-resilience-investments a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7413-af8d-ffb69bdf9935> a outcome:Outcome ;
     rdfs:label "Better prioritization of modernization and resilience investments"@en .

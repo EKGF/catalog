@@ -1,12 +1,11 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:addresses a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef3-7b5c-8a87-266418267cd7> a use-case:UseCase ;
     annotation:slug "addresses" ;
     rdfs:label "Addresses"@en ;
     rdfs:comment "Address management from the Client 360/KYC perspective focuses on customer identity verification and risk assessment, handling diverse address formats across countries, managing multiple address types (residential, business, mailing), validating address authenticity, tracking address changes over time, and using addresses for geographic risk assessment and sanctions screening while maintaining compliance with privacy regulations."@en ;
-    use-case:usedIn id:know-your-customer ;
+    use-case:usedIn <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:core-record-management .
+    use-case:partOf <urn:uuid:01a2cd98-eef8-70d8-8b14-c93c4d3745e6> . # Core Record Management

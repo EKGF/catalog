@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/data-protection/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:data-protection a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7b1f-9016-9d1c3c39c1cc> a use-case:UseCase ;
     annotation:slug "data-protection" ;
     rdfs:label "Data Protection"@en ;
     rdfs:comment "Protect sensitive data across its lifecycle by applying appropriate handling rules, access controls, encryption, and loss-prevention measures aligned to obligations and business risk."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:protect ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:data-privacy-governance ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-77ef-95e2-ca6116f827c8> ; # Protect (Cybersecurity Controls)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7b8d-9d82-1e0a14312cad> ; # Data Privacy & Governance
     outcome:hasOutcome
-        result:reduced-likelihood-and-impact-of-data-breaches ,
-        result:improved-compliance-with-privacy-and-sector-regulations ,
-        result:clear-handling-rules-for-sensitive-data-and-regulated-records ,
-        result:better-detection-and-containment-of-data-exfiltration-attempts .
+        <urn:uuid:01a2cd98-ef34-79ee-8ff8-9e5e5c0cb981> , # Reduced likelihood and impact of data breaches
+        <urn:uuid:01a2cd98-ef34-7167-b988-16b780639694> , # Improved compliance with privacy and sector regulations
+        <urn:uuid:01a2cd98-ef34-7e80-b4a3-2417ab2cc334> , # Clear handling rules for sensitive data and regulated records
+        <urn:uuid:01a2cd98-ef34-7599-9cfd-e988c9ce4da7> . # Better detection and containment of data exfiltration attempts
 
-result:reduced-likelihood-and-impact-of-data-breaches a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-79ee-8ff8-9e5e5c0cb981> a outcome:Outcome ;
     rdfs:label "Reduced likelihood and impact of data breaches"@en .
 
-result:improved-compliance-with-privacy-and-sector-regulations a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7167-b988-16b780639694> a outcome:Outcome ;
     rdfs:label "Improved compliance with privacy and sector regulations"@en .
 
-result:clear-handling-rules-for-sensitive-data-and-regulated-records a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7e80-b4a3-2417ab2cc334> a outcome:Outcome ;
     rdfs:label "Clear handling rules for sensitive data and regulated records"@en .
 
-result:better-detection-and-containment-of-data-exfiltration-attempts a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7599-9cfd-e988c9ce4da7> a outcome:Outcome ;
     rdfs:label "Better detection and containment of data exfiltration attempts"@en .

@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,39 +8,38 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies> a story:Story ;
+<urn:uuid:01a2cd98-ef30-79a0-9195-8e24bf0daabe> a story:Story ;
     annotation:slug "find-money-that-goes-to-own-companies" ;
     rdfs:label "Find money that goes to own companies"@en ;
     rdfs:comment "Companies that the customer owns through other companies count too."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:high-net-worth-individuals ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7cd3-b358-62635e345f81> ; # High Net Worth Individuals
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/high-net-worth-individuals/network-insights> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-77f4-9cb8-3871985503cc> ; # Network insights
             outcome:soThat "we understand how customers and their companies are connected by money"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:connected-company ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:payment-count ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:total-paid ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70d6-b5bf-726aef85c514> ] , # Connected company
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ] , # Number of payments
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ] ; # Total paid
     story:implementedBy <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two payments go to the customer's own company; a purchase in a shop is left out"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1001" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:connected-company ; sbe:value "Larkspur Freight" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 2 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 175000 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70d6-b5bf-726aef85c514> ; sbe:value "Larkspur Freight" ] ; # Connected company
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ; sbe:value 2 ] ; # Number of payments
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ; sbe:value 175000 ] ] ] . # Total paid
 
 <https://ekgf.org/catalog/id/story/find-money-that-goes-to-own-companies/sparql> a sparql:SELECT ;
     rdfs:label "Find money that goes to own companies, in SPARQL"@en ;

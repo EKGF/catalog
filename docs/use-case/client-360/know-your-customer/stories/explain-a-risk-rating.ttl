@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,43 +8,42 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/explain-a-risk-rating> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7b6b-9539-c2c5fbdc58bc> a story:Story ;
     annotation:slug "explain-a-risk-rating" ;
     rdfs:label "Explain a risk rating"@en ;
     rdfs:comment "Each risk factor of the customer has points, and together they make the rating."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:customer-risk-management ;
-    story:playedBy who:compliance-officer ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-78ca-833d-c21d83036aa7> ; # Risk Management
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76aa-a1ed-9b1109c1eda0> ; # Compliance officer
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/customer-risk-management/regulatory-compliance> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef34-7b90-bc41-057c819d0b73> ; # Regulatory compliance
             outcome:soThat "we can justify the rating to a regulator"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:risk-factor ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:risk-points ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7a35-b493-511410b8b1e7> ] , # Risk factor
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ] ; # Risk points
     story:implementedBy <https://ekgf.org/catalog/id/story/explain-a-risk-rating/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Three factors make up the rating"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1006" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Name on a watch list" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 50 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7a35-b493-511410b8b1e7> ; sbe:value "Name on a watch list" ] ; # Risk factor
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ; sbe:value 50 ] ] , # Risk points
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Financial crime record" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 25 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7a35-b493-511410b8b1e7> ; sbe:value "Financial crime record" ] ; # Risk factor
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ; sbe:value 25 ] ] , # Risk points
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-factor ; sbe:value "Customer for less than a year" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 10 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7a35-b493-511410b8b1e7> ; sbe:value "Customer for less than a year" ] ; # Risk factor
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ; sbe:value 10 ] ] ] . # Risk points
 
 <https://ekgf.org/catalog/id/story/explain-a-risk-rating/sparql> a sparql:SELECT ;
     rdfs:label "Explain a risk rating, in SPARQL"@en ;
