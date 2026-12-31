@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,39 +8,38 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7244-ab03-847897307962> a story:Story ;
     annotation:slug "compare-the-invoice-with-the-goods" ;
     rdfs:label "Compare the invoice with the goods"@en ;
     rdfs:comment "The goods are worth what was declared to customs. A deal stands out when its invoice is more than a given number of times that value."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:transaction-based-aml ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-ef2d-7743-99ad-1a58a879a91a> ; # Transaction / Finance based AML
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/transaction-based-aml/cross-silo-insights> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef36-7141-8392-7ff0290dcb89> ; # Cross-silo insights
             outcome:soThat "we notice overpriced trade that bank data alone does not show"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:times-customs-value ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7097-9ac5-819efb6b3959> ; story:isMandatory true ] ; # Times the customs value
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:trade-reference ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:invoice-amount ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:customs-value ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-77e4-aaac-27360528a9c6> ] , # Trade reference
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-74d4-81ad-e7c06868cd2d> ] , # Invoice amount
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-77f6-8b52-2c3c4596b11b> ] ; # Customs value
     story:implementedBy <https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "An invoice of two and a half times the customs value"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:times-customs-value ; sbe:value 2 ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7097-9ac5-819efb6b3959> ; sbe:value 2 ] ] ; # Times the customs value
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:trade-reference ; sbe:value "TR-501" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:invoice-amount ; sbe:value 80000 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:customs-value ; sbe:value 32000 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77e4-aaac-27360528a9c6> ; sbe:value "TR-501" ] ; # Trade reference
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-74d4-81ad-e7c06868cd2d> ; sbe:value 80000 ] ; # Invoice amount
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77f6-8b52-2c3c4596b11b> ; sbe:value 32000 ] ] ] . # Customs value
 
 <https://ekgf.org/catalog/id/story/compare-the-invoice-with-the-goods/sparql> a sparql:SELECT ;
     rdfs:label "Compare the invoice with the goods, in SPARQL"@en ;

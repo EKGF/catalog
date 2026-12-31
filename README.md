@@ -28,9 +28,15 @@ case with a directory of its own calls them `index.ttl` and
   names its one parent, and `usedIn` the use cases elsewhere in the
   tree that use it.
 - The Markdown file holds the text of its page.
-- Its IRI is `https://ekgf.org/catalog/id/use-case/` followed by its
-  slug, which is unique in the Catalog. The IRI stays the same when
-  the use case moves in the tree.
+- Its identifier is an [EKGID][ekgid]: a UUID URN of version 7 in
+  lower case, such as
+  `<urn:uuid:01942b6e-7c1a-7f3e-9b52-4d8e6a10c3f7>`. Create it once,
+  for example with `uuidgen -7`, and never calculate it from a name.
+  It stays the same when the use case moves in the tree or gets
+  another label or slug. A comment with the label after a reference
+  keeps the file readable:
+  `use-case:partOf <urn:uuid:…> ; # Client 360`.
+- Its slug is unique in the Catalog and gives the page its address.
 
 Its page is at `https://ekgf.org/catalog/uc/<stereotype>/<slug>/`.
 
@@ -43,8 +49,11 @@ such as `/catalog/outcome/<stereotype>/<outcome>/` and
 
 The Turtle file also states the outcomes of the use case with
 `outcome:hasOutcome`. They have a part of the page to themselves, so
-the Markdown file does not repeat them. The IRI of an outcome is
-`https://ekgf.org/catalog/id/outcome/<use case>/<outcome>`.
+the Markdown file does not repeat them.
+
+Outcomes, stories, personas and data elements are identified by an
+EKGID as well. The implementation of a story is not: its IRI is
+`https://ekgf.org/catalog/id/story/<story>/sparql`.
 
 ### Stories
 
@@ -90,3 +99,6 @@ make check-stories
 
 A query starts its pattern with a line `WHERE {`, and the check binds
 the inputs of the story there.
+
+[ekgid]:
+  https://github.com/EKGF/ekg-ontologies/blob/main/docs/ekgid.md

@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/threat-hunting/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:threat-hunting a use-case:UseCase ;
+<urn:uuid:01a2cd98-ef2d-7dd7-b6eb-7b1df8e07e4f> a use-case:UseCase ;
     annotation:slug "threat-hunting" ;
     rdfs:label "Threat Hunting"@en ;
     rdfs:comment "Proactively search for signs of compromise and control weaknesses that automated monitoring may miss, focusing hunts on the highest-impact business scenarios."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7cdb-a778-4a9b3be5b475> ; # Detect (Cybersecurity Monitoring)
     outcome:hasOutcome
-        result:earlier-discovery-of-stealthy-threats-and-control-gaps ,
-        result:improved-detection-content-based-on-real-findings ,
-        result:better-understanding-of-attacker-paths-and-business-impact ,
-        result:stronger-preparedness-through-repeatable-hunt-playbooks .
+        <urn:uuid:01a2cd98-ef35-76e8-ae9e-801841207452> , # Earlier discovery of stealthy threats and control gaps
+        <urn:uuid:01a2cd98-ef35-707a-87dc-d9156147bc7f> , # Improved detection content based on real findings
+        <urn:uuid:01a2cd98-ef35-7dba-a53a-aa180a87a2e5> , # Better understanding of attacker paths and business impact
+        <urn:uuid:01a2cd98-ef35-74d3-ab11-55b44f3e984c> . # Stronger preparedness through repeatable hunt playbooks
 
-result:earlier-discovery-of-stealthy-threats-and-control-gaps a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-76e8-ae9e-801841207452> a outcome:Outcome ;
     rdfs:label "Earlier discovery of stealthy threats and control gaps"@en .
 
-result:improved-detection-content-based-on-real-findings a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-707a-87dc-d9156147bc7f> a outcome:Outcome ;
     rdfs:label "Improved detection content based on real findings"@en .
 
-result:better-understanding-of-attacker-paths-and-business-impact a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7dba-a53a-aa180a87a2e5> a outcome:Outcome ;
     rdfs:label "Better understanding of attacker paths and business impact"@en .
 
-result:stronger-preparedness-through-repeatable-hunt-playbooks a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-74d3-ab11-55b44f3e984c> a outcome:Outcome ;
     rdfs:label "Stronger preparedness through repeatable hunt playbooks"@en .

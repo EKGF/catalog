@@ -1,32 +1,30 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/dependency-and-relationship-mapping/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:dependency-and-relationship-mapping a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7c97-a42e-d9eeee8f2c29> a use-case:UseCase ;
     annotation:slug "dependency-and-relationship-mapping" ;
     rdfs:label "Dependency & Relationship Mapping"@en ;
     rdfs:comment "Map dependencies across systems, services, data, and suppliers so the business understands blast radius, change impact, and concentration risk across critical paths."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:digital-twin ;
-    use-case:usedIn id:threat-modeling-and-scenarios ,
-        id:investigation-and-forensics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7753-a0bb-26bcfa5792ee> ; # Digital Twin of Technology and Data Landscape
+    use-case:usedIn <urn:uuid:01a2cd98-ef2d-7b50-b784-25270f1fb61c> , # Threat Modeling & Scenario Mapping
+        <urn:uuid:01a2cd98-eef8-7381-b353-bcedddae89e7> ; # Investigation & Forensics
     outcome:hasOutcome
-        result:faster-more-accurate-change-impact-analysis ,
-        result:reduced-outage-and-incident-impact-through-clearer-blast-radius-awareness ,
-        result:better-prioritization-of-resilience-investments-for-critical-dependency-chains ,
-        result:improved-supplier-concentration-risk-visibility .
+        <urn:uuid:01a2cd98-ef34-7811-be7c-9b5a6cb2e69d> , # Faster, more accurate change impact analysis
+        <urn:uuid:01a2cd98-ef34-7d5a-8847-7f140e13abcf> , # Reduced outage and incident impact through clearer blast radius awareness
+        <urn:uuid:01a2cd98-ef34-79cb-bf38-4272b2a5499d> , # Better prioritization of resilience investments for critical dependency chains
+        <urn:uuid:01a2cd98-ef34-7cf9-9fbc-014c382e6a84> . # Improved supplier concentration risk visibility
 
-result:faster-more-accurate-change-impact-analysis a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7811-be7c-9b5a6cb2e69d> a outcome:Outcome ;
     rdfs:label "Faster, more accurate change impact analysis"@en .
 
-result:reduced-outage-and-incident-impact-through-clearer-blast-radius-awareness a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7d5a-8847-7f140e13abcf> a outcome:Outcome ;
     rdfs:label "Reduced outage and incident impact through clearer blast radius awareness"@en .
 
-result:better-prioritization-of-resilience-investments-for-critical-dependency-chains a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-79cb-bf38-4272b2a5499d> a outcome:Outcome ;
     rdfs:label "Better prioritization of resilience investments for critical dependency chains"@en .
 
-result:improved-supplier-concentration-risk-visibility a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7cf9-9fbc-014c382e6a84> a outcome:Outcome ;
     rdfs:label "Improved supplier concentration risk visibility"@en .

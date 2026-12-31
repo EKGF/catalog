@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/ot-ics/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:ot-ics a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> a use-case:UseCase ;
     annotation:slug "ot-ics" ;
     rdfs:label "OT/ICS Security Context"@en ;
     rdfs:comment "Apply cybersecurity capabilities to operational technology by prioritizing safety and uptime, managing legacy constraints, and controlling connectivity between IT and OT environments."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:contexts ;
+    use-case:partOf <urn:uuid:01a2cd98-eef7-7008-81fa-c29b1a535739> ; # Contexts
     outcome:hasOutcome
-        result:reduced-risk-of-operational-disruption-and-safety-incidents ,
-        result:better-visibility-of-ot-assets-connectivity-and-exposure ,
-        result:more-realistic-security-controls-aligned-to-ot-constraints ,
-        result:clear-decision-making-for-it-ot-boundary-changes-and-exceptions .
+        <urn:uuid:01a2cd98-ef35-72bf-8be0-5a6fd604b143> , # Reduced risk of operational disruption and safety incidents
+        <urn:uuid:01a2cd98-ef35-746e-b1d5-8b01e18774d7> , # Better visibility of OT assets, connectivity, and exposure
+        <urn:uuid:01a2cd98-ef35-71c2-b2fe-a4e5e0c8117a> , # More realistic security controls aligned to OT constraints
+        <urn:uuid:01a2cd98-ef35-7b95-984f-0af49196d33f> . # Clear decision-making for IT/OT boundary changes and exceptions
 
-result:reduced-risk-of-operational-disruption-and-safety-incidents a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-72bf-8be0-5a6fd604b143> a outcome:Outcome ;
     rdfs:label "Reduced risk of operational disruption and safety incidents"@en .
 
-result:better-visibility-of-ot-assets-connectivity-and-exposure a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-746e-b1d5-8b01e18774d7> a outcome:Outcome ;
     rdfs:label "Better visibility of OT assets, connectivity, and exposure"@en .
 
-result:more-realistic-security-controls-aligned-to-ot-constraints a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-71c2-b2fe-a4e5e0c8117a> a outcome:Outcome ;
     rdfs:label "More realistic security controls aligned to OT constraints"@en .
 
-result:clear-decision-making-for-it-ot-boundary-changes-and-exceptions a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7b95-984f-0af49196d33f> a outcome:Outcome ;
     rdfs:label "Clear decision-making for IT/OT boundary changes and exceptions"@en .

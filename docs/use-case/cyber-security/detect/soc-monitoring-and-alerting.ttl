@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/soc-monitoring-and-alerting/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:soc-monitoring-and-alerting a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-78ff-b013-86353a2681f9> a use-case:UseCase ;
     annotation:slug "soc-monitoring-and-alerting" ;
     rdfs:label "SOC Monitoring & Alerting"@en ;
     rdfs:comment "Operate security monitoring as a measurable service that turns telemetry into actionable alerts, cases, and decisions, aligned to business criticality and response expectations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7cdb-a778-4a9b3be5b475> ; # Detect (Cybersecurity Monitoring)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:lower-mean-time-to-detect-for-critical-threats ,
-        result:reduced-alert-noise-and-improved-analyst-productivity ,
-        result:consistent-triage-and-escalation-aligned-to-business-impact ,
-        result:better-reporting-on-detection-coverage-and-operational-performance .
+        <urn:uuid:01a2cd98-ef35-774f-bcce-3e842a3597e9> , # Lower mean-time-to-detect (MTTD) for critical threats
+        <urn:uuid:01a2cd98-ef35-7d5a-9593-dcf2cd70f2e7> , # Reduced alert noise and improved analyst productivity
+        <urn:uuid:01a2cd98-ef35-7b8d-90ff-5814c1b2a402> , # Consistent triage and escalation aligned to business impact
+        <urn:uuid:01a2cd98-ef35-7bee-bf96-e0bc8fee0af9> . # Better reporting on detection coverage and operational performance
 
-result:lower-mean-time-to-detect-for-critical-threats a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-774f-bcce-3e842a3597e9> a outcome:Outcome ;
     rdfs:label "Lower mean-time-to-detect (MTTD) for critical threats"@en .
 
-result:reduced-alert-noise-and-improved-analyst-productivity a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7d5a-9593-dcf2cd70f2e7> a outcome:Outcome ;
     rdfs:label "Reduced alert noise and improved analyst productivity"@en .
 
-result:consistent-triage-and-escalation-aligned-to-business-impact a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7b8d-90ff-5814c1b2a402> a outcome:Outcome ;
     rdfs:label "Consistent triage and escalation aligned to business impact"@en .
 
-result:better-reporting-on-detection-coverage-and-operational-performance a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7bee-bf96-e0bc8fee0af9> a outcome:Outcome ;
     rdfs:label "Better reporting on detection coverage and operational performance"@en .

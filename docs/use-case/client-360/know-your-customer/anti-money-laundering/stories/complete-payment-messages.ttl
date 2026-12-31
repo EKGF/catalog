@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,25 +8,24 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/complete-payment-messages> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7dc8-87c2-00ac491be8fa> a story:Story ;
     annotation:slug "complete-payment-messages" ;
     rdfs:label "Complete the payment messages without a payer name"@en ;
     rdfs:comment "The name comes from the account in the message, when the bank knows who holds that account."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:correspondent-based-aml ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-786e-a468-30d69952a917> ; # Correspondent-based AML
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/correspondent-based-aml/data-quality-improvement> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef34-751d-8b0e-5d54d73cacd4> ; # Data quality improvement
             outcome:soThat "we know who is behind more of the payments we handle"@en ] ;
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:message-reference ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:account-number ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:account-holder ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7a6b-9c4c-0f103ce1c79c> ] , # Message reference
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70d9-820b-e89b69a1a5e4> ] , # Account number
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7e89-aed5-4d6b9e3509e0> ] ; # Account holder
     story:implementedBy <https://ekgf.org/catalog/id/story/complete-payment-messages/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -37,9 +34,9 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:message-reference ; sbe:value "MSG-7001" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:account-number ; sbe:value "KM-20-4471" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:account-holder ; sbe:value "Quillhaven Marine" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7a6b-9c4c-0f103ce1c79c> ; sbe:value "MSG-7001" ] ; # Message reference
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70d9-820b-e89b69a1a5e4> ; sbe:value "KM-20-4471" ] ; # Account number
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7e89-aed5-4d6b9e3509e0> ; sbe:value "Quillhaven Marine" ] ] ] . # Account holder
 
 <https://ekgf.org/catalog/id/story/complete-payment-messages/sparql> a sparql:SELECT ;
     rdfs:label "Complete the payment messages without a payer name, in SPARQL"@en ;

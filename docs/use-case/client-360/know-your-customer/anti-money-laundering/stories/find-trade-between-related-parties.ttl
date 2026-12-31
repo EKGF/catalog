@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,26 +8,25 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-trade-between-related-parties> a story:Story ;
+<urn:uuid:01a2cd98-ef30-73af-af05-91c86c2e1996> a story:Story ;
     annotation:slug "find-trade-between-related-parties" ;
     rdfs:label "Find trade between related parties"@en ;
     rdfs:comment "Two parties are related when the same owner is at the top of both."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:transaction-based-aml ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-ef2d-7743-99ad-1a58a879a91a> ; # Transaction / Finance based AML
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/transaction-based-aml/enhanced-detection> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef36-7206-a865-b127cc723a40> ; # Enhanced detection
             outcome:soThat "we take a second look at prices that related companies agree between themselves"@en ] ;
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:trade-reference ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:exporter ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:importer ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:controlling-party ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-77e4-aaac-27360528a9c6> ] , # Trade reference
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-750c-b509-4f92e04971b8> ] , # Exporter
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-71e6-8fa0-1dcc84287ded> ] , # Importer
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-72ec-a21d-b457f49056d9> ] ; # Controlling party
     story:implementedBy <https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
@@ -38,10 +35,10 @@
             sbe:when [ a sbe:StoryRequest ] ;
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:trade-reference ; sbe:value "TR-501" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:exporter ; sbe:value "Brindlewick Trading" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:importer ; sbe:value "Quillhaven Marine" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:controlling-party ; sbe:value "Zephyrin Coldwater" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77e4-aaac-27360528a9c6> ; sbe:value "TR-501" ] ; # Trade reference
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-750c-b509-4f92e04971b8> ; sbe:value "Brindlewick Trading" ] ; # Exporter
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71e6-8fa0-1dcc84287ded> ; sbe:value "Quillhaven Marine" ] ; # Importer
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-72ec-a21d-b457f49056d9> ; sbe:value "Zephyrin Coldwater" ] ] ] . # Controlling party
 
 <https://ekgf.org/catalog/id/story/find-trade-between-related-parties/sparql> a sparql:SELECT ;
     rdfs:label "Find trade between related parties, in SPARQL"@en ;

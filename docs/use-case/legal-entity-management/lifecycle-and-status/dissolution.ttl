@@ -1,11 +1,10 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:dissolution a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-7758-ba84-d9b17a871703> a use-case:UseCase ;
     annotation:slug "dissolution" ;
     rdfs:label "Dissolution"@en ;
     rdfs:comment "Dissolution manages the process of legally terminating entities, involving multiple steps, regulatory filings, creditor notifications, and asset distribution. This use case addresses modeling dissolution processes and requirements across jurisdictions, tracking dissolution timelines, deadlines, and milestones, linking dissolution to creditors, claims, and notifications, tracking asset distribution and final settlements, linking dissolution to regulatory requirements and filing obligations, understanding impact of dissolution on entity relationships, and supporting risk mitigation and regulatory compliance through comprehensive dissolution management."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:lifecycle-and-status .
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7e2e-9cbd-164710491c57> . # Lifecycle & Status

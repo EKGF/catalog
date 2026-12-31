@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/resilience-improvements/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:resilience-improvements a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-77d6-9020-3e7dbcd0191a> a use-case:UseCase ;
     annotation:slug "resilience-improvements" ;
     rdfs:label "Resilience Improvements"@en ;
     rdfs:comment "Strengthen resilience over time by turning incident learnings into targeted improvements to architecture, controls, processes, and operating practices for critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:recover ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7af9-b91e-e4fba9de4f0f> ; # Recover (Cybersecurity Recovery)
     outcome:hasOutcome
-        result:reduced-future-downtime-and-faster-recovery-for-critical-services ,
-        result:lower-risk-of-repeat-incidents-through-systemic-fixes ,
-        result:clear-prioritization-of-resilience-investments-by-business-impact ,
-        result:measurable-maturity-improvements-over-time .
+        <urn:uuid:01a2cd98-ef35-74c5-9b69-296a23cab20d> , # Reduced future downtime and faster recovery for critical services
+        <urn:uuid:01a2cd98-ef35-729e-81b2-db59e847b5a3> , # Lower risk of repeat incidents through systemic fixes
+        <urn:uuid:01a2cd98-ef35-7198-bea2-4245f05f7c82> , # Clear prioritization of resilience investments by business impact
+        <urn:uuid:01a2cd98-ef35-738a-b2d5-9e2a7e5a2071> . # Measurable maturity improvements over time
 
-result:reduced-future-downtime-and-faster-recovery-for-critical-services a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-74c5-9b69-296a23cab20d> a outcome:Outcome ;
     rdfs:label "Reduced future downtime and faster recovery for critical services"@en .
 
-result:lower-risk-of-repeat-incidents-through-systemic-fixes a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-729e-81b2-db59e847b5a3> a outcome:Outcome ;
     rdfs:label "Lower risk of repeat incidents through systemic fixes"@en .
 
-result:clear-prioritization-of-resilience-investments-by-business-impact a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7198-bea2-4245f05f7c82> a outcome:Outcome ;
     rdfs:label "Clear prioritization of resilience investments by business impact"@en .
 
-result:measurable-maturity-improvements-over-time a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-738a-b2d5-9e2a7e5a2071> a outcome:Outcome ;
     rdfs:label "Measurable maturity improvements over time"@en .

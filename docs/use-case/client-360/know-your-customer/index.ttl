@@ -1,55 +1,53 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/know-your-customer/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:know-your-customer a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> a use-case:UseCase ;
     annotation:slug "know-your-customer" ;
     rdfs:label "Know Your Customer"@en ;
     rdfs:comment "Know Your Customer (KYC) encompasses the processes for verifying customer identity, assessing risk, and ensuring regulatory compliance throughout the customer lifecycle. This use case addresses managing complex multi-jurisdictional requirements, verifying identities across channels, conducting risk assessments based on geography and relationships, continuously monitoring customer activities for suspicious behavior, reducing false positive alerts, and maintaining accurate customer information across systems for compliance reporting."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:client-360 ;
-    use-case:usedIn id:vendor-management ;
+    use-case:partOf <urn:uuid:01a2cd98-eef7-7b27-80ae-37353258928a> ; # Client 360 / Customer 360
+    use-case:usedIn <urn:uuid:01a2cd98-ef2d-7b54-9535-5f27d6a869b3> ; # Vendor Management
     outcome:hasOutcome
-        result:regulatory-compliance ,
-        result:risk-mitigation ,
-        result:fraud-prevention ,
-        result:operational-efficiency ,
-        result:cost-reduction ,
-        result:customer-experience .
+        <urn:uuid:01a2cd98-ef35-74d7-b433-e585588243e5> , # Regulatory compliance
+        <urn:uuid:01a2cd98-ef35-7c7c-96ec-a9d9cdfe3adb> , # Risk mitigation
+        <urn:uuid:01a2cd98-ef35-7629-8a25-ecb09497b4b4> , # Fraud prevention
+        <urn:uuid:01a2cd98-ef35-75d6-b58e-3dde7646b485> , # Operational efficiency
+        <urn:uuid:01a2cd98-ef35-7fcb-afd4-db33737833eb> , # Cost reduction
+        <urn:uuid:01a2cd98-ef35-7475-b599-d3215bdcc44a> . # Customer experience
 
-result:regulatory-compliance a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-74d7-b433-e585588243e5> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Regulatory compliance"@en ;
     rdfs:comment "Meet KYC requirements and avoid penalties and sanctions"@en .
 
-result:risk-mitigation a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7c7c-96ec-a9d9cdfe3adb> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Risk mitigation"@en ;
     rdfs:comment "Identify and address customer risks before they become problems"@en .
 
-result:fraud-prevention a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7629-8a25-ecb09497b4b4> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Fraud prevention"@en ;
     rdfs:comment "Detect and prevent fraud through network analysis and pattern detection"@en .
 
-result:operational-efficiency a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-75d6-b58e-3dde7646b485> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Operational efficiency"@en ;
     rdfs:comment "Automate KYC processes and reduce manual review"@en .
 
-result:cost-reduction a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7fcb-afd4-db33737833eb> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Cost reduction"@en ;
     rdfs:comment "Reduce false positives and improve alert accuracy"@en .
 
-result:customer-experience a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7475-b599-d3215bdcc44a> a outcome:Outcome ;
     outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
     rdfs:label "Customer experience"@en ;
     rdfs:comment "Streamline onboarding and reduce friction for legitimate customers"@en .

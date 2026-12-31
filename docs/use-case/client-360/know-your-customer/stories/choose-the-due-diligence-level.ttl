@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,46 +8,45 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/choose-the-due-diligence-level> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7963-8711-473948c8d389> a story:Story ;
     annotation:slug "choose-the-due-diligence-level" ;
     rdfs:label "Choose the due diligence level"@en ;
     rdfs:comment "The risk points of the customer, added up, decide the level."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:customer-risk-management ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-78ca-833d-c21d83036aa7> ; # Risk Management
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/customer-risk-management/resource-optimization> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef34-7281-bffa-e274bc3e8a9f> ; # Resource optimization
             outcome:soThat "we spend our time on the customers who need it most"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:risk-points ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:due-diligence-level ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ] , # Risk points
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-765a-9c70-7a793a54dd38> ] ; # Due diligence level
     story:implementedBy <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "A few points keep the due diligence standard"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1003" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 10 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:due-diligence-level ; sbe:value "Standard" ] ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ; sbe:value 10 ] ; # Risk points
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-765a-9c70-7a793a54dd38> ; sbe:value "Standard" ] ] ] , # Due diligence level
         [ a sbe:Scenario ;
             rdfs:label "Many points call for enhanced due diligence"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1006" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:risk-points ; sbe:value 85 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:due-diligence-level ; sbe:value "Enhanced" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> ; sbe:value 85 ] ; # Risk points
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-765a-9c70-7a793a54dd38> ; sbe:value "Enhanced" ] ] ] . # Due diligence level
 
 <https://ekgf.org/catalog/id/story/choose-the-due-diligence-level/sparql> a sparql:SELECT ;
     rdfs:label "Choose the due diligence level, in SPARQL"@en ;

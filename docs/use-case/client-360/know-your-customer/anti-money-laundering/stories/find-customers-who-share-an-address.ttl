@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,37 +8,36 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-customers-who-share-an-address> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7ffc-aa51-4e65a6114b9e> a story:Story ;
     annotation:slug "find-customers-who-share-an-address" ;
     rdfs:label "Find customers who share an address"@en ;
     rdfs:comment "It starts from one customer and finds the others at the same address."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:network-based-aml ;
-    story:playedBy who:aml-investigator ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7dfa-821a-267af1c74dfd> ; # Network Based AML
+    story:playedBy <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> ; # AML investigator
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/network-based-aml/network-insights> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-79e7-8363-de5adb308e22> ; # Network insights
             outcome:soThat "we discover links between customers that nobody told us about"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:customer-name ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:shared-detail ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> ] , # Customer name
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7679-ae5e-f677fb9769d1> ] ; # Shared detail
     story:implementedBy <https://ekgf.org/catalog/id/story/find-customers-who-share-an-address/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two trading companies are at the same wharf"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1002" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1002" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:customer-name ; sbe:value "Quillhaven Marine" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:shared-detail ; sbe:value "Unit 7, Cooper's Wharf, Saltmere" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> ; sbe:value "Quillhaven Marine" ] ; # Customer name
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7679-ae5e-f677fb9769d1> ; sbe:value "Unit 7, Cooper's Wharf, Saltmere" ] ] ] . # Shared detail
 
 <https://ekgf.org/catalog/id/story/find-customers-who-share-an-address/sparql> a sparql:SELECT ;
     rdfs:label "Find customers who share an address, in SPARQL"@en ;

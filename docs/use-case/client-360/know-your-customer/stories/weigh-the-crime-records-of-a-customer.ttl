@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,46 +8,45 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7a62-a75e-46efb90be6e4> a story:Story ;
     annotation:slug "weigh-the-crime-records-of-a-customer" ;
     rdfs:label "Weigh the crime records of a customer"@en ;
     rdfs:comment "Convictions that have been expunged are left out. Financial crime comes first."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:crime-records ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7acd-910c-e39433c7e664> ; # Crime Records
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/crime-records/enhanced-decision-making> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef34-7c1a-ac86-75f89b18c82d> ; # Enhanced decision-making
             outcome:soThat "we decide fairly, on the convictions that still count"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ,
-        [ a story:StoryInput ; data-element:dataElement element:as-of-date ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] , # Customer number
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; story:isMandatory true ] ; # As-of date
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:offence ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:conviction-date ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:financial-crime-indicator ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-734e-9db3-ae210e6e1ae3> ] , # Offence
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7d84-a760-9c599e83982d> ] , # Conviction date
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-736e-82fb-82bb62a2903f> ] ; # Financial crime indicator
     story:implementedBy <https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "An expunged record is left out"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-watch-lists ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1006" ] ;
-                sbe:dataElementValue [ data-element:dataElement element:as-of-date ; sbe:value "2026-03-31"^^xsd:date ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1006" ] ; # Customer number
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> ; sbe:value "2026-03-31"^^xsd:date ] ] ; # As-of date
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:offence ; sbe:value "Invoice fraud" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:conviction-date ; sbe:value "2019-10-08"^^xsd:date ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:financial-crime-indicator ; sbe:value true ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-734e-9db3-ae210e6e1ae3> ; sbe:value "Invoice fraud" ] ; # Offence
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7d84-a760-9c599e83982d> ; sbe:value "2019-10-08"^^xsd:date ] ; # Conviction date
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-736e-82fb-82bb62a2903f> ; sbe:value true ] ] , # Financial crime indicator
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:offence ; sbe:value "Fishing without a permit" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:conviction-date ; sbe:value "2014-07-19"^^xsd:date ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:financial-crime-indicator ; sbe:value false ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-734e-9db3-ae210e6e1ae3> ; sbe:value "Fishing without a permit" ] ; # Offence
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7d84-a760-9c599e83982d> ; sbe:value "2014-07-19"^^xsd:date ] ; # Conviction date
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-736e-82fb-82bb62a2903f> ; sbe:value false ] ] ] . # Financial crime indicator
 
 <https://ekgf.org/catalog/id/story/weigh-the-crime-records-of-a-customer/sparql> a sparql:SELECT ;
     rdfs:label "Weigh the crime records of a customer, in SPARQL"@en ;

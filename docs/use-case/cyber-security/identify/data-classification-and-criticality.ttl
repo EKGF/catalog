@@ -1,31 +1,29 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/data-classification-and-criticality/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:data-classification-and-criticality a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef8-72d1-b5ae-70555235e66d> a use-case:UseCase ;
     annotation:slug "data-classification-and-criticality" ;
     rdfs:label "Data Classification & Criticality"@en ;
     rdfs:comment "Classify data and services by sensitivity and criticality so security controls, monitoring, and response priorities align with business impact and obligations."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:identify ;
-    use-case:usedIn id:data-privacy-governance ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7c85-ac61-0d9b51e2982c> ; # Identify (Cybersecurity Understanding)
+    use-case:usedIn <urn:uuid:01a2cd98-eef8-7b8d-9d82-1e0a14312cad> ; # Data Privacy & Governance
     outcome:hasOutcome
-        result:clear-handling-requirements-for-sensitive-data ,
-        result:better-prioritization-of-controls-and-monitoring-based-on-criticality ,
-        result:faster-more-consistent-incident-classification-and-escalation ,
-        result:improved-compliance-with-privacy-and-sector-regulations .
+        <urn:uuid:01a2cd98-ef34-7cdb-9831-3a3016c476bb> , # Clear handling requirements for sensitive data
+        <urn:uuid:01a2cd98-ef34-768d-b9fe-6d218cc4c6f5> , # Better prioritization of controls and monitoring based on criticality
+        <urn:uuid:01a2cd98-ef34-7de9-8392-9398fb7cc954> , # Faster, more consistent incident classification and escalation
+        <urn:uuid:01a2cd98-ef34-71f0-a6e3-9dcc650bda47> . # Improved compliance with privacy and sector regulations
 
-result:clear-handling-requirements-for-sensitive-data a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7cdb-9831-3a3016c476bb> a outcome:Outcome ;
     rdfs:label "Clear handling requirements for sensitive data"@en .
 
-result:better-prioritization-of-controls-and-monitoring-based-on-criticality a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-768d-b9fe-6d218cc4c6f5> a outcome:Outcome ;
     rdfs:label "Better prioritization of controls and monitoring based on criticality"@en .
 
-result:faster-more-consistent-incident-classification-and-escalation a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7de9-8392-9398fb7cc954> a outcome:Outcome ;
     rdfs:label "Faster, more consistent incident classification and escalation"@en .
 
-result:improved-compliance-with-privacy-and-sector-regulations a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-71f0-a6e3-9dcc650bda47> a outcome:Outcome ;
     rdfs:label "Improved compliance with privacy and sector regulations"@en .

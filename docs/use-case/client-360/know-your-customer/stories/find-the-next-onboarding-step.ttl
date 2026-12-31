@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,25 +8,24 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-the-next-onboarding-step> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7145-8fb1-1beffc2d71a2> a story:Story ;
     annotation:slug "find-the-next-onboarding-step" ;
     rdfs:label "Find the next onboarding step"@en ;
     rdfs:comment "The next step is the first one that is not completed."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:know-your-customer ;
-    story:playedBy who:relationship-manager ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7833-a2f9-82c7bf12027c> ; # Relationship manager
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/know-your-customer/customer-experience> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-7475-b599-d3215bdcc44a> ; # Customer experience
             outcome:soThat "new customers do not wait longer than necessary"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:onboarding-step ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7663-bb2a-d4976ffbe6ee> ] ; # Onboarding step
     story:implementedBy <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/sparql> ,
         <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/workflow> ;
     sbe:hasScenario
@@ -36,10 +33,10 @@
             rdfs:label "Identity is verified and the watch lists are screened, so the risk comes next"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1007" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1007" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:onboarding-step ; sbe:value "Rate the risk" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7663-bb2a-d4976ffbe6ee> ; sbe:value "Rate the risk" ] ] ] . # Onboarding step
 
 <https://ekgf.org/catalog/id/story/find-the-next-onboarding-step/sparql> a sparql:SELECT ;
     rdfs:label "Find the next onboarding step, in SPARQL"@en ;

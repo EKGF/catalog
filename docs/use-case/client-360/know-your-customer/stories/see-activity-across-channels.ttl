@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,51 +8,50 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/see-activity-across-channels> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7fe5-9f85-433744bf1df1> a story:Story ;
     annotation:slug "see-activity-across-channels" ;
     rdfs:label "See the activity of a customer across channels"@en ;
     rdfs:comment "Activity is what the customer paid, added up for each channel."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:activity-monitoring ;
-    story:playedBy who:kyc-analyst ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef3-713f-bcf6-fb0e54a24915> ; # Activity Monitoring
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7e48-bb28-4ed794da75a4> ; # KYC analyst
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/activity-monitoring/enhanced-risk-detection> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef34-7fac-86b9-3fc4a88bfd93> ; # Enhanced risk detection
             outcome:soThat "suspicious behavior does not go unnoticed because it is spread over several channels"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:channel ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:payment-count ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:total-paid ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> ] , # Channel
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ] , # Number of payments
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ] ; # Total paid
     story:implementedBy <https://ekgf.org/catalog/id/story/see-activity-across-channels/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "One customer uses four channels"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers , data:kyc-sample-activity ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1003" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1003" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "ATM" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 2 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 1800 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> ; sbe:value "ATM" ] ; # Channel
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ; sbe:value 2 ] ; # Number of payments
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ; sbe:value 1800 ] ] , # Total paid
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Branch" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 700 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> ; sbe:value "Branch" ] ; # Channel
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ; sbe:value 1 ] ; # Number of payments
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ; sbe:value 700 ] ] , # Total paid
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Mobile" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 600 ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> ; sbe:value "Mobile" ] ; # Channel
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ; sbe:value 1 ] ; # Number of payments
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ; sbe:value 600 ] ] , # Total paid
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:channel ; sbe:value "Online" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:payment-count ; sbe:value 1 ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:total-paid ; sbe:value 400 ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> ; sbe:value "Online" ] ; # Channel
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> ; sbe:value 1 ] ; # Number of payments
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> ; sbe:value 400 ] ] ] . # Total paid
 
 <https://ekgf.org/catalog/id/story/see-activity-across-channels/sparql> a sparql:SELECT ;
     rdfs:label "See the activity of a customer across channels, in SPARQL"@en ;

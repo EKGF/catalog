@@ -1,30 +1,28 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/threat-intelligence/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:threat-intelligence a use-case:UseCase ;
+<urn:uuid:01a2cd98-ef2d-7607-b66a-2bff80a92725> a use-case:UseCase ;
     annotation:slug "threat-intelligence" ;
     rdfs:label "Threat Intelligence"@en ;
     rdfs:comment "Use threat intelligence to anticipate relevant threats, prioritize defenses, and enrich investigations, focusing on what matters to the organization’s industry, footprint, and critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:detect ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7cdb-a778-4a9b3be5b475> ; # Detect (Cybersecurity Monitoring)
     outcome:hasOutcome
-        result:faster-awareness-of-emerging-threats-relevant-to-the-organization ,
-        result:better-prioritization-of-remediation-and-detection-efforts ,
-        result:improved-investigations-through-enrichment-and-context ,
-        result:reduced-wasted-effort-on-low-relevance-intelligence-noise .
+        <urn:uuid:01a2cd98-ef35-7742-b5b4-5c8c6974a2a8> , # Faster awareness of emerging threats relevant to the organization
+        <urn:uuid:01a2cd98-ef35-7d1d-9c87-976500c0ec2a> , # Better prioritization of remediation and detection efforts
+        <urn:uuid:01a2cd98-ef35-78fe-ba53-dc6c8377b27d> , # Improved investigations through enrichment and context
+        <urn:uuid:01a2cd98-ef35-7051-b690-d36f39b6e738> . # Reduced wasted effort on low-relevance intelligence noise
 
-result:faster-awareness-of-emerging-threats-relevant-to-the-organization a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7742-b5b4-5c8c6974a2a8> a outcome:Outcome ;
     rdfs:label "Faster awareness of emerging threats relevant to the organization"@en .
 
-result:better-prioritization-of-remediation-and-detection-efforts a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7d1d-9c87-976500c0ec2a> a outcome:Outcome ;
     rdfs:label "Better prioritization of remediation and detection efforts"@en .
 
-result:improved-investigations-through-enrichment-and-context a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-78fe-ba53-dc6c8377b27d> a outcome:Outcome ;
     rdfs:label "Improved investigations through enrichment and context"@en .
 
-result:reduced-wasted-effort-on-low-relevance-intelligence-noise a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef35-7051-b690-d36f39b6e738> a outcome:Outcome ;
     rdfs:label "Reduced wasted effort on low-relevance intelligence noise"@en .

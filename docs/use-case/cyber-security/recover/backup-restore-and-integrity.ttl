@@ -1,33 +1,31 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/backup-restore-and-integrity/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:backup-restore-and-integrity a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef3-7fd7-b640-b541d9faf7f7> a use-case:UseCase ;
     annotation:slug "backup-restore-and-integrity" ;
     rdfs:label "Backup Restore & Integrity Validation"@en ;
     rdfs:comment "Recover data and systems from backups with confidence by validating integrity, preventing reinfection, and meeting recovery objectives for critical services."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeUseCase ;
-    use-case:partOf id:recover ;
-    use-case:usedIn id:cloud ,
-        id:saas ,
-        id:ot-ics ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7af9-b91e-e4fba9de4f0f> ; # Recover (Cybersecurity Recovery)
+    use-case:usedIn <urn:uuid:01a2cd98-eef7-7e3a-9e7a-23cc64bd597d> , # Cloud Security Context
+        <urn:uuid:01a2cd98-eef8-7a06-aafb-544bff8db023> , # SaaS Security Context
+        <urn:uuid:01a2cd98-eef8-7696-966b-35ccd54fd32c> ; # OT/ICS Security Context
     outcome:hasOutcome
-        result:reduced-downtime-and-data-loss-aligned-to-business-recovery-objectives ,
-        result:lower-risk-of-reintroducing-compromised-data-or-systems ,
-        result:more-reliable-recovery-through-repeatable-restore-practices ,
-        result:clear-evidence-of-recovery-actions-for-regulators-and-auditors .
+        <urn:uuid:01a2cd98-ef34-7f90-b7d3-d35bedea08ad> , # Reduced downtime and data loss aligned to business recovery objectives
+        <urn:uuid:01a2cd98-ef34-7ff7-a515-07ba95e5ae07> , # Lower risk of reintroducing compromised data or systems
+        <urn:uuid:01a2cd98-ef34-74d8-831e-24fc8dc87a48> , # More reliable recovery through repeatable restore practices
+        <urn:uuid:01a2cd98-ef34-7954-8377-de45e53b301e> . # Clear evidence of recovery actions for regulators and auditors
 
-result:reduced-downtime-and-data-loss-aligned-to-business-recovery-objectives a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7f90-b7d3-d35bedea08ad> a outcome:Outcome ;
     rdfs:label "Reduced downtime and data loss aligned to business recovery objectives"@en .
 
-result:lower-risk-of-reintroducing-compromised-data-or-systems a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7ff7-a515-07ba95e5ae07> a outcome:Outcome ;
     rdfs:label "Lower risk of reintroducing compromised data or systems"@en .
 
-result:more-reliable-recovery-through-repeatable-restore-practices a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-74d8-831e-24fc8dc87a48> a outcome:Outcome ;
     rdfs:label "More reliable recovery through repeatable restore practices"@en .
 
-result:clear-evidence-of-recovery-actions-for-regulators-and-auditors a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7954-8377-de45e53b301e> a outcome:Outcome ;
     rdfs:label "Clear evidence of recovery actions for regulators and auditors"@en .

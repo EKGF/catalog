@@ -1,26 +1,24 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix result: <https://ekgf.org/catalog/id/outcome/contexts/> .
 @prefix use-case: <https://ekgf.org/ontology/use-case#> .
 
-id:contexts a use-case:UseCase ;
+<urn:uuid:01a2cd98-eef7-7008-81fa-c29b1a535739> a use-case:UseCase ;
     annotation:slug "contexts" ;
     rdfs:label "Contexts"@en ;
     rdfs:comment "Contexts capture environment-specific considerations (cloud, SaaS, OT/ICS) so cybersecurity capabilities can be applied consistently without duplicating content across the tree."@en ;
     use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability ;
-    use-case:partOf id:cyber-security ;
+    use-case:partOf <urn:uuid:01a2cd98-eef8-7bde-b532-560b7aaac3cd> ; # Cybersecurity
     outcome:hasOutcome
-        result:reduced-duplication-by-centralizing-context-specific-considerations ,
-        result:more-consistent-security-decisions-across-environments ,
-        result:faster-onboarding-of-teams-by-clarifying-how-this-works-here .
+        <urn:uuid:01a2cd98-ef34-769e-af3d-d32e88336fd7> , # Reduced duplication by centralizing context-specific considerations
+        <urn:uuid:01a2cd98-ef34-7bec-be46-23c1c200c335> , # More consistent security decisions across environments
+        <urn:uuid:01a2cd98-ef34-76a9-877e-dd4c7e93db17> . # Faster onboarding of teams by clarifying “how this works here”
 
-result:reduced-duplication-by-centralizing-context-specific-considerations a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-769e-af3d-d32e88336fd7> a outcome:Outcome ;
     rdfs:label "Reduced duplication by centralizing context-specific considerations"@en .
 
-result:more-consistent-security-decisions-across-environments a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-7bec-be46-23c1c200c335> a outcome:Outcome ;
     rdfs:label "More consistent security decisions across environments"@en .
 
-result:faster-onboarding-of-teams-by-clarifying-how-this-works-here a outcome:Outcome ;
+<urn:uuid:01a2cd98-ef34-76a9-877e-dd4c7e93db17> a outcome:Outcome ;
     rdfs:label "Faster onboarding of teams by clarifying “how this works here”"@en .

@@ -3,11 +3,9 @@
 # that stands for it in the queries.
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-id:know-your-customer data-element:ownsDataElementSet
+<urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> data-element:ownsDataElementSet # Know Your Customer
     <https://ekgf.org/catalog/id/data-element-set/know-your-customer> .
 
 <https://ekgf.org/catalog/id/data-element-set/know-your-customer> a data-element:DataElementSet ;
@@ -15,7 +13,7 @@ id:know-your-customer data-element:ownsDataElementSet
     rdfs:label "Know Your Customer data elements"@en ;
     rdfs:comment "What the stories of Know Your Customer and of the use cases beneath it ask for and answer with."@en .
 
-element:customer-number a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> a data-element:DataElement ;
     annotation:slug "customer-number" ;
     rdfs:label "Customer number"@en ;
     rdfs:comment "The number the bank gives a customer."@en ;
@@ -23,7 +21,7 @@ element:customer-number a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "customerNumber" ] .
 
-element:customer-name a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-711c-a51b-0865d369f068> a data-element:DataElement ;
     annotation:slug "customer-name" ;
     rdfs:label "Customer name"@en ;
     rdfs:comment "The name under which the bank knows a customer."@en ;
@@ -31,7 +29,7 @@ element:customer-name a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "customerName" ] .
 
-element:country a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-78bb-9c60-dba9948bde8a> a data-element:DataElement ;
     annotation:slug "country" ;
     rdfs:label "Country"@en ;
     rdfs:comment "The country a customer or counterparty is in."@en ;
@@ -39,7 +37,7 @@ element:country a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "countryName" ] .
 
-element:as-of-date a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7ae4-b6ab-e742fa7726f4> a data-element:DataElement ;
     annotation:slug "as-of-date" ;
     rdfs:label "As-of date"@en ;
     rdfs:comment "The date for which the question is asked."@en ;
@@ -47,7 +45,7 @@ element:as-of-date a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "asOfDate" ] .
 
-element:review-due-date a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-71bb-be76-f925edc61119> a data-element:DataElement ;
     annotation:slug "review-due-date" ;
     rdfs:label "Review due date"@en ;
     rdfs:comment "The date by which a customer is to be reviewed again."@en ;
@@ -55,7 +53,7 @@ element:review-due-date a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "reviewDueDate" ] .
 
-element:source-system a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> a data-element:DataElement ;
     annotation:slug "source-system" ;
     rdfs:label "Source system"@en ;
     rdfs:comment "The system of the bank that holds a record."@en ;
@@ -63,7 +61,7 @@ element:source-system a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "systemName" ] .
 
-element:record-number a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a4b-96c4-15526e13841f> a data-element:DataElement ;
     annotation:slug "record-number" ;
     rdfs:label "Record number"@en ;
     rdfs:comment "The number of a record in its source system."@en ;
@@ -71,7 +69,7 @@ element:record-number a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "recordNumber" ] .
 
-element:recorded-name a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a8d-90eb-5b5f87dd2454> a data-element:DataElement ;
     annotation:slug "recorded-name" ;
     rdfs:label "Recorded name"@en ;
     rdfs:comment "The name written in a record, which can differ from the customer name."@en ;
@@ -79,7 +77,7 @@ element:recorded-name a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "recordedName" ] .
 
-element:onboarding-step a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7663-bb2a-d4976ffbe6ee> a data-element:DataElement ;
     annotation:slug "onboarding-step" ;
     rdfs:label "Onboarding step"@en ;
     rdfs:comment "A step a new customer goes through before being accepted."@en ;
@@ -87,7 +85,7 @@ element:onboarding-step a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "onboardingStep" ] .
 
-element:document-number a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a3b-a7b2-8941bc27fe4d> a data-element:DataElement ;
     annotation:slug "document-number" ;
     rdfs:label "Document number"@en ;
     rdfs:comment "The number printed on an identity document."@en ;
@@ -95,7 +93,7 @@ element:document-number a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "documentNumber" ] .
 
-element:document-expiry-date a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7e4e-b0bc-f15233b3246a> a data-element:DataElement ;
     annotation:slug "document-expiry-date" ;
     rdfs:label "Document expiry date"@en ;
     rdfs:comment "The last day on which an identity document is valid."@en ;
@@ -103,7 +101,7 @@ element:document-expiry-date a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "expiryDate" ] .
 
-element:watch-list a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7b40-91e2-99645e1b5a24> a data-element:DataElement ;
     annotation:slug "watch-list" ;
     rdfs:label "Watch list"@en ;
     rdfs:comment "A list of names that customers are screened against."@en ;
@@ -111,7 +109,7 @@ element:watch-list a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "listName" ] .
 
-element:listed-name a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7f45-9dc4-6239f45395db> a data-element:DataElement ;
     annotation:slug "listed-name" ;
     rdfs:label "Listed name"@en ;
     rdfs:comment "A name as it is written on a watch list."@en ;
@@ -119,7 +117,7 @@ element:listed-name a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "listedName" ] .
 
-element:match-basis a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-78af-abbb-3718b0bb5edf> a data-element:DataElement ;
     annotation:slug "match-basis" ;
     rdfs:label "Match basis"@en ;
     rdfs:comment "What a customer and a listed name have in common, and what they do not."@en ;
@@ -127,7 +125,7 @@ element:match-basis a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "matchBasis" ] .
 
-element:public-official a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7dd1-8b7b-b3fd29f184c5> a data-element:DataElement ;
     annotation:slug "public-official" ;
     rdfs:label "Public official"@en ;
     rdfs:comment "A person who holds or held a public office."@en ;
@@ -135,7 +133,7 @@ element:public-official a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "officialName" ] .
 
-element:public-office a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7edf-bd3a-07956a2e4bf3> a data-element:DataElement ;
     annotation:slug "public-office" ;
     rdfs:label "Public office"@en ;
     rdfs:comment "The office a public official holds or held."@en ;
@@ -143,7 +141,7 @@ element:public-office a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "officeName" ] .
 
-element:office-status a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7e72-a311-fad722ed1973> a data-element:DataElement ;
     annotation:slug "office-status" ;
     rdfs:label "Office status"@en ;
     rdfs:comment "Whether the office is held on the as-of date: current or former."@en ;
@@ -151,7 +149,7 @@ element:office-status a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "officeStatus" ] .
 
-element:offence a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-734e-9db3-ae210e6e1ae3> a data-element:DataElement ;
     annotation:slug "offence" ;
     rdfs:label "Offence"@en ;
     rdfs:comment "What a person was convicted of."@en ;
@@ -159,7 +157,7 @@ element:offence a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "offenceName" ] .
 
-element:conviction-date a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7d84-a760-9c599e83982d> a data-element:DataElement ;
     annotation:slug "conviction-date" ;
     rdfs:label "Conviction date"@en ;
     rdfs:comment "The date of a conviction."@en ;
@@ -167,7 +165,7 @@ element:conviction-date a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "convictionDate" ] .
 
-element:financial-crime-indicator a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-736e-82fb-82bb62a2903f> a data-element:DataElement ;
     annotation:slug "financial-crime-indicator" ;
     rdfs:label "Financial crime indicator"@en ;
     rdfs:comment "Whether an offence is a financial crime."@en ;
@@ -175,7 +173,7 @@ element:financial-crime-indicator a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "isFinancialCrime" ] .
 
-element:risk-factor a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a35-b493-511410b8b1e7> a data-element:DataElement ;
     annotation:slug "risk-factor" ;
     rdfs:label "Risk factor"@en ;
     rdfs:comment "Something that raises the risk rating of a customer."@en ;
@@ -183,7 +181,7 @@ element:risk-factor a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "riskFactor" ] .
 
-element:risk-points a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7df6-9543-8a65fa868ff0> a data-element:DataElement ;
     annotation:slug "risk-points" ;
     rdfs:label "Risk points"@en ;
     rdfs:comment "How much a risk factor adds to the risk rating, or the sum over all factors."@en ;
@@ -191,7 +189,7 @@ element:risk-points a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "riskPoints" ] .
 
-element:due-diligence-level a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-765a-9c70-7a793a54dd38> a data-element:DataElement ;
     annotation:slug "due-diligence-level" ;
     rdfs:label "Due diligence level"@en ;
     rdfs:comment "How thoroughly a customer is examined."@en ;
@@ -199,7 +197,7 @@ element:due-diligence-level a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "dueDiligenceLevel" ] .
 
-element:month a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7f20-8b09-70d4b62273ed> a data-element:DataElement ;
     annotation:slug "month" ;
     rdfs:label "Month"@en ;
     rdfs:comment "A calendar month, written as year and month."@en ;
@@ -207,7 +205,7 @@ element:month a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "month" ] .
 
-element:times-usual a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7500-ab66-0b45cfc053ed> a data-element:DataElement ;
     annotation:slug "times-usual" ;
     rdfs:label "Times the usual amount"@en ;
     rdfs:comment "How many times the usual monthly amount counts as unusual."@en ;
@@ -215,7 +213,7 @@ element:times-usual a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "timesUsual" ] .
 
-element:month-total a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7151-b711-0589bfc9efa3> a data-element:DataElement ;
     annotation:slug "month-total" ;
     rdfs:label "Total of the month"@en ;
     rdfs:comment "What a customer paid in one month."@en ;
@@ -223,7 +221,7 @@ element:month-total a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "monthTotal" ] .
 
-element:usual-month-total a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7ddd-8147-87cb3a81c1f7> a data-element:DataElement ;
     annotation:slug "usual-month-total" ;
     rdfs:label "Usual monthly total"@en ;
     rdfs:comment "The average of what a customer paid in each earlier month."@en ;
@@ -231,7 +229,7 @@ element:usual-month-total a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "usualMonthTotal" ] .
 
-element:channel a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-714d-806d-add58fe3b377> a data-element:DataElement ;
     annotation:slug "channel" ;
     rdfs:label "Channel"@en ;
     rdfs:comment "How a payment was made, such as online or at a branch."@en ;
@@ -239,7 +237,7 @@ element:channel a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "channelName" ] .
 
-element:payment-count a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-71ea-91ed-a87d0fc1c891> a data-element:DataElement ;
     annotation:slug "payment-count" ;
     rdfs:label "Number of payments"@en ;
     rdfs:comment "How many payments there are."@en ;
@@ -247,7 +245,7 @@ element:payment-count a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "paymentCount" ] .
 
-element:total-paid a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-726b-b07e-af68030cb47a> a data-element:DataElement ;
     annotation:slug "total-paid" ;
     rdfs:label "Total paid"@en ;
     rdfs:comment "The sum of a number of payments."@en ;
@@ -255,7 +253,7 @@ element:total-paid a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "totalPaid" ] .
 
-element:income-source a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7fce-8e89-f63f0ea24b00> a data-element:DataElement ;
     annotation:slug "income-source" ;
     rdfs:label "Income source"@en ;
     rdfs:comment "A person or organization that pays a customer."@en ;
@@ -263,7 +261,7 @@ element:income-source a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "incomeSource" ] .
 
-element:declared-income a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7edc-b8ff-db4bcc59fef9> a data-element:DataElement ;
     annotation:slug "declared-income" ;
     rdfs:label "Declared income"@en ;
     rdfs:comment "The income from one source that a customer told the bank to expect."@en ;
@@ -271,7 +269,7 @@ element:declared-income a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "declaredIncome" ] .
 
-element:received-income a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7e91-96e9-94b82f0c8996> a data-element:DataElement ;
     annotation:slug "received-income" ;
     rdfs:label "Received income"@en ;
     rdfs:comment "The income from one source that arrived."@en ;
@@ -279,7 +277,7 @@ element:received-income a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "receivedIncome" ] .
 
-element:connected-company a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-70d6-b5bf-726aef85c514> a data-element:DataElement ;
     annotation:slug "connected-company" ;
     rdfs:label "Connected company"@en ;
     rdfs:comment "A company that a customer owns, directly or through other companies."@en ;
@@ -287,7 +285,7 @@ element:connected-company a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "companyName" ] .
 
-element:data-category a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> a data-element:DataElement ;
     annotation:slug "data-category" ;
     rdfs:label "Data category"@en ;
     rdfs:comment "A kind of personal data, such as contact details."@en ;
@@ -295,7 +293,7 @@ element:data-category a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "dataCategory" ] .
 
-element:processing-purpose a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a8d-985e-26d763743fb3> a data-element:DataElement ;
     annotation:slug "processing-purpose" ;
     rdfs:label "Processing purpose"@en ;
     rdfs:comment "What personal data is used for."@en ;
@@ -303,7 +301,7 @@ element:processing-purpose a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "processingPurpose" ] .
 
-element:controlling-party a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-72ec-a21d-b457f49056d9> a data-element:DataElement ;
     annotation:slug "controlling-party" ;
     rdfs:label "Controlling party"@en ;
     rdfs:comment "The owner at the top of a chain of companies."@en ;
@@ -311,7 +309,7 @@ element:controlling-party a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "controllerName" ] .
 
-element:alert-count a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7534-9147-ac3c33a97cdd> a data-element:DataElement ;
     annotation:slug "alert-count" ;
     rdfs:label "Number of alerts"@en ;
     rdfs:comment "How many alerts there are."@en ;
@@ -319,7 +317,7 @@ element:alert-count a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "alertCount" ] .
 
-element:first-party a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-732a-a8ab-6a2992b05d43> a data-element:DataElement ;
     annotation:slug "first-party" ;
     rdfs:label "First party"@en ;
     rdfs:comment "The first of the parties that pay each other in a circle."@en ;
@@ -327,7 +325,7 @@ element:first-party a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "firstParty" ] .
 
-element:second-party a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-74a2-92e2-3481798aa5cd> a data-element:DataElement ;
     annotation:slug "second-party" ;
     rdfs:label "Second party"@en ;
     rdfs:comment "The party paid by the first."@en ;
@@ -335,7 +333,7 @@ element:second-party a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "secondParty" ] .
 
-element:third-party a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7d3f-a934-7501de6b72de> a data-element:DataElement ;
     annotation:slug "third-party" ;
     rdfs:label "Third party"@en ;
     rdfs:comment "The party paid by the second, which pays the first."@en ;
@@ -343,7 +341,7 @@ element:third-party a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "thirdParty" ] .
 
-element:shared-detail a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7679-ae5e-f677fb9769d1> a data-element:DataElement ;
     annotation:slug "shared-detail" ;
     rdfs:label "Shared detail"@en ;
     rdfs:comment "A detail that two customers have in common, such as an address."@en ;
@@ -351,7 +349,7 @@ element:shared-detail a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "sharedDetail" ] .
 
-element:message-reference a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7a6b-9c4c-0f103ce1c79c> a data-element:DataElement ;
     annotation:slug "message-reference" ;
     rdfs:label "Message reference"@en ;
     rdfs:comment "The reference of a payment message between banks."@en ;
@@ -359,7 +357,7 @@ element:message-reference a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "messageReference" ] .
 
-element:account-number a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-70d9-820b-e89b69a1a5e4> a data-element:DataElement ;
     annotation:slug "account-number" ;
     rdfs:label "Account number"@en ;
     rdfs:comment "The number of a bank account."@en ;
@@ -367,7 +365,7 @@ element:account-number a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "accountNumber" ] .
 
-element:account-holder a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7e89-aed5-4d6b9e3509e0> a data-element:DataElement ;
     annotation:slug "account-holder" ;
     rdfs:label "Account holder"@en ;
     rdfs:comment "The name of the party an account belongs to."@en ;
@@ -375,7 +373,7 @@ element:account-holder a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "accountHolder" ] .
 
-element:trade-reference a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-77e4-aaac-27360528a9c6> a data-element:DataElement ;
     annotation:slug "trade-reference" ;
     rdfs:label "Trade reference"@en ;
     rdfs:comment "The reference of a trade deal."@en ;
@@ -383,7 +381,7 @@ element:trade-reference a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "tradeReference" ] .
 
-element:invoice-amount a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-74d4-81ad-e7c06868cd2d> a data-element:DataElement ;
     annotation:slug "invoice-amount" ;
     rdfs:label "Invoice amount"@en ;
     rdfs:comment "What the importer is asked to pay for the goods."@en ;
@@ -391,7 +389,7 @@ element:invoice-amount a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "invoiceAmount" ] .
 
-element:customs-value a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-77f6-8b52-2c3c4596b11b> a data-element:DataElement ;
     annotation:slug "customs-value" ;
     rdfs:label "Customs value"@en ;
     rdfs:comment "The value of the goods declared to customs."@en ;
@@ -399,7 +397,7 @@ element:customs-value a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "customsValue" ] .
 
-element:times-customs-value a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-7097-9ac5-819efb6b3959> a data-element:DataElement ;
     annotation:slug "times-customs-value" ;
     rdfs:label "Times the customs value"@en ;
     rdfs:comment "How many times the customs value counts as too much for an invoice."@en ;
@@ -407,7 +405,7 @@ element:times-customs-value a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "timesCustomsValue" ] .
 
-element:exporter a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-750c-b509-4f92e04971b8> a data-element:DataElement ;
     annotation:slug "exporter" ;
     rdfs:label "Exporter"@en ;
     rdfs:comment "The party that sells and ships the goods."@en ;
@@ -415,7 +413,7 @@ element:exporter a data-element:DataElement ;
     data-element:manifestation [ a data-element:SPARQLVariableManifestation ;
         data-element:manifestationValue "exporterName" ] .
 
-element:importer a data-element:DataElement ;
+<urn:uuid:01a2cd98-ef36-71e6-8fa0-1dcc84287ded> a data-element:DataElement ;
     annotation:slug "importer" ;
     rdfs:label "Importer"@en ;
     rdfs:comment "The party that buys and receives the goods."@en ;

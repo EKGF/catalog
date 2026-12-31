@@ -1,8 +1,6 @@
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix data-element: <https://ekgf.org/ontology/data-element#> .
 @prefix data: <https://ekgf.org/catalog/id/dataset/> .
-@prefix element: <https://ekgf.org/catalog/id/data-element/> .
-@prefix id: <https://ekgf.org/catalog/id/use-case/> .
 @prefix improvement: <https://ekgf.org/lifecycle/continuous-improvement#> .
 @prefix lifecycle: <https://ekgf.org/ontology/lifecycle#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -10,46 +8,45 @@
 @prefix sparql: <https://ekgf.org/ontology/story-impl-sparql#> .
 @prefix outcome: <https://ekgf.org/ontology/outcome#> .
 @prefix story: <https://ekgf.org/ontology/story#> .
-@prefix who: <https://ekgf.org/catalog/id/persona/> .
 
-<https://ekgf.org/catalog/id/story/find-all-data-about-a-customer> a story:Story ;
+<urn:uuid:01a2cd98-ef30-7a17-ad07-4541bd2940ac> a story:Story ;
     annotation:slug "find-all-data-about-a-customer" ;
     rdfs:label "Find all data about a customer"@en ;
     rdfs:comment "This is what a request for access or erasure needs: each system, and the kinds of data it holds."@en ;
     lifecycle:followsLifecycle <https://ekgf.org/lifecycle/continuous-improvement> ;
     lifecycle:inState [ a lifecycle:StateTransition ; lifecycle:currentState improvement:Defined ] ;
     story:hasStereoType story:StoryStereoTypeQuery ;
-    story:partOfUseCase id:gdpr ;
-    story:playedBy who:privacy-officer ;
+    story:partOfUseCase <urn:uuid:01a2cd98-eef8-7539-abc9-8e224904e78f> ; # GDPR
+    story:playedBy <urn:uuid:01a2cd98-ef6f-7d77-9278-201f446e339f> ; # Privacy officer
     story:outcomeContribution
         [ a outcome:OutcomeContribution ;
-            outcome:targetOutcome <https://ekgf.org/catalog/id/outcome/gdpr/customer-trust> ;
+            outcome:targetOutcome <urn:uuid:01a2cd98-ef35-77ae-b7a2-9b420dac129b> ; # Customer trust
             outcome:soThat "customers get a complete answer when they ask what we know about them"@en ] ;
     story:input
-        [ a story:StoryInput ; data-element:dataElement element:customer-number ; story:isMandatory true ] ;
+        [ a story:StoryInput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; story:isMandatory true ] ; # Customer number
     story:output
-        [ a story:StoryOutput ; data-element:dataElement element:source-system ] ,
-        [ a story:StoryOutput ; data-element:dataElement element:data-category ] ;
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> ] , # Source system
+        [ a story:StoryOutput ; data-element:dataElement <urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> ] ; # Data category
     story:implementedBy <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer/sparql> ;
     sbe:hasScenario
         [ a sbe:Scenario ;
             rdfs:label "Two systems hold data about the customer"@en ;
             sbe:given [ a sbe:State ; sbe:dataset data:kyc-sample-customers ] ;
             sbe:when [ a sbe:StoryRequest ;
-                sbe:dataElementValue [ data-element:dataElement element:customer-number ; sbe:value "C-1001" ] ] ;
+                sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-70bc-bf63-b0235a5b9a90> ; sbe:value "C-1001" ] ] ; # Customer number
             sbe:then
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Branch system" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Contact details" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> ; sbe:value "Branch system" ] ; # Source system
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> ; sbe:value "Contact details" ] ] , # Data category
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Branch system" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Identity documents" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> ; sbe:value "Branch system" ] ; # Source system
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> ; sbe:value "Identity documents" ] ] , # Data category
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Mobile app" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Contact details" ] ] ,
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> ; sbe:value "Mobile app" ] ; # Source system
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> ; sbe:value "Contact details" ] ] , # Data category
                 [ a sbe:State ;
-                    sbe:dataElementValue [ data-element:dataElement element:source-system ; sbe:value "Mobile app" ] ;
-                    sbe:dataElementValue [ data-element:dataElement element:data-category ; sbe:value "Device details" ] ] ] .
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-7081-bce8-ae94f6aaf99b> ; sbe:value "Mobile app" ] ; # Source system
+                    sbe:dataElementValue [ data-element:dataElement <urn:uuid:01a2cd98-ef36-77b1-882a-cd2b003c8e1a> ; sbe:value "Device details" ] ] ] . # Data category
 
 <https://ekgf.org/catalog/id/story/find-all-data-about-a-customer/sparql> a sparql:SELECT ;
     rdfs:label "Find all data about a customer, in SPARQL"@en ;
