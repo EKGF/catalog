@@ -1,0 +1,8 @@
+# github.com/acme/use-cases: claims/key-result-is-an-objective.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
+
+<> a outcome:StereoTypeClaim ;
+    claim:child <https://acme.example/stereotype/KeyResult> ;
+    claim:parent outcome:OutcomeStereoTypeObjective ;
+    claim:claimedBy <https://github.com/acme> .

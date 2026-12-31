@@ -1,0 +1,8 @@
+# github.com/acme/use-cases: claims/crm-part-of-client-360.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+<> a use-case:PartOfClaim ;
+    claim:child <urn:uuid:01a2cdb9-c091-703e-8b97-eeedce989da6> ;    # CRM, from Acme
+    claim:parent <urn:uuid:01a2cd98-eef7-7b27-80ae-37353258928a> ;   # Client 360 / Customer 360, from the catalog
+    claim:claimedBy <https://github.com/acme> .

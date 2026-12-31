@@ -1,5 +1,6 @@
 # Who the stories of Know Your Customer and of the use cases beneath it are
-# for. A persona belongs to the highest use case that needs it.
+# for. A persona belongs to the highest use case that needs it, and is a kind
+# of a general persona in docs/persona/personas.ttl.
 @prefix annotation: <https://ekgf.org/ontology/annotation#> .
 @prefix persona: <https://ekgf.org/ontology/persona#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -8,28 +9,33 @@
     annotation:slug "kyc-analyst" ;
     rdfs:label "KYC analyst"@en ;
     rdfs:comment "Reviews customers, records and alerts, and decides which of them need a closer look."@en ;
-    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> . # Know Your Customer
+    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
+    persona:isSubPersonaOf <urn:uuid:01a2cdb9-c06f-7fb7-ab5d-2ef9b294dbfc> . # Analyst
 
 <urn:uuid:01a2cd98-ef6f-7833-a2f9-82c7bf12027c> a persona:Persona ;
     annotation:slug "relationship-manager" ;
     rdfs:label "Relationship manager"@en ;
     rdfs:comment "Brings new customers in and is their contact at the bank."@en ;
-    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> . # Know Your Customer
+    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
+    persona:isSubPersonaOf <urn:uuid:01a2cdb9-c068-7da3-b3b6-71b05a36bce7> . # Manager
 
 <urn:uuid:01a2cd98-ef6f-76aa-a1ed-9b1109c1eda0> a persona:Persona ;
     annotation:slug "compliance-officer" ;
     rdfs:label "Compliance officer"@en ;
     rdfs:comment "Shows that the bank does what it has to do, to regulators and to its own management."@en ;
-    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> . # Know Your Customer
+    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ; # Know Your Customer
+    persona:isSubPersonaOf <urn:uuid:01a2cdb9-c06c-7bf6-89cb-bcf87080d916> . # Officer
 
 <urn:uuid:01a2cd98-ef6f-7d77-9278-201f446e339f> a persona:Persona ;
     annotation:slug "privacy-officer" ;
     rdfs:label "Privacy officer"@en ;
     rdfs:comment "Looks after the personal data of customers and answers their requests about it."@en ;
-    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-7539-abc9-8e224904e78f> . # GDPR
+    persona:partOfUseCase <urn:uuid:01a2cd98-eef8-7539-abc9-8e224904e78f> ; # GDPR
+    persona:isSubPersonaOf <urn:uuid:01a2cdb9-c06c-7bf6-89cb-bcf87080d916> . # Officer
 
 <urn:uuid:01a2cd98-ef6f-76d0-ab92-80a8c3c3307e> a persona:Persona ;
     annotation:slug "aml-investigator" ;
     rdfs:label "AML investigator"@en ;
     rdfs:comment "Follows money and connections between parties to find out what is behind an alert."@en ;
-    persona:partOfUseCase <urn:uuid:01a2cd98-eef3-7cbe-8cdd-ada1d8e29026> . # Anti Money Laundering (AML)
+    persona:partOfUseCase <urn:uuid:01a2cd98-eef3-7cbe-8cdd-ada1d8e29026> ; # Anti Money Laundering (AML)
+    persona:isSubPersonaOf <urn:uuid:01a2cdb9-c073-75f4-8ee5-ae00172fd0a5> . # Investigator

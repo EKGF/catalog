@@ -1,0 +1,10 @@
+# github.com/EKGF/catalog: claims/know-your-customer-fills-the-need-kyc.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<> a claim:NeedClaim ;
+    rdfs:label "Know Your Customer fills the need know your customer (KYC)"@en ;
+    rdfs:comment "EKGF claims that the use case Know Your Customer of the EKG Catalog fills the need know your customer (KYC)."@en ;
+    claim:need <urn:uuid:01a2cdb9-c07e-715f-b987-67b2ca683a57> ;       # the need Know your customer (KYC)
+    claim:filledBy <urn:uuid:01a2cd98-eef8-74d7-bf95-552797459355> ;   # Know Your Customer
+    claim:claimedBy <https://github.com/EKGF> .

@@ -1,0 +1,7 @@
+# github.com/acme/use-cases: claims/crm-fills-the-need-crm.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+
+<> a claim:NeedClaim ;
+    claim:need <urn:uuid:01a2cdb9-c07b-7591-972b-cccf99b163fb> ;       # the need CRM, from the catalog
+    claim:filledBy <urn:uuid:01a2cdb9-c091-703e-8b97-eeedce989da6> ;   # CRM, from Acme
+    claim:claimedBy <https://github.com/acme> .

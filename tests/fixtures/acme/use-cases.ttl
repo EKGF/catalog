@@ -1,0 +1,31 @@
+# github.com/acme/use-cases: use-cases.ttl
+# What Acme, an invented second organization, publishes in its own repository.
+# The claims in claims/ place these things under the shared tops of the catalog.
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix outcome: <https://ekgf.org/ontology/outcome#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix persona: <https://ekgf.org/ontology/persona#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+<urn:uuid:01a2cdb9-c091-703e-8b97-eeedce989da6> a use-case:UseCase ;
+    rdfs:label "CRM"@en ;
+    rdfs:comment "Customer relationship management, from Acme."@en ;
+    use-case:hasStereoType use-case:UseCaseStereoTypeBusinessCapability .
+
+<urn:uuid:01a2cdb9-c095-7f73-87b0-061ceee53214> a persona:Persona ;
+    rdfs:label "Group CFO"@en ;
+    rdfs:comment "Is responsible for the money of the whole Acme group."@en .
+
+<urn:uuid:01a2cdb9-c099-739d-8a0f-84325d36200b> a outcome:Outcome ;
+    outcome:stereotype outcome:OutcomeStereoTypeBenefit ;
+    rdfs:label "Higher client retention"@en ;
+    rdfs:comment "More clients stay with Acme from one year to the next."@en .
+
+<https://acme.example/stereotype/RegulatoryReport> a owl:NamedIndividual , use-case:UseCaseStereoType ;
+    rdfs:label "Regulatory Report"@en ;
+    rdfs:comment "A use case that delivers a report to a regulator."@en .
+
+<https://acme.example/stereotype/KeyResult> a owl:NamedIndividual , outcome:OutcomeStereoType ;
+    rdfs:label "Key Result"@en ;
+    rdfs:comment "A measurable result that shows progress towards an objective."@en .

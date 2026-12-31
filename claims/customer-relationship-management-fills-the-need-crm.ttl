@@ -1,0 +1,10 @@
+# github.com/EKGF/catalog: claims/customer-relationship-management-fills-the-need-crm.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<> a claim:NeedClaim ;
+    rdfs:label "Customer Relationship Management fills the need customer relationship management (CRM)"@en ;
+    rdfs:comment "EKGF claims that the use case Customer Relationship Management of the EKG Catalog fills the need customer relationship management (CRM)."@en ;
+    claim:need <urn:uuid:01a2cdb9-c07b-7591-972b-cccf99b163fb> ;       # the need Customer relationship management (CRM)
+    claim:filledBy <urn:uuid:01a2cd98-eef8-790e-b701-762dbf0dad14> ;   # Customer Relationship Management
+    claim:claimedBy <https://github.com/EKGF> .

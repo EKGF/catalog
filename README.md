@@ -100,5 +100,38 @@ make check-stories
 A query starts its pattern with a line `WHERE {`, and the check binds
 the inputs of the story there.
 
+## Shared tops and claims
+
+Other organizations place their own use cases, personas, outcomes and
+stereotypes under the tops of the Catalog with a claim file in their
+own repository, not with a pull request here.
+[Add to the trees](docs/contribute/index.md) says how, and names
+every top by its identifier.
+
+- The use case tree in `docs/use-case/` is the top of the use cases.
+- `docs/persona/personas.ttl` has the general personas, such as
+  Executive. No use case owns them. A persona of a use case names the
+  general persona that it is a kind of with `persona:isSubPersonaOf`.
+- The tops of the outcomes are the themes of the Outcome Ontology,
+  and the tops of the stereotypes are the stereotypes that the
+  ontologies have built in. The Catalog adds none.
+- `docs/need/needs.ttl` has the list of needs, such as CRM. Each file
+  in `claims/` is one claim that a use case of the Catalog fills a
+  need.
+
+`tests/fixtures/acme/` plays a second organization, which is
+invented. The check validates its claims with the shapes of the
+[EKGF ontologies](https://github.com/EKGF/ekg-ontologies) together
+with the data of the Catalog, refuses a wrong claim, and shows that
+accepting the claims adds a child to each of the five trees:
+
+```sh
+pip install -r scripts/requirements.txt
+make check-claims
+```
+
+It reads the ontologies from GitHub, or from a checkout that
+`EKG_ONTOLOGIES` names.
+
 [ekgid]:
   https://github.com/EKGF/ekg-ontologies/blob/main/docs/ekgid.md

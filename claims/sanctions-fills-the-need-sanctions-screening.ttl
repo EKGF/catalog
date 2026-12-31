@@ -1,0 +1,10 @@
+# github.com/EKGF/catalog: claims/sanctions-fills-the-need-sanctions-screening.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<> a claim:NeedClaim ;
+    rdfs:label "Sanctions fills the need sanctions screening"@en ;
+    rdfs:comment "EKGF claims that the use case Sanctions of the EKG Catalog fills the need sanctions screening."@en ;
+    claim:need <urn:uuid:01a2cdb9-c082-755b-8ce7-54336106dd0b> ;       # the need Sanctions screening
+    claim:filledBy <urn:uuid:01a2cd98-eef8-7e23-85b9-013b3bfb7325> ;   # Sanctions
+    claim:claimedBy <https://github.com/EKGF> .

@@ -1,0 +1,8 @@
+# github.com/acme/use-cases: claims/regulatory-report-is-a-use-case.ttl
+@prefix claim: <https://ekgf.org/ontology/claim#> .
+@prefix use-case: <https://ekgf.org/ontology/use-case#> .
+
+<> a use-case:StereoTypeClaim ;
+    claim:child <https://acme.example/stereotype/RegulatoryReport> ;
+    claim:parent use-case:UseCaseStereoTypeUseCase ;
+    claim:claimedBy <https://github.com/acme> .

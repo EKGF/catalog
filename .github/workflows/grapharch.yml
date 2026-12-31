@@ -32,6 +32,19 @@ jobs:
           "$RUNNER_TEMP/stories/bin/pip" install --quiet -r scripts/requirements.txt &&
           make check-stories PYTHON="$RUNNER_TEMP/stories/bin/python"
 
+      - name: Check out the EKGF ontologies
+        uses: actions/checkout@v7
+        with:
+          repository: EKGF/ekg-ontologies
+          path: ekg-ontologies
+          persist-credentials: false
+
+      - name: Check the claims of a second organization on the shared tops
+        working-directory: catalog
+        run: |
+          make check-claims PYTHON="$RUNNER_TEMP/stories/bin/python" \
+            EKG_ONTOLOGIES="$GITHUB_WORKSPACE/ekg-ontologies"
+
       - name: Install the latest verified GraphArch release
         id: grapharch
         uses: EKGF/grapharch/.github/actions/grapharch@latest
@@ -77,6 +90,9 @@ jobs:
           test -f "$site/uc/business-capability/know-your-customer/-/outcomes/index.html" &&
           test -f "$site/outcome/benefit/know-your-customer-regulatory-compliance/index.html" &&
           test -f "$site/persona/kyc-analyst/index.html" &&
+          test -f "$site/persona/analyst/index.html" &&
+          test -f "$site/contribute/index.html" &&
+          ! grep -rFq "acme" "$site/persona" "$site/uc" "$site/outcome" &&
           test -f "$site/data-element/customer-number/index.html" &&
           test -f "$site/repository/index.html" &&
           test ! -e "$site/code" &&
